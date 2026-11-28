@@ -1,12 +1,13 @@
 {
  "surum": 1,
- "guncelleme": "2026-11-27T22:13+03:00",
+ "guncelleme": "2026-11-28T15:21+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
-   "gun": 13,
+   "gun": 12,
    "hata": [
-    "2026-11-19: <urlopen error timed out>"
+    "2026-11-23: <urlopen error timed out>",
+    "2026-11-15: <urlopen error timed out>"
    ]
   },
   "aym": {
@@ -19,6 +20,294 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "rg-20261128-20261128-22pdf",
+   "kaynak": "rg",
+   "tur": "Yargıtay Kararı",
+   "baslik": "Yargıtay 9. Hukuk Dairesine Ait Kararlar",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-22.pdf",
+   "alanlar": [],
+   "onem": 3,
+   "rgSayi": "33444"
+  },
+  {
+   "id": "rg-20261128-20261128-2pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Adana, Afyonkarahisar, Artvin, Bingöl, Denizli, Eskişehir, Hatay, İstanbul, Karaman, Mersin ve Sinop İllerinde Bulunan Bazı Alanların Orman Sınırları Dışına Çıkartılması Hakkında Karar (Karar Sayısı: 12056)",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-2.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33444"
+  },
+  {
+   "id": "rg-20261128-20261128-3pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Sınır ve Koordinatları Gösterilen Alanın Bandırma Onyedi Eylül Üniversitesi Teknoloji Geliştirme Bölgesi Doğanpınar Ek Alanı Olarak Tespit Edilmesi Hakkında Karar (Karar Sayısı: 12057)",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-3.pdf",
+   "alanlar": [
+    "İdare"
+   ],
+   "onem": 2,
+   "rgSayi": "33444"
+  },
+  {
+   "id": "rg-20261128-20261128-4pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Sınır ve Koordinatları Gösterilen Alanın Bursa Teknik Üniversitesi Teknoloji Geliştirme Bölgesi Bursa INNOHUB Ek Alanı Olarak Tespit Edilmesi Hakkında Karar (Karar Sayısı: 12058)",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-4.pdf",
+   "alanlar": [
+    "İdare"
+   ],
+   "onem": 2,
+   "rgSayi": "33444"
+  },
+  {
+   "id": "rg-20261128-20261128-5pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "6802 Sayılı Gider Vergileri Kanununun 34 üncü Maddesinin Beşinci Fıkrasında Belirtilen Vergi Oranının Yeniden Belirlenmesi Hakkındaki 30/4/2026 Tarihli ve 11263 Sayılı Cumhurbaşkanı Kararının Eki Kararda Değişiklik Yapılması Hakkında Karar (Karar Sayısı: 12059)",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-5.pdf",
+   "alanlar": [
+    "Vergi"
+   ],
+   "onem": 2,
+   "rgSayi": "33444"
+  },
+  {
+   "id": "rg-20261128-20261128-16pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Özelleştirme İdaresi Başkanlığı ile İlgili Kararlar (Karar Sayısı: 12070, 12071, 12072, 12073, 12074)",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-16.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33444"
+  },
+  {
+   "id": "rg-20261128-20261128-17pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Bazı Kamu Kurum ve Kuruluşlarına Ait Dolu ve Boş Kadrolarda Değişiklik Yapılması Hakkında Karar (Karar: 2026/413)",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-17.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33444"
+  },
+  {
+   "id": "rg-20261128-20261128-18pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Bazı Kamu İktisadi Teşebbüslerine Ait Kadro ve Pozisyonların İptali ve İhdası Hakkında Karar (Karar: 2026/414)",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-18.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33444"
+  },
+  {
+   "id": "rg-20261128-20261128-6pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "400 kV (Gölbaşı-Sincan Brş.N.)-(Bağlum-Sincan Brş.N.) Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12060)",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-6.pdf",
+   "alanlar": [
+    "Ticaret",
+    "Gayrimenkul"
+   ],
+   "onem": 1,
+   "rgSayi": "33444"
+  },
+  {
+   "id": "rg-20261128-20261128-7pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "154 kV Kilis-Elbeyli Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12061)",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-7.pdf",
+   "alanlar": [
+    "Ticaret",
+    "Gayrimenkul"
+   ],
+   "onem": 1,
+   "rgSayi": "33444"
+  },
+  {
+   "id": "rg-20261128-20261128-8pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "154 kV (Beylikköprü-DDY Beylikköprü) Brş.N. Gürsöğüt HES Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12062)",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-8.pdf",
+   "alanlar": [
+    "Ticaret",
+    "Gayrimenkul"
+   ],
+   "onem": 1,
+   "rgSayi": "33444"
+  },
+  {
+   "id": "rg-20261128-20261128-9pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "154 kV (Pınarhisar-Traçim) Brş.N.-Pagder Aslan OSB Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12063)",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-9.pdf",
+   "alanlar": [
+    "Ticaret",
+    "Gayrimenkul"
+   ],
+   "onem": 1,
+   "rgSayi": "33444"
+  },
+  {
+   "id": "rg-20261128-20261128-10pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "154 kV (Çifteler TM-Kırka TM) Brş.N.-Adatoprakpınar DGES TM Girdi-Çıktı Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12064)",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-10.pdf",
+   "alanlar": [
+    "Ticaret",
+    "Gayrimenkul"
+   ],
+   "onem": 1,
+   "rgSayi": "33444"
+  },
+  {
+   "id": "rg-20261128-20261128-11pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "154 kV Yeni Mağazacılık Afyon GES (Piribeyli GES) TM-Yunak TM Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12065)",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-11.pdf",
+   "alanlar": [
+    "Ticaret",
+    "Gayrimenkul"
+   ],
+   "onem": 1,
+   "rgSayi": "33444"
+  },
+  {
+   "id": "rg-20261128-20261128-12pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "154 kV Demirli RES TM-(Kızılırmak TM-Kırşehir 2 TM) Girdi-Çıktı (A) Enerji İletim Hattı ve 154 kV Demirli RES TM-(Kızılırmak TM-Kırşehir 2 TM) Girdi-Çıktı (B) Enerji İletim Hattı Projeleri Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12066)",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-12.pdf",
+   "alanlar": [
+    "Ticaret",
+    "Gayrimenkul"
+   ],
+   "onem": 1,
+   "rgSayi": "33444"
+  },
+  {
+   "id": "rg-20261128-20261128-13pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "154 kV Parmakören Müstakil DGES TM-Gediz TM Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12067)",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-13.pdf",
+   "alanlar": [
+    "Ticaret",
+    "Gayrimenkul"
+   ],
+   "onem": 1,
+   "rgSayi": "33444"
+  },
+  {
+   "id": "rg-20261128-20261128-14pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Kamulaştırma Bilgileri Yer Alan Taşınmazın, İzmir İli, Ödemiş İlçesi, Suçıktı Mahallesinde Meydana Gelen Afet Nedeniyle Hak Sahibi Olan Afetzedelerin Barınma İhtiyacının Karşılanması Amacıyla Afet ve Acil Durum Yönetimi Başkanlığı Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12068)",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-14.pdf",
+   "alanlar": [
+    "Gayrimenkul"
+   ],
+   "onem": 1,
+   "rgSayi": "33444"
+  },
+  {
+   "id": "rg-20261128-20261128-15pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "CNG İstasyon Yeri Yapımı Amacıyla Rize İlinde Bulunan Taşınmazın Enerji Piyasası Düzenleme Kurumu Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12069)",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-15.pdf",
+   "alanlar": [
+    "Gayrimenkul"
+   ],
+   "onem": 1,
+   "rgSayi": "33444"
+  },
+  {
+   "id": "rg-20261128-20261128-19pdf",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Fintlix Elektronik Para ve Ödeme Hizmetleri A.Ş.’nin Faaliyet İzninin İptal Edilmesine İlişkin Karar",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-19.pdf",
+   "alanlar": [
+    "Ticaret"
+   ],
+   "onem": 1,
+   "rgSayi": "33444"
+  },
+  {
+   "id": "rg-20261128-20261128-20pdf",
+   "kaynak": "rg",
+   "tur": "Kurul Kararı",
+   "baslik": "Enerji Piyasası Düzenleme Kurulunun 26/11/2026 Tarihli ve 15074 Sayılı Kararı",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-20.pdf",
+   "alanlar": [],
+   "onem": 1,
+   "rgSayi": "33444"
+  },
+  {
+   "id": "rg-20261128-20261128-21pdf",
+   "kaynak": "rg",
+   "tur": "Kurul Kararı",
+   "baslik": "Enerji Piyasası Düzenleme Kurulunun 26/11/2026 Tarihli ve 15075 Sayılı Kararı",
+   "ozet": "",
+   "tarih": "2026-11-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-21.pdf",
+   "alanlar": [],
+   "onem": 1,
+   "rgSayi": "33444"
+  },
   {
    "id": "rg-20261127-20261127-1pdf",
    "kaynak": "rg",
