@@ -1,13 +1,12 @@
 {
  "surum": 1,
- "guncelleme": "2026-11-28T20:53+03:00",
+ "guncelleme": "2026-11-29T15:34+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
-   "gun": 12,
+   "gun": 13,
    "hata": [
-    "2026-11-20: <urlopen error timed out>",
-    "2026-11-15: <urlopen error timed out>"
+    "2026-11-25: <urlopen error timed out>"
    ]
   },
   "aym": {
@@ -20,6 +19,21 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "rg-20261129-20261129-1htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Mersin Büyükşehir Belediyesi İmar Yönetmeliği",
+   "ozet": "",
+   "tarih": "2026-11-29",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261129-1.htm",
+   "alanlar": [
+    "İdare",
+    "Gayrimenkul"
+   ],
+   "onem": 2,
+   "rgSayi": "33445"
+  },
   {
    "id": "rg-20261128-20261128-22pdf",
    "kaynak": "rg",
@@ -11015,91 +11029,6 @@
    ],
    "onem": 1,
    "rgSayi": "33386"
-  },
-  {
-   "id": "aym-4593bc9f-6b66-4a4c-8fbf-6e3c86757ff8",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Aydın Toksöz başvurusu",
-   "ozet": "Başvuru, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2022/104137",
-   "tarih": "2026-09-29",
-   "kararTarihi": "2026-04-08",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjQ1OTNiYzlmLTZiNjYtNGE0Yy04ZmJmLTZlM2M4Njc1N2ZmOA&type=BireyselBasvuru",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2022/104137"
-  },
-  {
-   "id": "aym-2e7e43a8-0b05-447b-802e-e4ab9ba6a31b",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Gülşah Kale başvurusu",
-   "ozet": "Başvuru, işe iade davasında altı aylık kıdem koşulu sağlanmasına rağmen kararın sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2022/90210",
-   "tarih": "2026-09-29",
-   "kararTarihi": "2026-04-08",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjJlN2U0M2E4LTBiMDUtNDQ3Yi04MDJlLWU0YWI5YmE2YTMxYg&type=BireyselBasvuru",
-   "alanlar": [
-    "İş"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2022/90210"
-  },
-  {
-   "id": "aym-067aa7b1-5912-4975-abec-5161d72f63d9",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Refik Bayhan başvurusu",
-   "ozet": "Başvuru, özel bir şirketin kurucu temsilcisi olan ortağın özel eğitim kurumu açma başvurusunun reddine dair işleme karşı açtığı davada sonuca etkili iddianın kararda karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2022/44330",
-   "tarih": "2026-09-29",
-   "kararTarihi": "2026-04-09",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjA2N2FhN2IxLTU5MTItNDk3NS1hYmVjLTUxNjFkNzJmNjNkOQ&type=BireyselBasvuru",
-   "alanlar": [
-    "Ticaret"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2022/44330"
-  },
-  {
-   "id": "rg-20260929-20260929-1htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Giresun Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-09-29",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/09/20260929-1.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33385"
-  },
-  {
-   "id": "rg-20260929-20260929-2htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Karabük Üniversitesi Çocuk Gelişimi Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-09-29",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/09/20260929-2.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33385"
   }
  ]
 }
