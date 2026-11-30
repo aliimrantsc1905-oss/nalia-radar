@@ -1,12 +1,11 @@
 {
  "surum": 1,
- "guncelleme": "2026-11-30T17:26+03:00",
+ "guncelleme": "2026-12-01T01:56+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
-   "gun": 12,
+   "gun": 13,
    "hata": [
-    "2026-11-26: <urlopen error timed out>",
     "2026-11-21: <urlopen error timed out>"
    ]
   },
@@ -20,6 +19,156 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "rg-20261201-20261201-3pdf",
+   "kaynak": "rg",
+   "tur": "AYM Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2025/254, K: 2026/178 Sayılı Kararı",
+   "ozet": "",
+   "tarih": "2026-12-01",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-3.pdf",
+   "alanlar": [
+    "Anayasa"
+   ],
+   "onem": 3,
+   "rgSayi": "33447",
+   "esasNo": "2025/254",
+   "kararNo": "2026/178"
+  },
+  {
+   "id": "rg-20261201-20261201-4pdf",
+   "kaynak": "rg",
+   "tur": "AYM Kararı",
+   "baslik": "Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2026/29, K: 2026/194 Sayılı Kararı",
+   "ozet": "",
+   "tarih": "2026-12-01",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-4.pdf",
+   "alanlar": [
+    "Anayasa"
+   ],
+   "onem": 3,
+   "rgSayi": "33447",
+   "esasNo": "2026/29",
+   "kararNo": "2026/194"
+  },
+  {
+   "id": "rg-20261201-20261201-5pdf",
+   "kaynak": "rg",
+   "tur": "AYM Kararı",
+   "baslik": "Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2026/47, K: 2026/195 Sayılı Kararı",
+   "ozet": "",
+   "tarih": "2026-12-01",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-5.pdf",
+   "alanlar": [
+    "Anayasa"
+   ],
+   "onem": 3,
+   "rgSayi": "33447",
+   "esasNo": "2026/47",
+   "kararNo": "2026/195"
+  },
+  {
+   "id": "rg-20261201-20261201-6pdf",
+   "kaynak": "rg",
+   "tur": "AYM Kararı",
+   "baslik": "Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2026/9, K: 2026/197 Sayılı Kararı",
+   "ozet": "",
+   "tarih": "2026-12-01",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-6.pdf",
+   "alanlar": [
+    "Anayasa"
+   ],
+   "onem": 3,
+   "rgSayi": "33447",
+   "esasNo": "2026/9",
+   "kararNo": "2026/197"
+  },
+  {
+   "id": "rg-20261201-20261201-7pdf",
+   "kaynak": "rg",
+   "tur": "AYM Kararı",
+   "baslik": "Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2026/80, K: 2026/202 Sayılı Kararı",
+   "ozet": "",
+   "tarih": "2026-12-01",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-7.pdf",
+   "alanlar": [
+    "Anayasa"
+   ],
+   "onem": 3,
+   "rgSayi": "33447",
+   "esasNo": "2026/80",
+   "kararNo": "2026/202"
+  },
+  {
+   "id": "rg-20261201-20261201-8pdf",
+   "kaynak": "rg",
+   "tur": "AYM Kararı",
+   "baslik": "Anayasa Mahkemesinin 29/9/2026 Tarihli ve E: 2026/62, K: 2026/211 Sayılı Kararı",
+   "ozet": "",
+   "tarih": "2026-12-01",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-8.pdf",
+   "alanlar": [
+    "Anayasa"
+   ],
+   "onem": 3,
+   "rgSayi": "33447",
+   "esasNo": "2026/62",
+   "kararNo": "2026/211"
+  },
+  {
+   "id": "rg-20261201-20261201-9pdf",
+   "kaynak": "rg",
+   "tur": "AYM Kararı",
+   "baslik": "Anayasa Mahkemesinin 21/10/2026 Tarihli ve E: 2026/163, K: 2026/234 Sayılı Kararı",
+   "ozet": "",
+   "tarih": "2026-12-01",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-9.pdf",
+   "alanlar": [
+    "Anayasa"
+   ],
+   "onem": 3,
+   "rgSayi": "33447",
+   "esasNo": "2026/163",
+   "kararNo": "2026/234"
+  },
+  {
+   "id": "rg-20261201-20261201-10pdf",
+   "kaynak": "rg",
+   "tur": "Yargıtay Kararı",
+   "baslik": "Yargıtay 9. Hukuk Dairesine Ait Kararlar",
+   "ozet": "",
+   "tarih": "2026-12-01",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-10.pdf",
+   "alanlar": [],
+   "onem": 3,
+   "rgSayi": "33447"
+  },
+  {
+   "id": "rg-20261201-20261201-1htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Düzce Üniversitesi Süs ve Tıbbi Bitkiler Üretim Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-01",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-1.htm",
+   "alanlar": [
+    "İdare"
+   ],
+   "onem": 1,
+   "rgSayi": "33447"
+  },
+  {
+   "id": "rg-20261201-20261201-2pdf",
+   "kaynak": "rg",
+   "tur": "Kurul Kararı",
+   "baslik": "Kamu Kurum ve Kuruluşları Tarafından Yapılan Genel Amaçlı Malî Raporlamanın Kavramsal Çerçevesi",
+   "ozet": "",
+   "tarih": "2026-12-01",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-2.pdf",
+   "alanlar": [],
+   "onem": 1,
+   "rgSayi": "33447"
+  },
   {
    "id": "aym-b11caabd-b91c-438f-953d-8e3ef4d488c0",
    "kaynak": "aym",
@@ -1975,7 +2124,9 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2021/22990"
+   "basvuruNo": "2021/22990",
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261126-11.pdf",
+   "rgSayi": "33442"
   },
   {
    "id": "aym-95f5be1b-a385-4915-959d-0ac3a3f0d518",
@@ -1994,7 +2145,9 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2022/101643"
+   "basvuruNo": "2022/101643",
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261126-7.pdf",
+   "rgSayi": "33442"
   },
   {
    "id": "aym-b5738784-9a92-4bca-befd-3c3807345e99",
@@ -2013,7 +2166,9 @@
    "onem": 3,
    "esasNo": "2025/211",
    "kararNo": "2026/146",
-   "basvuruNo": null
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261126-5.pdf",
+   "rgSayi": "33442"
   },
   {
    "id": "aym-739ac0b0-9f83-4ab6-8bdc-f325f41e03a2",
@@ -2032,7 +2187,9 @@
    "onem": 3,
    "esasNo": "2026/129",
    "kararNo": "2026/191",
-   "basvuruNo": null
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261126-6.pdf",
+   "rgSayi": "33442"
   },
   {
    "id": "rg-20261126-20261126-4htm",
@@ -2104,7 +2261,9 @@
    "onem": 2,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2021/63186"
+   "basvuruNo": "2021/63186",
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261126-8.pdf",
+   "rgSayi": "33442"
   },
   {
    "id": "rg-20261126-20261126-1htm",
@@ -2693,9 +2852,7 @@
    "onem": 3,
    "esasNo": "2025/144",
    "kararNo": "2026/164",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261117-3.pdf",
-   "rgSayi": "33433"
+   "basvuruNo": null
   },
   {
    "id": "rg-20261117-20261117-1htm",
@@ -11479,242 +11636,6 @@
    "alanlar": [],
    "onem": 2,
    "rgSayi": "33388"
-  },
-  {
-   "id": "rg-20261001-20261001-3-2pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Birleşmiş Milletler Güvenlik Konseyinin 1267 (1999), 1988 (2011), 1989 (2011) ve 2253 (2015) Sayılı Kararlarıyla Listelenen Kişi, Kuruluş veya Organizasyonların Tasarrufunda Bulunan Malvarlığının Dondurulması Hakkındaki 30/9/2013 Tarihli ve 2013/5428 Sayılı Bakanlar Kurulu Kararının Eki (1) Sayılı Listede Değişiklik Yapılmasına İlişkin Karar (Karar Sayısı: 11821)",
-   "ozet": "",
-   "tarih": "2026-10-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-3-2.pdf",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33387"
-  },
-  {
-   "id": "rg-20261001-20261001-3-3pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 11822)",
-   "ozet": "",
-   "tarih": "2026-10-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-3-3.pdf",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33387"
-  },
-  {
-   "id": "rg-20261001-20261001-4pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "İstanbul Teknik Üniversitesi Arı Teknokent Teknoloji Geliştirme Bölgesinin (İTÜ Ayazağa Arı Teknokent-1) Sınır ve Koordinatlarının Ekli Kroki ile Listede Gösterildiği Şekilde Değiştirilmesi Hakkında Karar (Karar Sayısı: 11823)",
-   "ozet": "",
-   "tarih": "2026-10-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-4.pdf",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 2,
-   "rgSayi": "33387"
-  },
-  {
-   "id": "rg-20261001-20261001-11pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Afyonkarahisar İlinde Bulunan Bazı Yerlerde Arazi Toplulaştırması ve Tarla İçi Geliştirme Hizmetleri Yapılması Hakkında Karar (Karar Sayısı: 11830)",
-   "ozet": "",
-   "tarih": "2026-10-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-11.pdf",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33387"
-  },
-  {
-   "id": "rg-20261001-20261001-12pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Sürekli Görevle Yurt Dışında Bulunan Memurlara Ödenecek Aylıklara İlişkin Kararda Değişiklik Yapılmasına Dair Karar (Karar Sayısı: 11831)",
-   "ozet": "",
-   "tarih": "2026-10-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-12.pdf",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33387"
-  },
-  {
-   "id": "rg-20261001-20261001-13pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "6245 Sayılı Harcırah Kanununun 46 ncı Maddesinin Birinci Fıkrasının (c) Bendi Uyarınca Yurtdışı Yer Değiştirme Giderinin Mesafeye Göre Değişen Kısmının Hesaplanmasında Esas Alınan Cetvellerin Uygulamaya Konulması Hakkında Karar (Karar Sayısı: 11832)",
-   "ozet": "",
-   "tarih": "2026-10-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-13.pdf",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33387"
-  },
-  {
-   "id": "rg-20261001-20261001-14pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslarda Değişiklik Yapılmasına Dair Esaslar (Karar Sayısı: 11833)",
-   "ozet": "",
-   "tarih": "2026-10-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-14.pdf",
-   "alanlar": [
-    "Borçlar"
-   ],
-   "onem": 2,
-   "rgSayi": "33387"
-  },
-  {
-   "id": "rg-20261001-20261001-1htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Jandarma Genel Komutanlığı Vardiya Yatakhaneleri, Gazinolar, Sosyal Tesisler ve Eğitim Merkezleri Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-1.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33387"
-  },
-  {
-   "id": "rg-20261001-20261001-1-1htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Taşınmaz Ticareti Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-1-1.htm",
-   "alanlar": [
-    "Gayrimenkul"
-   ],
-   "onem": 2,
-   "rgSayi": "33387"
-  },
-  {
-   "id": "rg-20261001-20261001-3htm",
-   "kaynak": "rg",
-   "tur": "Tebliğ",
-   "baslik": "Türk Gıda Kodeksi Distile Alkollü İçkiler Tebliği (No: 2026/18)",
-   "ozet": "",
-   "tarih": "2026-10-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-3.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33387"
-  },
-  {
-   "id": "rg-20261001-20261001-5pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Adıyaman-Diyarbakır Petrol ve Doğal Gaz Arama ve Üretim Projesi Kapsamında Petrol ve Doğal Gaz Arama ve Üretim Faaliyetlerini Gerçekleştirmek Amacıyla Ekli Haritada Gösterilen Ruhsat Alanlarında; Lokasyon Alanı ve Yolu, Petrol ve Doğal Gaz Boru Hattı, Enerji Nakil Hattı, Üretim Kampları, İdari Kampüs Alanları ve Depolama Tesisleri Yapımı İçin İhtiyaç Duyulan Bazı Taşınmazların Türkiye Petrolleri Anonim Ortaklığı Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11824)",
-   "ozet": "",
-   "tarih": "2026-10-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-5.pdf",
-   "alanlar": [
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33387"
-  },
-  {
-   "id": "rg-20261001-20261001-6pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Batman-Şırnak Petrol ve Doğal Gaz Arama ve Üretim Projesi Kapsamında Petrol ve Doğal Gaz Arama ve Üretim Faaliyetlerini Gerçekleştirmek Amacıyla Ekli Haritada Gösterilen Ruhsat Alanlarında; Lokasyon Alanı ve Yolu, Petrol ve Doğal Gaz Boru Hattı, Enerji Nakil Hattı, Üretim Kampları, İdari Kampüs Alanları ve Depolama Tesisleri Yapımı İçin İhtiyaç Duyulan Bazı Taşınmazların Türkiye Petrolleri Anonim Ortaklığı Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11825)",
-   "ozet": "",
-   "tarih": "2026-10-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-6.pdf",
-   "alanlar": [
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33387"
-  },
-  {
-   "id": "rg-20261001-20261001-7pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Giresun İli, Tirebolu, Şebinkarahisar ve Alucra İlçelerinde Kurulacak RMS-A Doğal Gaz Dağıtım Tesislerinin Yapımı Amacıyla, Bazı Taşınmazların Enerji Piyasası Düzenleme Kurumu Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11826)",
-   "ozet": "",
-   "tarih": "2026-10-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-7.pdf",
-   "alanlar": [
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33387"
-  },
-  {
-   "id": "rg-20261001-20261001-8pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Karadeniz Petrol ve Doğal Gaz Arama ve Üretim Projesi Kapsamında Petrol ve Doğal Gaz Arama ve Üretim Faaliyetlerini Gerçekleştirmek Amacıyla Ekli Haritada Gösterilen Ruhsat Alanlarında; Lokasyon Alanı ve Yolu, Petrol ve Doğal Gaz Boru Hattı, Enerji Nakil Hattı, Üretim Kampları, İdari Kampüs Alanları ve Depolama Tesisleri Yapımı İçin İhtiyaç Duyulan Bazı Taşınmazların Türkiye Petrolleri Anonim Ortaklığı Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11827)",
-   "ozet": "",
-   "tarih": "2026-10-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-8.pdf",
-   "alanlar": [
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33387"
-  },
-  {
-   "id": "rg-20261001-20261001-9pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Kars İli, Merkez İlçesi, Kaleiçi Mahallesi Sınırları İçerisinde Yer Alan Bazı Taşınmazların, Tarihi Dokunun Korunması Projesinin Gerçekleştirilmesi Amacıyla Kars İl Özel İdaresi Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11828)",
-   "ozet": "",
-   "tarih": "2026-10-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-9.pdf",
-   "alanlar": [
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33387"
-  },
-  {
-   "id": "rg-20261001-20261001-10pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Kars Çayı Havzası Sulaması 1. Merhale Projesi (DAP) Kapsamındaki Kars Barajı Sulaması 1. Kısım İnşaatının Yapımı Amacıyla Bazı Taşınmazların Devlet Su İşleri Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11829)",
-   "ozet": "",
-   "tarih": "2026-10-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-10.pdf",
-   "alanlar": [
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33387"
-  },
-  {
-   "id": "rg-20261001-20261001-0pdf",
-   "kaynak": "rg",
-   "tur": "Atama Kararı",
-   "baslik": "Cumhurbaşkanlığı Tarafından Yapılan Atamalar Hakkında Kararlar (Karar: 2026/321, 322)",
-   "ozet": "",
-   "tarih": "2026-10-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-0.pdf",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33387"
-  },
-  {
-   "id": "rg-20261001-20261001-2htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Ufuk Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliği",
-   "ozet": "",
-   "tarih": "2026-10-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-2.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33387"
   }
  ]
 }
