@@ -1,12 +1,12 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-02T00:58+03:00",
+ "guncelleme": "2026-12-02T10:18+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
    "gun": 13,
    "hata": [
-    "2026-11-28: <urlopen error timed out>"
+    "2026-11-22: <urlopen error timed out>"
    ]
   },
   "aym": {
@@ -20,115 +20,251 @@
  },
  "kayitlar": [
   {
-   "id": "rg-20261202-20261202-2pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2025/164, K: 2026/105 Sayılı Kararı",
-   "ozet": "",
+   "id": "aym-70f3dbcd-b4d4-494a-b40e-a62f7314651b",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Abdulkadir Kaplan ve Diğerleri başvurusu",
+   "ozet": "Başvuru, riskli alan ilan etme işleminin Resmî Gazete'de ilanen tebliğ edilmesi üzerine öğrenme tarihi esas alınarak açılan davanın süre aşımı yönünden reddi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir.",
+   "sonuc": "Esas (İhlal)",
+   "etiket": "B. No: 2021/55302",
    "tarih": "2026-12-02",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-2.pdf",
+   "kararTarihi": "2026-05-12",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjcwZjNkYmNkLWI0ZDQtNDk0YS1iNDBlLWE2MmY3MzE0NjUxYg&type=BireyselBasvuru",
    "alanlar": [
     "Anayasa"
    ],
    "onem": 3,
-   "rgSayi": "33448",
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2021/55302",
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-8.pdf",
+   "rgSayi": "33448"
+  },
+  {
+   "id": "aym-5a280906-cea5-475c-ab2b-b7751c31d2da",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Hüseyin Hüseyinoğlu başvurusu",
+   "ozet": "Başvuru, sicile şerh düşülmesi suretiyle gerçekleştirilen elkoyma tedbirinin uzun sürmesi nedeniyle mülkiyet hakkıyla bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasına ilişkindir.",
+   "sonuc": "Esas (İhlal)",
+   "etiket": "B. No: 2025/47669",
+   "tarih": "2026-12-02",
+   "kararTarihi": "2026-11-04",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjVhMjgwOTA2LWNlYTUtNDc1Yy1hYjJiLWI3NzUxYzMxZDJkYQ&type=BireyselBasvuru",
+   "alanlar": [
+    "Anayasa"
+   ],
+   "onem": 3,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2025/47669"
+  },
+  {
+   "id": "aym-ca9cc664-dfeb-4a22-8795-92d7cd5e181e",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Niğmet Hayvancılık Gıda Sanayi ve Ticaret Ltd.şti. başvurusu",
+   "ozet": "Başvuru, icranın geri bırakılması için teminat olarak yatırılan paranın nemalandırılmaması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir.",
+   "sonuc": "Esas (İhlal)",
+   "etiket": "B. No: 2022/97356",
+   "tarih": "2026-12-02",
+   "kararTarihi": "2026-11-04",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmNhOWNjNjY0LWRmZWItNGEyMi04Nzk1LTkyZDdjZDVlMTgxZQ&type=BireyselBasvuru",
+   "alanlar": [
+    "Anayasa"
+   ],
+   "onem": 3,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2022/97356"
+  },
+  {
+   "id": "aym-d23170aa-9e27-4776-9a06-2f5c04f068e5",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Ali Tekin (2) başvurusu",
+   "ozet": "Başvuru; kamulaştırma bedelinin bulunduğu banka hesabına ihtiyati tedbir konulması sonucunda bedelin ödenmemesi ve vadesiz mevduat hesabında bekletilerek değer kaybına uğratılması nedeniyle mülkiyet hakkının, yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir.",
+   "sonuc": "Esas (İhlal)",
+   "etiket": "B. No: 2021/5383",
+   "tarih": "2026-12-02",
+   "kararTarihi": "2026-09-03",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmQyMzE3MGFhLTllMjctNDc3Ni05YTA2LTJmNWMwNGYwNjhlNQ&type=BireyselBasvuru",
+   "alanlar": [
+    "İcra",
+    "Gayrimenkul",
+    "Anayasa"
+   ],
+   "onem": 3,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2021/5383"
+  },
+  {
+   "id": "aym-46e80450-07c4-4dff-9933-0a2faf786375",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Mustafa Kazma başvurusu",
+   "ozet": "Başvuru, icra veznesine yatırılan satış bedelinin değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir.",
+   "sonuc": "Esas (İhlal)",
+   "etiket": "B. No: 2020/16759",
+   "tarih": "2026-12-02",
+   "kararTarihi": "2026-09-03",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjQ2ZTgwNDUwLTA3YzQtNGRmZi05OTMzLTBhMmZhZjc4NjM3NQ&type=BireyselBasvuru",
+   "alanlar": [
+    "İcra",
+    "Anayasa"
+   ],
+   "onem": 3,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2020/16759"
+  },
+  {
+   "id": "aym-8291e350-36de-2291-f64a-ccce68d6e42c",
+   "kaynak": "aym",
+   "tur": "AYM Norm Denetimi",
+   "baslik": "2942 sayılı Kamulaştırma Kanunu",
+   "ozet": "4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu’nun 24/5/2013 tarihli ve 6487 sayılı Kanun’un 21. maddesiyle başlığı ile birlikte değiştirilen geçici 6. maddesinin on birinci fıkrasının Anayasa’nın 5. ve 35. maddelerine aykırılığı ileri sürülerek iptaline karar verilmesi talebidir.",
+   "sonuc": "Esas - İptal (yürürlüğü ertelendi)",
+   "etiket": "E. 2025/164, K. 2026/105",
+   "tarih": "2026-12-02",
+   "kararTarihi": "2026-05-13",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjgyOTFlMzUwLTM2ZGUtMjI5MS1mNjRhLWNjY2U2OGQ2ZTQyYw&type=NormDenetimi",
+   "alanlar": [
+    "Gayrimenkul"
+   ],
+   "onem": 3,
    "esasNo": "2025/164",
-   "kararNo": "2026/105"
+   "kararNo": "2026/105",
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-2.pdf",
+   "rgSayi": "33448"
   },
   {
-   "id": "rg-20261202-20261202-3pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2026/15, K: 2026/144 Sayılı Kararı",
-   "ozet": "",
+   "id": "aym-d9742258-6d60-4cb0-84d6-9ebf7956dcbc",
+   "kaynak": "aym",
+   "tur": "AYM Norm Denetimi",
+   "baslik": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+   "ozet": "20/6/2012 tarihli ve 6331 sayılı İş Sağlığı ve Güvenliği Kanunu’nun 18/6/2025 tarihli ve 7551 sayılı Kanun’un 19. maddesiyle yeniden düzenlenen ek 1. maddesinin Anayasa’nın 70., 104. ve 138. maddelerine aykırılığı ileri sürülerek iptaline ve yürürlüğünün durdurulmasına karar verilmesi talebidir.",
+   "sonuc": "Esas - Ret",
+   "etiket": "E. 2026/119, K. 2026/233",
    "tarih": "2026-12-02",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-3.pdf",
+   "kararTarihi": "2026-10-21",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmQ5NzQyMjU4LTZkNjAtNGNiMC04NGQ2LTllYmY3OTU2ZGNiYw&type=NormDenetimi",
    "alanlar": [
-    "Anayasa"
+    "İş"
    ],
    "onem": 3,
-   "rgSayi": "33448",
-   "esasNo": "2026/15",
-   "kararNo": "2026/144"
-  },
-  {
-   "id": "rg-20261202-20261202-4pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2026/64, K: 2026/180 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-12-02",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-4.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33448",
-   "esasNo": "2026/64",
-   "kararNo": "2026/180"
-  },
-  {
-   "id": "rg-20261202-20261202-5pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2025/7, K: 2026/196 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-12-02",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-5.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33448",
-   "esasNo": "2025/7",
-   "kararNo": "2026/196"
-  },
-  {
-   "id": "rg-20261202-20261202-6pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 21/10/2026 Tarihli ve E: 2026/157, K: 2026/230 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-12-02",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-6.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33448",
-   "esasNo": "2026/157",
-   "kararNo": "2026/230"
-  },
-  {
-   "id": "rg-20261202-20261202-7pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 21/10/2026 Tarihli ve E: 2026/119, K: 2026/233 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-12-02",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-7.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33448",
    "esasNo": "2026/119",
-   "kararNo": "2026/233"
+   "kararNo": "2026/233",
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-7.pdf",
+   "rgSayi": "33448"
   },
   {
-   "id": "rg-20261202-20261202-8pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 12/5/2026 Tarihli ve 2021/55302 Başvuru Numaralı Kararı",
-   "ozet": "",
+   "id": "aym-3444526e-a993-468a-9dc8-ce7367f443e0",
+   "kaynak": "aym",
+   "tur": "AYM Norm Denetimi",
+   "baslik": "6100 sayılı Hukuk Muhakemeleri Kanunu m.166",
+   "ozet": "12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 166. maddesinin (1) numaralı fıkrasının birinci cümlesinde yer alan “ …aynı düzey ve sıfattaki … ” ibaresinin Anayasa’nın 36. ve 141. maddelerine aykırılığı ileri sürülerek iptaline karar verilmesi talebidir.",
+   "sonuc": "Esas - Ret",
+   "etiket": "E. 2026/157, K. 2026/230",
    "tarih": "2026-12-02",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-8.pdf",
+   "kararTarihi": "2026-10-21",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjM0NDQ1MjZlLWE5OTMtNDY4YS05ZGM4LWNlNzM2N2Y0NDNlMA&type=NormDenetimi",
    "alanlar": [
     "Anayasa"
    ],
    "onem": 3,
-   "rgSayi": "33448",
-   "basvuruNo": "2021/55302"
+   "esasNo": "2026/157",
+   "kararNo": "2026/230",
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-6.pdf",
+   "rgSayi": "33448"
+  },
+  {
+   "id": "aym-b2bbd4f4-091a-104a-15a9-cf2807d9c0c2",
+   "kaynak": "aym",
+   "tur": "AYM Norm Denetimi",
+   "baslik": "4721 sayılı Türk Medeni Kanunu m.409",
+   "ozet": "22/11/2001 tarihli ve 4721 sayılı Türk Medeni Kanunu’nun 409. maddesinin ikinci fıkrasının birinci cümlesinin Anayasa’nın 2., 12., 13., 17., 19. ve 20. maddelerine aykırılığı ileri sürülerek iptaline karar verilmesi talebidir.",
+   "sonuc": "Esas - Ret",
+   "etiket": "E. 2025/7, K. 2026/196",
+   "tarih": "2026-12-02",
+   "kararTarihi": "2026-09-08",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmIyYmJkNGY0LTA5MWEtMTA0YS0xNWE5LWNmMjgwN2Q5YzBjMg&type=NormDenetimi",
+   "alanlar": [
+    "Aile"
+   ],
+   "onem": 3,
+   "esasNo": "2025/7",
+   "kararNo": "2026/196",
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-5.pdf",
+   "rgSayi": "33448"
+  },
+  {
+   "id": "aym-f6903f22-eb42-4de0-a0eb-4b9e6c68a822",
+   "kaynak": "aym",
+   "tur": "AYM Norm Denetimi",
+   "baslik": "6361 sayılı Finansal Kiralama, Faktoring , Finansman ve Tasarruf Finansman Şirketleri Kanunu",
+   "ozet": "21/11/2012 tarihli ve 6361 sayılı Finansal Kiralama, Faktoring , Finansman ve Tasarruf Finansman Şirketleri Kanunu’na 8/4/2022 tarihli ve 7394 sayılı Kanun’un 34. maddesiyle eklenen geçici 9. maddenin (3) numaralı fıkrasında yer alan “ …sahiplerinden ve/veya… ” ve “ …ya da sahiplerinin… ” ibarelerinin Anayasa ’ nın 2. maddesine aykırılığı ileri sürülerek iptallerine karar verilmesi talebi dir.",
+   "sonuc": "Esas - İptal",
+   "etiket": "E. 2026/64, K. 2026/180",
+   "tarih": "2026-12-02",
+   "kararTarihi": "2026-07-28",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmY2OTAzZjIyLWViNDItNGRlMC1hMGViLTRiOWU2YzY4YTgyMg&type=NormDenetimi",
+   "alanlar": [
+    "Ticaret"
+   ],
+   "onem": 3,
+   "esasNo": "2026/64",
+   "kararNo": "2026/180",
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-4.pdf",
+   "rgSayi": "33448"
+  },
+  {
+   "id": "aym-7b9397dd-d6cd-425c-b757-d9b0a8c75792",
+   "kaynak": "aym",
+   "tur": "AYM Norm Denetimi",
+   "baslik": "3213 sayılı Maden Kanunu",
+   "ozet": "4/6/1985 tarihli ve 3213 sayılı Maden Kanunu’na 10/6/2010 tarihli ve 5995 sayılı Kanun’un 17. maddesiyle eklenen ek 7. maddenin üçüncü fıkrasının birinci cümlesinin Anayasa’nın 2., 35. ve 36. maddelerine aykırılığı ileri sürülerek iptaline karar verilmesi talebidir .",
+   "sonuc": "Esas - Ret",
+   "etiket": "E. 2026/15, K. 2026/144",
+   "tarih": "2026-12-02",
+   "kararTarihi": "2026-06-25",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjdiOTM5N2RkLWQ2Y2QtNDI1Yy1iNzU3LWQ5YjBhOGM3NTc5Mg&type=NormDenetimi",
+   "alanlar": [
+    "Vergi"
+   ],
+   "onem": 3,
+   "esasNo": "2026/15",
+   "kararNo": "2026/144",
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-3.pdf",
+   "rgSayi": "33448"
+  },
+  {
+   "id": "aym-b46cda4f-a1b5-4844-b6a5-a1842ec44439",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Ahmet Bican Kırker ve Diğerleri (2) başvurusu",
+   "ozet": "Başvurular, haksız fiilden kaynaklanan tazminat davalarında ihtiyati haciz kararı verilmesi ve ihtiyati haczin uzun süredir devam etmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir.",
+   "sonuc": "Esas (İhlal Olmadığı)",
+   "etiket": "B. No: 2023/98799",
+   "tarih": "2026-12-02",
+   "kararTarihi": "2026-11-04",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmI0NmNkYTRmLWExYjUtNDg0NC1iNmE1LWExODQyZWM0NDQzOQ&type=BireyselBasvuru",
+   "alanlar": [
+    "İcra",
+    "Borçlar",
+    "Anayasa"
+   ],
+   "onem": 2,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2023/98799"
   },
   {
    "id": "rg-20261202-20261202-1htm",
