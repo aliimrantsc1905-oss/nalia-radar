@@ -1,12 +1,12 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-04T21:24+03:00",
+ "guncelleme": "2026-12-05T15:37+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
    "gun": 13,
    "hata": [
-    "2026-11-24: <urlopen error timed out>"
+    "2026-12-01: <urlopen error timed out>"
    ]
   },
   "aym": {
@@ -19,6 +19,170 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "rg-20261205-20261205-13pdf",
+   "kaynak": "rg",
+   "tur": "Yargıtay Kararı",
+   "baslik": "Yargıtay 9. Hukuk Dairesine Ait Karar",
+   "ozet": "",
+   "tarih": "2026-12-05",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-13.pdf",
+   "alanlar": [],
+   "onem": 3,
+   "rgSayi": "33451"
+  },
+  {
+   "id": "rg-20261205-20261205-1pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "İçişleri Bakanlığı (Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı) Tarafından, 30/5/1985 Tarihli ve 3212 Sayılı Kanun Kapsamında 2027 Yılında Anlaşma Akdedilmeksizin Verilebilecek Mal veya Hizmetlerin Parasal Limiti ile Cinsinin Belirlenmesine İlişkin Karar (Karar Sayısı: 12087)",
+   "ozet": "",
+   "tarih": "2026-12-05",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-1.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33451"
+  },
+  {
+   "id": "rg-20261205-20261205-2pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Çukurova Teknoloji Geliştirme Bölgesinin Sınır ve Koordinatlarının Değiştirilmesi Hakkında Karar (Karar Sayısı: 12088)",
+   "ozet": "",
+   "tarih": "2026-12-05",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-2.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33451"
+  },
+  {
+   "id": "rg-20261205-20261205-6pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Türkiye Bilimler Akademisi Tarafından Tertiplenecek Uluslararası Organizasyonlar ve Toplantılardan Cumhurbaşkanı Tarafından Belirlenenlerin Yürütülmesine Yönelik 4734 Sayılı Kamu İhale Kanununun 3 üncü Maddesinin (z) Bendi Kapsamında Yapılacak Alımlara İlişkin Usul ve Esaslar (Karar Sayısı: 12092)",
+   "ozet": "",
+   "tarih": "2026-12-05",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-6.pdf",
+   "alanlar": [
+    "İdare"
+   ],
+   "onem": 2,
+   "rgSayi": "33451"
+  },
+  {
+   "id": "rg-20261205-20261205-7pdf",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Cumhurbaşkanlığı Raportörlüğü Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-05",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-7.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33451"
+  },
+  {
+   "id": "rg-20261205-20261205-8htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Tek Kullanımlık Plastiklere İlişkin Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-05",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-8.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33451"
+  },
+  {
+   "id": "rg-20261205-20261205-9htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Emniyet Hizmetleri Sınıfı Mensupları Kıyafet Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-05",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-9.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33451"
+  },
+  {
+   "id": "rg-20261205-20261205-10htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-05",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-10.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33451"
+  },
+  {
+   "id": "rg-20261205-20261205-11pdf",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "İşkolu Tespit Kararları (No: 2026/70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81)",
+   "ozet": "",
+   "tarih": "2026-12-05",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-11.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33451"
+  },
+  {
+   "id": "rg-20261205-20261205-3pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Halkalı-Ispartakule-Çerkezköy Yüksek Standartlı Demiryolu Projesinin Km:41+120-60+435 Arasındaki Kesiminde Gerçekleştirilen Güzergâh Revizyonu Nedeniyle Bazı Taşınmazların Ulaştırma ve Altyapı Bakanlığı (Altyapı Yatırımları Genel Müdürlüğü) Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12089)",
+   "ozet": "",
+   "tarih": "2026-12-05",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-3.pdf",
+   "alanlar": [
+    "Gayrimenkul"
+   ],
+   "onem": 1,
+   "rgSayi": "33451"
+  },
+  {
+   "id": "rg-20261205-20261205-4pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Aksaray-Ulukışla-Yenice Kesimi 2. Kısım (Km: 20+400.00-55+001.00) Yüksek Standartlı Demiryolu Hattı Projesinin Belirlenen İş Programına ve Taahhüt Edilen Sürelere Uygun Şekilde Tamamlanması Amacıyla Bazı Taşınmazların Ulaştırma ve Altyapı Bakanlığı (Altyapı Yatırımları Genel Müdürlüğü) Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12090)",
+   "ozet": "",
+   "tarih": "2026-12-05",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-4.pdf",
+   "alanlar": [
+    "Gayrimenkul"
+   ],
+   "onem": 1,
+   "rgSayi": "33451"
+  },
+  {
+   "id": "rg-20261205-20261205-5pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Bayburt-Gümüşhane Havalimanı Üstyapı Tesisleri ve Müteferrik İşler İnşaatı İşi Kapsamında, Havalimanı girişinin D052 Bayburt-Erzincan Devlet Yolu Üzerinden Sağlanabilmesi İçin Devlet Yolu ile Havalimanı Yerleşkesi Arasında Bağlantı Yolu Yapılması Amacıyla Bazı Taşınmazların Ulaştırma ve Altyapı Bakanlığı (Altyapı Yatırımları Genel Müdürlüğü) Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12091)",
+   "ozet": "",
+   "tarih": "2026-12-05",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-5.pdf",
+   "alanlar": [
+    "Gayrimenkul"
+   ],
+   "onem": 1,
+   "rgSayi": "33451"
+  },
+  {
+   "id": "rg-20261205-20261205-12pdf",
+   "kaynak": "rg",
+   "tur": "Kurul Kararı",
+   "baslik": "Enerji Piyasası Düzenleme Kurulunun 19/11/2026 Tarihli ve 15046, 15048-1 ve 15048-2 Sayılı Kararları",
+   "ozet": "",
+   "tarih": "2026-12-05",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-12.pdf",
+   "alanlar": [],
+   "onem": 1,
+   "rgSayi": "33451"
+  },
   {
    "id": "rg-20261204-20261204-9pdf",
    "kaynak": "rg",
@@ -13344,168 +13508,6 @@
    "esasNo": null,
    "kararNo": null,
    "basvuruNo": "2022/102726"
-  },
-  {
-   "id": "aym-4113ebcd-2176-48db-9a9b-5ebcfa385c16",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Bahattin Önal başvurusu",
-   "ozet": "Başvuru; ceza davasında başvurucunun (sanığın) hazır bulunma talebinin reddedilerek ses ve görüntü aktarımı suretiyle duruşmaya uzaktan katılımının sağlanması nedeniyle duruşmada hazır bulunma hakkının, ceza infaz kurumundaki tutulma koşullarının sağlık durumu bakımından elverişli olmaması nedeniyle de kötü muamele yasağının ihlal edildiği iddialarına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2022/76993",
-   "tarih": "2026-10-05",
-   "kararTarihi": "2026-09-03",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjQxMTNlYmNkLTIxNzYtNDhkYi05YTliLTVlYmNmYTM4NWMxNg&type=BireyselBasvuru",
-   "alanlar": [
-    "Ceza",
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2022/76993"
-  },
-  {
-   "id": "aym-37994842-f5f4-4851-b1d5-64544e827f22",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Emel Derler başvurusu",
-   "ozet": "Başvuru, müdafinin mesleki mazeretinin kabul edilmemesi nedeniyle savunma için gerekli zaman ve kolaylıklara sahip olma hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2022/3575",
-   "tarih": "2026-10-05",
-   "kararTarihi": "2026-09-03",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjM3OTk0ODQyLWY1ZjQtNDg1MS1iMWQ1LTY0NTQ0ZTgyN2YyMg&type=BireyselBasvuru",
-   "alanlar": [
-    "Ceza"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2022/3575"
-  },
-  {
-   "id": "aym-b0067b05-2c25-4e8a-a36e-a1dabf410d11",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "İlhan Talu başvurusu",
-   "ozet": "Başvuru, kamu görevinden çıkarılan ve resen emekliye sevk edilen başvurucuya ödenen emekli aylıklarının başvurucunun emekliye ayrılma talebinin bulunmadığı gerekçesiyle iadesinin istenilmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2022/1187",
-   "tarih": "2026-10-05",
-   "kararTarihi": "2026-09-03",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmIwMDY3YjA1LTJjMjUtNGU4YS1hMzZlLWExZGFiZjQxMGQxMQ&type=BireyselBasvuru",
-   "alanlar": [
-    "İş",
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2022/1187"
-  },
-  {
-   "id": "aym-bebb0348-d3c6-48f4-87db-303245367f8e",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "İnci Alper başvurusu",
-   "ozet": "Başvuru, kamu kurumlarından olan alacağın değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2021/38479",
-   "tarih": "2026-10-05",
-   "kararTarihi": "2026-09-03",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmJlYmIwMzQ4LWQzYzYtNDhmNC04N2RiLTMwMzI0NTM2N2Y4ZQ&type=BireyselBasvuru",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2021/38479"
-  },
-  {
-   "id": "rg-20261005-20261005-1htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Ankara Medipol Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliği",
-   "ozet": "",
-   "tarih": "2026-10-05",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261005-1.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33391"
-  },
-  {
-   "id": "rg-20261005-20261005-2htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Beykoz Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-05",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261005-2.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33391"
-  },
-  {
-   "id": "rg-20261005-20261005-3htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Beykoz Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-05",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261005-3.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33391"
-  },
-  {
-   "id": "rg-20261005-20261005-4htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Burdur Mehmet Akif Ersoy Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-05",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261005-4.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33391"
-  },
-  {
-   "id": "rg-20261005-20261005-5htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Burdur Mehmet Akif Ersoy Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-05",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261005-5.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33391"
-  },
-  {
-   "id": "rg-20261005-20261005-6htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "İzmir Ekonomi Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
-   "ozet": "",
-   "tarih": "2026-10-05",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261005-6.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33391"
   }
  ]
 }
