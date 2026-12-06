@@ -1,11 +1,14 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-06T15:34+03:00",
+ "guncelleme": "2026-12-06T21:18+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
-   "gun": 14,
-   "hata": null
+   "gun": 12,
+   "hata": [
+    "2026-12-02: <urlopen error timed out>",
+    "2026-11-27: <urlopen error timed out>"
+   ]
   },
   "aym": {
    "ok": true,
@@ -1291,9 +1294,7 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2021/55302",
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-8.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": "2021/55302"
   },
   {
    "id": "aym-a48539d3-00d9-4696-9a24-26d830aa2090",
@@ -1410,9 +1411,7 @@
    "onem": 3,
    "esasNo": "2025/164",
    "kararNo": "2026/105",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-2.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-d9742258-6d60-4cb0-84d6-9ebf7956dcbc",
@@ -1431,9 +1430,7 @@
    "onem": 3,
    "esasNo": "2026/119",
    "kararNo": "2026/233",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-7.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-3444526e-a993-468a-9dc8-ce7367f443e0",
@@ -1452,9 +1449,7 @@
    "onem": 3,
    "esasNo": "2026/157",
    "kararNo": "2026/230",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-6.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-b2bbd4f4-091a-104a-15a9-cf2807d9c0c2",
@@ -1473,9 +1468,7 @@
    "onem": 3,
    "esasNo": "2025/7",
    "kararNo": "2026/196",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-5.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-f6903f22-eb42-4de0-a0eb-4b9e6c68a822",
@@ -1494,9 +1487,7 @@
    "onem": 3,
    "esasNo": "2026/64",
    "kararNo": "2026/180",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-4.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-7b9397dd-d6cd-425c-b757-d9b0a8c75792",
@@ -1515,9 +1506,7 @@
    "onem": 3,
    "esasNo": "2026/15",
    "kararNo": "2026/144",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-3.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-26d26e03-904c-4ba2-acd8-fb51ddbe32ea",
@@ -3660,9 +3649,7 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2020/34811",
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-27.pdf",
-   "rgSayi": "33443"
+   "basvuruNo": "2020/34811"
   },
   {
    "id": "aym-4cec3bd7-ce7d-4e73-81e3-dd26e286742c",
