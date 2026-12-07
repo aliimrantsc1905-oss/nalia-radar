@@ -1,11 +1,14 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-07T17:11+03:00",
+ "guncelleme": "2026-12-08T02:21+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
-   "gun": 14,
-   "hata": null
+   "gun": 12,
+   "hata": [
+    "2026-12-05: <urlopen error timed out>",
+    "2026-11-29: <urlopen error timed out>"
+   ]
   },
   "aym": {
    "ok": true,
@@ -17,6 +20,34 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "rg-20261208-20261208-1htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Eskişehir Osmangazi Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-08",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-1.htm",
+   "alanlar": [
+    "İdare"
+   ],
+   "onem": 1,
+   "rgSayi": "33454"
+  },
+  {
+   "id": "rg-20261208-20261208-2htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "İstanbul Beykent Üniversitesi Ana Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-08",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-2.htm",
+   "alanlar": [
+    "İdare"
+   ],
+   "onem": 1,
+   "rgSayi": "33454"
+  },
   {
    "id": "aym-9dce1bf4-f91e-4bf5-9d5e-2a898e063004",
    "kaynak": "aym",
@@ -13337,80 +13368,6 @@
    "alanlar": [],
    "onem": 2,
    "rgSayi": "33395"
-  },
-  {
-   "id": "rg-20261008-20261008-2htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Türkiye Ürün İhtisas Borsasında Aracılık Faaliyetleri ile Aracıların Gözetimi ve Denetimi Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-08",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261008-2.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33394"
-  },
-  {
-   "id": "rg-20261008-20261008-3htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Ürün İhtisas Borsasının Kuruluş, Faaliyet, İşleyiş ve Denetim Usul ve Esasları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-08",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261008-3.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33394"
-  },
-  {
-   "id": "rg-20261008-20261008-4htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Yabancı Plakalı Taşıtların Faaliyetlerine Dair 4925 Sayılı Kanun ile 655 Sayılı Kanun Hükmünde Kararname Kapsamında Verilen İdari Para Cezalarının Tahsiline İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-08",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261008-4.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33394"
-  },
-  {
-   "id": "rg-20261008-20261008-5htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Demiryolu Araçları Tip Onay Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-08",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261008-5.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33394"
-  },
-  {
-   "id": "rg-20261008-20261008-1htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "İçişleri Bakanlığı Araştırma Merkezi Yönetmeliğinin Yürürlükten Kaldırılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-08",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261008-1.htm",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33394"
-  },
-  {
-   "id": "rg-20261008-20261008-6pdf",
-   "kaynak": "rg",
-   "tur": "Kurul Kararı",
-   "baslik": "Kişisel Verileri Koruma Kurulunun 16/09/2026 Tarihli ve 2026/2035 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-08",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261008-6.pdf",
-   "alanlar": [
-    "Bilişim"
-   ],
-   "onem": 1,
-   "rgSayi": "33394"
   }
  ]
 }
