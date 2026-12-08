@@ -1,11 +1,13 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-08T17:54+03:00",
+ "guncelleme": "2026-12-09T00:38+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
-   "gun": 14,
-   "hata": null
+   "gun": 13,
+   "hata": [
+    "2026-12-01: <urlopen error timed out>"
+   ]
   },
   "aym": {
    "ok": true,
@@ -17,6 +19,46 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "rg-20261209-20261209-3pdf",
+   "kaynak": "rg",
+   "tur": "Danıştay Kararı",
+   "baslik": "Danıştay Dördüncü Dairesine Ait Karar",
+   "ozet": "",
+   "tarih": "2026-12-09",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-3.pdf",
+   "alanlar": [],
+   "onem": 3,
+   "rgSayi": "33455"
+  },
+  {
+   "id": "rg-20261209-20261209-1pdf",
+   "kaynak": "rg",
+   "tur": "Milletlerarası Andlaşma",
+   "baslik": "Türkiye Üniversite Hastaneleri Dayanıklılık Projesine İlişkin Olarak Uluslararası İmar ve Kalkınma Bankası ile İmzalanan Hibe Anlaşması",
+   "ozet": "",
+   "tarih": "2026-12-09",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-1.pdf",
+   "alanlar": [
+    "Gayrimenkul"
+   ],
+   "onem": 2,
+   "rgSayi": "33455"
+  },
+  {
+   "id": "rg-20261209-20261209-2htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "İstanbul Kültür Üniversitesi Sürdürülebilir Kalkınma Uygulama ve Araştırma Merkezi Yönetmeliği",
+   "ozet": "",
+   "tarih": "2026-12-09",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-2.htm",
+   "alanlar": [
+    "İdare"
+   ],
+   "onem": 1,
+   "rgSayi": "33455"
+  },
   {
    "id": "rg-20261208-20261208-1htm",
    "kaynak": "rg",
@@ -13317,54 +13359,6 @@
    "alanlar": [],
    "onem": 1,
    "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261009-20261009-1htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Araç Muayene İstasyonlarının Açılması, İşletilmesi ve Araç Muayenesi Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-09",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261009-1.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33395"
-  },
-  {
-   "id": "rg-20261009-20261009-2htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Demiryolu Emniyet Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-09",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261009-2.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33395"
-  },
-  {
-   "id": "rg-20261009-20261009-3htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Ulaştırma Hizmetleri Denetim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-09",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261009-3.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33395"
-  },
-  {
-   "id": "rg-20261009-20261009-4htm",
-   "kaynak": "rg",
-   "tur": "Tebliğ",
-   "baslik": "İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2022/1)’de Değişiklik Yapılmasına Dair Tebliğ",
-   "ozet": "",
-   "tarih": "2026-10-09",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261009-4.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33395"
   }
  ]
 }
