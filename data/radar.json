@@ -1,12 +1,13 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-10T03:27+03:00",
+ "guncelleme": "2026-12-10T21:57+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
-   "gun": 13,
+   "gun": 12,
    "hata": [
-    "2026-12-02: <urlopen error timed out>"
+    "2026-12-07: <urlopen error timed out>",
+    "2026-12-01: <urlopen error timed out>"
    ]
   },
   "aym": {
@@ -32,6 +33,121 @@
    ],
    "onem": 3,
    "rgSayi": "33456"
+  },
+  {
+   "id": "aym-543695ed-f046-4317-b5ba-30c509eb77a7",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Zafer Çapur başvurusu",
+   "ozet": "Başvuru; tutukluluğun makul süreyi aşması ve soruşturma dosyasına erişimin kısıtlanması, tutukluluk incelemesinde alınan Cumhuriyet savcısı görüşünün tebliğ edilmemesi nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir.",
+   "sonuc": "Esas (İhlal)",
+   "etiket": "B. No: 2025/6785",
+   "tarih": "2026-12-10",
+   "kararTarihi": "2026-09-24",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjU0MzY5NWVkLWYwNDYtNDMxNy1iNWJhLTMwYzUwOWViNzdhNw&type=BireyselBasvuru",
+   "alanlar": [
+    "Ceza",
+    "Anayasa"
+   ],
+   "onem": 3,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2025/6785"
+  },
+  {
+   "id": "aym-ed809766-2b49-47ac-818f-29e8fa9006e7",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "H.İ. başvurusu",
+   "ozet": "Başvuru, yakalama ve gözaltı tedbiri nedeniyle uğranılan zararın tazmini için açılan davada hükmedilen miktarın yetersiz olması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir.",
+   "sonuc": "Esas (İhlal)",
+   "etiket": "B. No: 2024/2967",
+   "tarih": "2026-12-10",
+   "kararTarihi": "2026-09-24",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmVkODA5NzY2LTJiNDktNDdhYy04MThmLTI5ZThmYTkwMDZlNw&type=BireyselBasvuru",
+   "alanlar": [
+    "Anayasa"
+   ],
+   "onem": 3,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2024/2967"
+  },
+  {
+   "id": "aym-833e56c5-b901-42ec-bcbe-c97ca8e79db2",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Suphan Delen başvurusu",
+   "ozet": "Başvuru, mahkûmiyetin infazına ilişkin düzenlenen müddetnamede koşullu salıverilme tarihinin aleyhe değiştirilmesi nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir.",
+   "sonuc": "Esas (İhlal)",
+   "etiket": "B. No: 2023/69048",
+   "tarih": "2026-12-10",
+   "kararTarihi": "2026-09-24",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjgzM2U1NmM1LWI5MDEtNDJlYy1iY2JlLWM5N2NhOGU3OWRiMg&type=BireyselBasvuru",
+   "alanlar": [
+    "Anayasa"
+   ],
+   "onem": 3,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2023/69048"
+  },
+  {
+   "id": "aym-74392dda-b4b0-4137-8fbf-3b83ee197f4d",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "MUSTAFA TİNYOZOĞLU VE DİĞERLERİ başvurusu",
+   "ozet": "Başvuru, terör örgütüne üye olma suçundan verilen mahkûmiyet kararında karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir.",
+   "sonuc": "Esas (İhlal)",
+   "etiket": "B. No: 2023/63186",
+   "tarih": "2026-12-10",
+   "kararTarihi": "2026-09-24",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjc0MzkyZGRhLWI0YjAtNDEzNy04ZmJmLTNiODNlZTE5N2Y0ZA&type=BireyselBasvuru",
+   "alanlar": [
+    "Anayasa"
+   ],
+   "onem": 3,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2023/63186"
+  },
+  {
+   "id": "aym-85575db4-4f07-4dd1-b067-d9d8600bbba7",
+   "kaynak": "aym",
+   "tur": "AYM Norm Denetimi",
+   "baslik": "2942 sayılı Kamulaştırma Kanunu",
+   "ozet": "4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu’nun 3/11/2016 tarihli ve 6754 sayılı Kanun’un 39. maddesiyle değiştirilen 15. maddesinin ikinci fıkrasının Anayasa’nın 13. ve 35. maddelerine aykırı olduğu ileri sürülerek iptaline karar verilmesi talebidir.",
+   "sonuc": "İlk - Ret vd.",
+   "etiket": "E. 2026/249, K. 2026/225",
+   "tarih": "2026-12-10",
+   "kararTarihi": "2026-10-21",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjg1NTc1ZGI0LTRmMDctNGRkMS1iMDY3LWQ5ZDg2MDBiYmJhNw&type=NormDenetimi",
+   "alanlar": [
+    "Gayrimenkul"
+   ],
+   "onem": 3,
+   "esasNo": "2026/249",
+   "kararNo": "2026/225",
+   "basvuruNo": null
+  },
+  {
+   "id": "aym-05b6d9b9-96ba-4736-9221-cf42b2f3127b",
+   "kaynak": "aym",
+   "tur": "AYM Norm Denetimi",
+   "baslik": "4721 sayılı Türk Medenî Kanunu",
+   "ozet": "22/11/2001 tarihli ve 4721 sayılı Türk Medenî Kanunu’na 24/12/2025 tarihli ve 7571 sayılı Kanun’un 37. maddesiyle eklenen geçici 1. maddenin (2) numaralı fıkrasının Anayasa’ ya aykırılığı ileri sürülerek iptaline karar verilmesi talebidir.",
+   "sonuc": "İlk - Ret vd.",
+   "etiket": "E. 2026/247, K. 2026/220",
+   "tarih": "2026-12-10",
+   "kararTarihi": "2026-10-21",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjA1YjZkOWI5LTk2YmEtNDczNi05MjIxLWNmNDJiMmYzMTI3Yg&type=NormDenetimi",
+   "alanlar": [
+    "Aile"
+   ],
+   "onem": 3,
+   "esasNo": "2026/247",
+   "kararNo": "2026/220",
+   "basvuruNo": null
   },
   {
    "id": "rg-20261210-20261210-2pdf",
@@ -162,6 +278,26 @@
    ],
    "onem": 2,
    "rgSayi": "33456"
+  },
+  {
+   "id": "aym-9e36e77c-00ef-454f-859b-99326d00fe87",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Hakan Özdemir ve Osman Kalpaklıoğlu başvurusu",
+   "ozet": "Başvuru; düzeltme beyannamesiyle istenen katma değer vergisi iadesi talebinin süresinde olmadığı gerekçesiyle reddedilmesi nedeniyle mülkiyet hakkının, yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir.",
+   "sonuc": "Esas (İhlal Olmadığı)",
+   "etiket": "B. No: 2021/27951",
+   "tarih": "2026-12-10",
+   "kararTarihi": "2026-09-24",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjllMzZlNzdjLTAwZWYtNDU0Zi04NTliLTk5MzI2ZDAwZmU4Nw&type=BireyselBasvuru",
+   "alanlar": [
+    "Vergi",
+    "Anayasa"
+   ],
+   "onem": 2,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2021/27951"
   },
   {
    "id": "rg-20261209-20261209-3pdf",
@@ -1730,7 +1866,9 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2021/55302"
+   "basvuruNo": "2021/55302",
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-8.pdf",
+   "rgSayi": "33448"
   },
   {
    "id": "aym-a48539d3-00d9-4696-9a24-26d830aa2090",
@@ -1847,7 +1985,9 @@
    "onem": 3,
    "esasNo": "2025/164",
    "kararNo": "2026/105",
-   "basvuruNo": null
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-2.pdf",
+   "rgSayi": "33448"
   },
   {
    "id": "aym-d9742258-6d60-4cb0-84d6-9ebf7956dcbc",
@@ -1866,7 +2006,9 @@
    "onem": 3,
    "esasNo": "2026/119",
    "kararNo": "2026/233",
-   "basvuruNo": null
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-7.pdf",
+   "rgSayi": "33448"
   },
   {
    "id": "aym-3444526e-a993-468a-9dc8-ce7367f443e0",
@@ -1885,7 +2027,9 @@
    "onem": 3,
    "esasNo": "2026/157",
    "kararNo": "2026/230",
-   "basvuruNo": null
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-6.pdf",
+   "rgSayi": "33448"
   },
   {
    "id": "aym-b2bbd4f4-091a-104a-15a9-cf2807d9c0c2",
@@ -1904,7 +2048,9 @@
    "onem": 3,
    "esasNo": "2025/7",
    "kararNo": "2026/196",
-   "basvuruNo": null
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-5.pdf",
+   "rgSayi": "33448"
   },
   {
    "id": "aym-f6903f22-eb42-4de0-a0eb-4b9e6c68a822",
@@ -1923,7 +2069,9 @@
    "onem": 3,
    "esasNo": "2026/64",
    "kararNo": "2026/180",
-   "basvuruNo": null
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-4.pdf",
+   "rgSayi": "33448"
   },
   {
    "id": "aym-7b9397dd-d6cd-425c-b757-d9b0a8c75792",
@@ -1942,7 +2090,9 @@
    "onem": 3,
    "esasNo": "2026/15",
    "kararNo": "2026/144",
-   "basvuruNo": null
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-3.pdf",
+   "rgSayi": "33448"
   },
   {
    "id": "aym-26d26e03-904c-4ba2-acd8-fb51ddbe32ea",
