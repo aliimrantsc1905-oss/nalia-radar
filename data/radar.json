@@ -1,11 +1,13 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-09T20:19+03:00",
+ "guncelleme": "2026-12-10T03:27+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
-   "gun": 14,
-   "hata": null
+   "gun": 13,
+   "hata": [
+    "2026-12-02: <urlopen error timed out>"
+   ]
   },
   "aym": {
    "ok": true,
@@ -17,6 +19,150 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "rg-20261210-20261210-6pdf",
+   "kaynak": "rg",
+   "tur": "AYM Kararı",
+   "baslik": "Anayasa Mahkemesi Başkanlığına Muhterem İNCE’nin Seçilmesine Dair Karar",
+   "ozet": "",
+   "tarih": "2026-12-10",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-6.pdf",
+   "alanlar": [
+    "Anayasa"
+   ],
+   "onem": 3,
+   "rgSayi": "33456"
+  },
+  {
+   "id": "rg-20261210-20261210-2pdf",
+   "kaynak": "rg",
+   "tur": "Milletlerarası Andlaşma",
+   "baslik": "2022 Yılı Türkiye İçin Yıllık Eylem Planına Yönelik Finansman Anlaşmasına 1 No’lu Zeyilnamenin Onaylanması Hakkında Karar (Karar Sayısı: 12106)",
+   "ozet": "",
+   "tarih": "2026-12-10",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-2.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33456"
+  },
+  {
+   "id": "rg-20261210-20261210-3pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "193 Sayılı Gelir Vergisi Kanununun 94 üncü Maddesinin İkinci Fıkrası ile 5520 Sayılı Kurumlar Vergisi Kanununun 30 uncu Maddesinin Yedinci Fıkrası Kapsamında Vergi Kesintisi Yapılacak Ülkeler ile Uygulanacak Vergi Kesintisi Oranlarının Belirlenmesine İlişkin Karar (Karar Sayısı: 12107)",
+   "ozet": "",
+   "tarih": "2026-12-10",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-3.pdf",
+   "alanlar": [
+    "Vergi"
+   ],
+   "onem": 2,
+   "rgSayi": "33456"
+  },
+  {
+   "id": "rg-20261210-20261210-4pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Tarım Sigortaları Havuzu Tarafından 2026 Yılında Kapsama Alınacak Riskler, Ürünler ve Bölgeler ile Prim Desteği Oranlarına İlişkin Kararda Değişiklik Yapılmasına Dair Karar (Karar Sayısı: 12108)",
+   "ozet": "",
+   "tarih": "2026-12-10",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-4.pdf",
+   "alanlar": [
+    "Ticaret"
+   ],
+   "onem": 2,
+   "rgSayi": "33456"
+  },
+  {
+   "id": "rg-20261210-20261210-5pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Tarım Sigortaları Havuzu Tarafından 2027 Yılında Kapsama Alınacak Riskler, Ürünler ve Bölgeler ile Prim Desteği Oranlarına İlişkin Karar (Karar Sayısı: 12109)",
+   "ozet": "",
+   "tarih": "2026-12-10",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-5.pdf",
+   "alanlar": [
+    "Ticaret"
+   ],
+   "onem": 2,
+   "rgSayi": "33456"
+  },
+  {
+   "id": "rg-20261210-20261210-7pdf",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Kamu Konutları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik (Karar Sayısı: 12110)",
+   "ozet": "",
+   "tarih": "2026-12-10",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-7.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33456"
+  },
+  {
+   "id": "rg-20261210-20261210-8pdf",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik (Karar Sayısı: 12111)",
+   "ozet": "",
+   "tarih": "2026-12-10",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-8.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33456"
+  },
+  {
+   "id": "rg-20261210-20261210-9htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Basın İlân Kurumu Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-10",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-9.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33456"
+  },
+  {
+   "id": "rg-20261210-20261210-10htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Muhasebat Genel Müdürlüğü Genel Tebliği (Sıra No: 71) Genel Yönetim Mali İstatistiklerinde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 101)",
+   "ozet": "",
+   "tarih": "2026-12-10",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-10.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33456"
+  },
+  {
+   "id": "rg-20261210-20261210-11htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "6102 Sayılı Türk Ticaret Kanununa Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
+   "ozet": "",
+   "tarih": "2026-12-10",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-11.htm",
+   "alanlar": [
+    "Ticaret"
+   ],
+   "onem": 2,
+   "rgSayi": "33456"
+  },
+  {
+   "id": "rg-20261210-20261210-12htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Gümrük Genel Tebliği (Gümrük İşlemleri) (Seri No: 219)",
+   "ozet": "",
+   "tarih": "2026-12-10",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-12.htm",
+   "alanlar": [
+    "Vergi"
+   ],
+   "onem": 2,
+   "rgSayi": "33456"
+  },
   {
    "id": "rg-20261209-20261209-3pdf",
    "kaynak": "rg",
@@ -1584,9 +1730,7 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2021/55302",
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-8.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": "2021/55302"
   },
   {
    "id": "aym-a48539d3-00d9-4696-9a24-26d830aa2090",
@@ -1703,9 +1847,7 @@
    "onem": 3,
    "esasNo": "2025/164",
    "kararNo": "2026/105",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-2.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-d9742258-6d60-4cb0-84d6-9ebf7956dcbc",
@@ -1724,9 +1866,7 @@
    "onem": 3,
    "esasNo": "2026/119",
    "kararNo": "2026/233",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-7.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-3444526e-a993-468a-9dc8-ce7367f443e0",
@@ -1745,9 +1885,7 @@
    "onem": 3,
    "esasNo": "2026/157",
    "kararNo": "2026/230",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-6.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-b2bbd4f4-091a-104a-15a9-cf2807d9c0c2",
@@ -1766,9 +1904,7 @@
    "onem": 3,
    "esasNo": "2025/7",
    "kararNo": "2026/196",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-5.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-f6903f22-eb42-4de0-a0eb-4b9e6c68a822",
@@ -1787,9 +1923,7 @@
    "onem": 3,
    "esasNo": "2026/64",
    "kararNo": "2026/180",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-4.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-7b9397dd-d6cd-425c-b757-d9b0a8c75792",
@@ -1808,9 +1942,7 @@
    "onem": 3,
    "esasNo": "2026/15",
    "kararNo": "2026/144",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-3.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-26d26e03-904c-4ba2-acd8-fb51ddbe32ea",
@@ -13060,303 +13192,6 @@
    ],
    "onem": 1,
    "rgSayi": "33397"
-  },
-  {
-   "id": "rg-20261010-20261010-15pdf",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Sosyal Ağ Sağlayıcı Tarafından Çocuklara Özgü Ayrıştırılmış Hizmet Sunulmasına ve Yaş Doğrulamaya İlişkin Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-15.pdf",
-   "alanlar": [
-    "Bilişim"
-   ],
-   "onem": 2,
-   "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261010-20261010-16htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Demiryolu ile Seyahat Eden Yolcuların Haklarına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-16.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261010-20261010-17htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "TMMOB Harita ve Kadastro Mühendisleri Odası Lisanslı Harita ve Kadastro Mühendisleri ve Büroları Tescil Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-17.htm",
-   "alanlar": [
-    "Gayrimenkul"
-   ],
-   "onem": 2,
-   "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261010-20261010-18htm",
-   "kaynak": "rg",
-   "tur": "Tebliğ",
-   "baslik": "Okul Gıdası Hakkında Tebliğ (Tebliğ No: 2020/23)’de Değişiklik Yapılmasına Dair Tebliğ (No: 2026/27)",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-18.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261010-20261010-19htm",
-   "kaynak": "rg",
-   "tur": "Tebliğ",
-   "baslik": "6102 Sayılı Türk Ticaret Kanununun 376 ncı Maddesinin Uygulanmasına İlişkin Usul ve Esaslar Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-19.htm",
-   "alanlar": [
-    "Ticaret"
-   ],
-   "onem": 2,
-   "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261010-20261010-1pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "İller Bankası Anonim Şirketinin Sermayesinin 250.000.000.000 Türk Lirasına Çıkarılması Hakkında Karar (Karar Sayısı: 11856)",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-1.pdf",
-   "alanlar": [
-    "Ticaret"
-   ],
-   "onem": 1,
-   "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261010-20261010-2pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Ülkemizden Afganistan İslam Cumhuriyeti’ne Gönderilecek İnsani Yardım Malzemelerinin Demiryolu ile Sevki Amacıyla Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık A.Ş. Genel Müdürlüğünün Görevlendirilmesine İlişkin Karar (Karar Sayısı: 11857)",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-2.pdf",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261010-20261010-3pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "400/154 kV Rumeli Transformatör Merkezi Sahası Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11858)",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-3.pdf",
-   "alanlar": [
-    "Ticaret",
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261010-20261010-4pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "400/154 kV Sarıhöyük Havza Transformatör Merkezi Sahası Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11859)",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-4.pdf",
-   "alanlar": [
-    "Ticaret",
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261010-20261010-5pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "400 kV Konya Kuzey-İGA GES Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11860)",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-5.pdf",
-   "alanlar": [
-    "Ticaret",
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261010-20261010-6pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Kamulaştırma Bilgileri ve Güzergâhları Yer Alan Doğal Gaz Boru Hattı Projelerinin Gerçekleştirilmesi Amacıyla Bazı Taşınmazların Boru Hatları ile Petrol Taşıma Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11861)",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-6.pdf",
-   "alanlar": [
-    "Ticaret",
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261010-20261010-7pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Akdeniz Petrol ve Doğal Gaz Arama ve Üretim Projesi Kapsamında Petrol ve Doğal Gaz Arama ve Üretim Faaliyetlerini Gerçekleştirmek Amacıyla Bazı Taşınmazların Türkiye Petrolleri Anonim Ortaklığı Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11862)",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-7.pdf",
-   "alanlar": [
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261010-20261010-8pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Kamulaştırma Bilgileri ve Güzergâhları Gösterilen Bazı Taşınmazların Türkiye Elektrik Dağıtım Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11863)",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-8.pdf",
-   "alanlar": [
-    "Ticaret",
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261010-20261010-9pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "154 kV Diyarbakır 3-Diyarbakır-4 Enerji İletim Hattının 38-40 Numaralı Direkler Arası Deplasesi Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11864)",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-9.pdf",
-   "alanlar": [
-    "Ticaret",
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261010-20261010-10pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Samsun İli, Alaçam İlçesi, Karşıyaka Mahallesi Sınırları İçerisinde Bulunan Özel Mülkiyete Konu Taşınmazlar ile Üzerlerindeki Muhdesatın Alaçam Devlet Hastanesi Yolunun Yapımı Amacıyla Samsun Büyükşehir Belediye Başkanlığı Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11865)",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-10.pdf",
-   "alanlar": [
-    "İdare",
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261010-20261010-11pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "400/154 kV Gordion Havza Transformatör Merkezi Sahası Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11866)",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-11.pdf",
-   "alanlar": [
-    "Ticaret",
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261010-20261010-12pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "400 kV Seydişehir-Afyon 2 Yenileme Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11867)",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-12.pdf",
-   "alanlar": [
-    "Ticaret",
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261010-20261010-13pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "400 kV Gölbaşı-Kayseri Kapasitör Kuzey Enerji İletim Hattı Kısmi Yenileme Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11868)",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-13.pdf",
-   "alanlar": [
-    "Ticaret",
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261010-20261010-14pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "154 kV (PS-4-Bismil-2) Brş.N.-Midyat Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11869)",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-14.pdf",
-   "alanlar": [
-    "Ticaret",
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261010-20261010-20pdf",
-   "kaynak": "rg",
-   "tur": "Tebliğ",
-   "baslik": "Parakolay Elektronik Para A.Ş.’nin Faaliyet İzninin İptal Edilmesine İlişkin Karar",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-20.pdf",
-   "alanlar": [
-    "Ticaret"
-   ],
-   "onem": 1,
-   "rgSayi": "33396"
-  },
-  {
-   "id": "rg-20261010-20261010-21pdf",
-   "kaynak": "rg",
-   "tur": "Kurul Kararı",
-   "baslik": "Enerji Piyasası Düzenleme Kurulunun 08/10/2026 Tarihli ve 14938 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-10",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261010-21.pdf",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33396"
   }
  ]
 }
