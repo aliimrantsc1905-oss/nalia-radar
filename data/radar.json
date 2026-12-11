@@ -1,14 +1,11 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-10T21:57+03:00",
+ "guncelleme": "2026-12-11T05:53+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
-   "gun": 12,
-   "hata": [
-    "2026-12-07: <urlopen error timed out>",
-    "2026-12-01: <urlopen error timed out>"
-   ]
+   "gun": 14,
+   "hata": null
   },
   "aym": {
    "ok": true,
@@ -20,6 +17,203 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "rg-20261211-20261211-1pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Çorum İli, Alaca İlçesinde Bulunan Bazı Yerlerde Arazi Toplulaştırması ve Tarla İçi Geliştirme Hizmetleri Yapılması Hakkında Karar (Karar Sayısı: 12112)",
+   "ozet": "",
+   "tarih": "2026-12-11",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-1.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33457"
+  },
+  {
+   "id": "rg-20261211-20261211-6pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Polietilen Tereftalat Cips İthalatında Korunma Önlemi Uygulanmasına İlişkin Karar (Karar Sayısı: 12117)",
+   "ozet": "",
+   "tarih": "2026-12-11",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-6.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33457"
+  },
+  {
+   "id": "rg-20261211-20261211-7pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Resmi İlan Fiyatlarının Ekli Tarifede Gösterildiği Şekilde Tespit Edilmesi ile 24/12/2025 Tarihli ve 10768 Sayılı Cumhurbaşkanı Kararının Yürürlükten Kaldırılması Hakkında Karar (Karar Sayısı: 12118)",
+   "ozet": "",
+   "tarih": "2026-12-11",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-7.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33457"
+  },
+  {
+   "id": "rg-20261211-20261211-9htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Araçların Satış, Devir ve Tescil Hizmetlerinin Yürütülmesi Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-11",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-9.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33457"
+  },
+  {
+   "id": "rg-20261211-20261211-10htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Motorlu Araç Sigortalarında Hasar ve Tazminat İşlemlerine İlişkin Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-11",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-10.htm",
+   "alanlar": [
+    "Ticaret",
+    "Borçlar"
+   ],
+   "onem": 2,
+   "rgSayi": "33457"
+  },
+  {
+   "id": "rg-20261211-20261211-11htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Karayolu Altyapı Güvenlik Yönetimi Hakkında Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-11",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-11.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33457"
+  },
+  {
+   "id": "rg-20261211-20261211-12htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Gemilerden Atık Alınması ve Atıkların Kontrolü Yönetmeliği Uyarınca Atık Alım Hizmetleri Kapsamında Uygulanacak Ücretler ve Esaslar Hakkında Tebliğ",
+   "ozet": "",
+   "tarih": "2026-12-11",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-12.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33457"
+  },
+  {
+   "id": "rg-20261211-20261211-13htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "5300 Sayılı Tarım Ürünleri Lisanslı Depoculuk Kanununun 34 üncü Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
+   "ozet": "",
+   "tarih": "2026-12-11",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-13.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33457"
+  },
+  {
+   "id": "rg-20261211-20261211-14htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "İthalatta Korunma Önlemlerine İlişkin Tebliğ (No: 2026/7)",
+   "ozet": "",
+   "tarih": "2026-12-11",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-14.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33457"
+  },
+  {
+   "id": "rg-20261211-20261211-15htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "4054 Sayılı Rekabetin Korunması Hakkında Kanunun 16 ncı Maddesinin Birinci Fıkrasında Öngörülen İdari Para Cezası Alt Sınırının 31/12/2027 Tarihine Kadar Geçerli Olmak Üzere Artırılmasına İlişkin Tebliğ (No: 2027/1)",
+   "ozet": "",
+   "tarih": "2026-12-11",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-15.htm",
+   "alanlar": [
+    "İdare",
+    "Ticaret"
+   ],
+   "onem": 2,
+   "rgSayi": "33457"
+  },
+  {
+   "id": "rg-20261211-20261211-2pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Şanlıurfa İli, Eyyübiye İlçesi, Onikiler ve Şıhmaksut Mahalleleri Sınırları İçerisinde Bulunan Bazı Taşınmazlar ile Üzerlerindeki Muhdesatın, Eyyüp Peygamber Caddesinde Uygulama İmar Planına Göre Yapılacak Yol Genişletme Çalışmaları Kapsamında Şanlıurfa Büyükşehir Belediye Başkanlığı Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12113)",
+   "ozet": "",
+   "tarih": "2026-12-11",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-2.pdf",
+   "alanlar": [
+    "İdare",
+    "Gayrimenkul"
+   ],
+   "onem": 1,
+   "rgSayi": "33457"
+  },
+  {
+   "id": "rg-20261211-20261211-3pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Mersin İli, Toroslar İlçesi Resulköy Mahallesi Sınırları İçerisinde Bulunan Bazı Taşınmazların, “Mersin-Tarsus Projesi (Pamukluk)” Kapsamında Bulunan Mersin Pamukluk Barajı İçmesuyu İsale Hattının Gerçekleştirilmesi Amacıyla Mersin Su ve Kanalizasyon İdaresi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12114)",
+   "ozet": "",
+   "tarih": "2026-12-11",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-3.pdf",
+   "alanlar": [
+    "Gayrimenkul"
+   ],
+   "onem": 1,
+   "rgSayi": "33457"
+  },
+  {
+   "id": "rg-20261211-20261211-4pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "154 kV Emirgazi-Tuzgölü Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12115)",
+   "ozet": "",
+   "tarih": "2026-12-11",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-4.pdf",
+   "alanlar": [
+    "Ticaret",
+    "Gayrimenkul"
+   ],
+   "onem": 1,
+   "rgSayi": "33457"
+  },
+  {
+   "id": "rg-20261211-20261211-5pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Şanlıurfa İli, Haliliye İlçesi Sınırları İçerisinde Bulunan Bazı Taşınmazlar ile Üzerlerindeki Muhdesatın, Eyyübiye-Haliliye Hafif Raylı Sistem 1. Aşama Hattı ile Şanlıurfa Eğitim ve Araştırma Hastanesi Önü Katlı Kavşak Projesi Kapsamında Şanlıurfa Büyükşehir Belediye Başkanlığı Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12116)",
+   "ozet": "",
+   "tarih": "2026-12-11",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-5.pdf",
+   "alanlar": [
+    "İdare",
+    "Gayrimenkul"
+   ],
+   "onem": 1,
+   "rgSayi": "33457"
+  },
+  {
+   "id": "rg-20261211-20261211-8pdf",
+   "kaynak": "rg",
+   "tur": "Atama Kararı",
+   "baslik": "Cumhurbaşkanlığı Tarafından Yapılan Atamalar Hakkında Kararlar (Karar: 2026/415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427)",
+   "ozet": "",
+   "tarih": "2026-12-11",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-8.pdf",
+   "alanlar": [],
+   "onem": 1,
+   "rgSayi": "33457"
+  },
   {
    "id": "rg-20261210-20261210-6pdf",
    "kaynak": "rg",
@@ -4235,9 +4429,7 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2020/34811",
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-27.pdf",
-   "rgSayi": "33443"
+   "basvuruNo": "2020/34811"
   },
   {
    "id": "aym-4cec3bd7-ce7d-4e73-81e3-dd26e286742c",
@@ -13273,75 +13465,6 @@
    ],
    "onem": 1,
    "rgSayi": "33398"
-  },
-  {
-   "id": "rg-20261011-20261011-4htm",
-   "kaynak": "rg",
-   "tur": "Tebliğ",
-   "baslik": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 596)",
-   "ozet": "",
-   "tarih": "2026-10-11",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261011-4.htm",
-   "alanlar": [
-    "Vergi"
-   ],
-   "onem": 2,
-   "rgSayi": "33397"
-  },
-  {
-   "id": "rg-20261011-20261011-5htm",
-   "kaynak": "rg",
-   "tur": "Tebliğ",
-   "baslik": "Ulusal Meslek Standartlarına Dair Tebliğ (Tebliğ No: 2017/18)'de Değişiklik Yapılmasına İlişkin Tebliğ (No: 2026/12)",
-   "ozet": "",
-   "tarih": "2026-10-11",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261011-5.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33397"
-  },
-  {
-   "id": "rg-20261011-20261011-1htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Anadolu Üniversitesi Yapay Zeka Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "ozet": "",
-   "tarih": "2026-10-11",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261011-1.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33397"
-  },
-  {
-   "id": "rg-20261011-20261011-2htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Bartın Üniversitesi Öğretim Elemanlarının Teknoloji Geliştirme Bölgelerinde Görevlendirilme ve Şirket Kurabilmelerine Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-11",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261011-2.htm",
-   "alanlar": [
-    "İdare",
-    "Ticaret"
-   ],
-   "onem": 1,
-   "rgSayi": "33397"
-  },
-  {
-   "id": "rg-20261011-20261011-3htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Tunceli Üniversitesi Su Ürünleri Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-11",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261011-3.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33397"
   }
  ]
 }
