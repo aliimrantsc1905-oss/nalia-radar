@@ -1,11 +1,13 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-11T23:06+03:00",
+ "guncelleme": "2026-12-12T05:54+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
-   "gun": 14,
-   "hata": null
+   "gun": 13,
+   "hata": [
+    "2026-12-02: <urlopen error timed out>"
+   ]
   },
   "aym": {
    "ok": true,
@@ -17,6 +19,80 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "rg-20261212-20261212-6pdf",
+   "kaynak": "rg",
+   "tur": "Danıştay Kararı",
+   "baslik": "Danıştay Yedinci Dairesine Ait Karar",
+   "ozet": "",
+   "tarih": "2026-12-12",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-6.pdf",
+   "alanlar": [],
+   "onem": 3,
+   "rgSayi": "33458"
+  },
+  {
+   "id": "rg-20261212-20261212-1pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumuna Ait Boş Kadrolarda Değişiklik Yapılması Hakkında Karar (Karar: 2026/433)",
+   "ozet": "",
+   "tarih": "2026-12-12",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-1.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33458"
+  },
+  {
+   "id": "rg-20261212-20261212-2pdf",
+   "kaynak": "rg",
+   "tur": "Genelge",
+   "baslik": "Eğitim Süreçlerinin Güvenliği ile İlgili 2026/15 Sayılı Cumhurbaşkanlığı Genelgesi",
+   "ozet": "",
+   "tarih": "2026-12-12",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-2.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33458"
+  },
+  {
+   "id": "rg-20261212-20261212-3pdf",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ",
+   "ozet": "",
+   "tarih": "2026-12-12",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-3.pdf",
+   "alanlar": [
+    "İş"
+   ],
+   "onem": 2,
+   "rgSayi": "33458"
+  },
+  {
+   "id": "rg-20261212-20261212-4pdf",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Sağlık Hizmetleri Fiyatlandırma Komisyonu Kararı",
+   "ozet": "",
+   "tarih": "2026-12-12",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-4.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33458"
+  },
+  {
+   "id": "rg-20261212-20261212-5pdf",
+   "kaynak": "rg",
+   "tur": "Kurul Kararı",
+   "baslik": "Enerji Piyasası Düzenleme Kurulunun 10/12/2026 Tarihli ve 15111, 15114 ve 15115 Sayılı Kararları",
+   "ozet": "",
+   "tarih": "2026-12-12",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-5.pdf",
+   "alanlar": [],
+   "onem": 1,
+   "rgSayi": "33458"
+  },
   {
    "id": "rg-20261211-20261211-1pdf",
    "kaynak": "rg",
@@ -2060,9 +2136,7 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2021/55302",
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-8.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": "2021/55302"
   },
   {
    "id": "aym-a48539d3-00d9-4696-9a24-26d830aa2090",
@@ -2179,9 +2253,7 @@
    "onem": 3,
    "esasNo": "2025/164",
    "kararNo": "2026/105",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-2.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-d9742258-6d60-4cb0-84d6-9ebf7956dcbc",
@@ -2200,9 +2272,7 @@
    "onem": 3,
    "esasNo": "2026/119",
    "kararNo": "2026/233",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-7.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-3444526e-a993-468a-9dc8-ce7367f443e0",
@@ -2221,9 +2291,7 @@
    "onem": 3,
    "esasNo": "2026/157",
    "kararNo": "2026/230",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-6.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-b2bbd4f4-091a-104a-15a9-cf2807d9c0c2",
@@ -2242,9 +2310,7 @@
    "onem": 3,
    "esasNo": "2025/7",
    "kararNo": "2026/196",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-5.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-f6903f22-eb42-4de0-a0eb-4b9e6c68a822",
@@ -2263,9 +2329,7 @@
    "onem": 3,
    "esasNo": "2026/64",
    "kararNo": "2026/180",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-4.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-7b9397dd-d6cd-425c-b757-d9b0a8c75792",
@@ -2284,9 +2348,7 @@
    "onem": 3,
    "esasNo": "2026/15",
    "kararNo": "2026/144",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-3.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-26d26e03-904c-4ba2-acd8-fb51ddbe32ea",
@@ -13166,305 +13228,6 @@
    "esasNo": null,
    "kararNo": null,
    "basvuruNo": "2021/40612"
-  },
-  {
-   "id": "aym-3d251d88-b912-40e8-82ac-16ea48556be8",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Tülay İri başvurusu",
-   "ozet": "Başvuru; ön alım hakkına dayalı tapu iptal ve tescil davasında sonuca etki edebilecek esaslı iddiaların değerlendirilmemesi, kararlarda yeterli gerekçe bulunmaması, hatalı sonuca ulaşılması ve ön alım bedelinin nemalandırılmaması sonucunda enflasyon karşısında değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2021/1240",
-   "tarih": "2026-10-12",
-   "kararTarihi": "2026-09-03",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjNkMjUxZDg4LWI5MTItNDBlOC04MmFjLTE2ZWE0ODU1NmJlOA&type=BireyselBasvuru",
-   "alanlar": [
-    "Gayrimenkul",
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2021/1240"
-  },
-  {
-   "id": "aym-797d4019-f53b-4cc8-b762-9b11394b1dec",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Muhammed Melih Gülten başvurusu",
-   "ozet": "Başvuru, eczane ile yapılan sözleşmenin feshedilmesi nedeniyle özel hayata saygı hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2020/8817",
-   "tarih": "2026-10-12",
-   "kararTarihi": "2026-06-18",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjc5N2Q0MDE5LWY1M2ItNGNjOC1iNzYyLTliMTEzOTRiMWRlYw&type=BireyselBasvuru",
-   "alanlar": [
-    "Borçlar",
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2020/8817"
-  },
-  {
-   "id": "aym-2c213efd-3757-46bd-8df1-a9483a67c140",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "G.A. başvurusu",
-   "ozet": "Başvuru, yabancının kötü muamele riskiyle karşılaşacağı ülkeye gönderilmesine karşı koruyan etkili usul güvencelerinin kendisine sağlanmaması nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2026/24185",
-   "tarih": "2026-10-12",
-   "kararTarihi": "2026-09-15",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjJjMjEzZWZkLTM3NTctNDZiZC04ZGYxLWE5NDgzYTY3YzE0MA&type=BireyselBasvuru",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2026/24185"
-  },
-  {
-   "id": "aym-3cc1aaea-03e5-4610-b520-19b7be655dea",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "İlayda Kocabaş Güner başvurusu",
-   "ozet": "Başvuru, kolluk görevlilerinin Anayasa'nın 17. maddesinin üçüncü fıkrasına aykırı eylemlerine maruz kalınması ve bu konuda etkili bir ceza soruşturması yürütülmemesi nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2022/52884",
-   "tarih": "2026-10-12",
-   "kararTarihi": "2026-09-15",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjNjYzFhYWVhLTAzZTUtNDYxMC1iNTIwLTE5YjdiZTY1NWRlYQ&type=BireyselBasvuru",
-   "alanlar": [
-    "Ceza",
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2022/52884"
-  },
-  {
-   "id": "aym-d9450d45-ff6b-47fb-bf0a-e3d1df6d1e8d",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Azime Tekin ve Diğerleri başvurusu",
-   "ozet": "Başvuru, mülke ulaşılamamasından kaynaklanan zararın tazmini için yapılan idari başvurunun süresinde görülmemesi nedeniyle mülkiyet hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2021/12648",
-   "tarih": "2026-10-12",
-   "kararTarihi": "2026-09-15",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmQ5NDUwZDQ1LWZmNmItNDdmYi1iZjBhLWUzZDFkZjZkMWU4ZA&type=BireyselBasvuru",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2021/12648"
-  },
-  {
-   "id": "aym-cb487b25-6fdd-44ff-aced-bc8e2e66c987",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Muhammet Okumuş başvurusu",
-   "ozet": "Başvuru, terör örgütüne üye olma suçundan verilen mahkûmiyet kararında karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2019/15873",
-   "tarih": "2026-10-12",
-   "kararTarihi": "2026-09-15",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmNiNDg3YjI1LTZmZGQtNDRmZi1hY2VkLWJjOGUyZTY2Yzk4Nw&type=BireyselBasvuru",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2019/15873"
-  },
-  {
-   "id": "aym-dd352975-da79-4b68-9a08-df58d72fab6e",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Lemi Yılmaz ve Şefika Yılmaz başvurusu",
-   "ozet": "Başvuru, kamulaştırılan taşınmazın 4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu'nun mülga 17. maddesi uyarınca tescili istemiyle açılan davada aleyhe vekâlet ücretine hükmedilmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2023/32831",
-   "tarih": "2026-10-12",
-   "kararTarihi": "2026-01-13",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmRkMzUyOTc1LWRhNzktNGI2OC05YTA4LWRmNThkNzJmYWI2ZQ&type=BireyselBasvuru",
-   "alanlar": [
-    "Gayrimenkul",
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2023/32831"
-  },
-  {
-   "id": "aym-967ccb03-8028-4714-91c7-a48cd33fca43",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Mehmet Purtaş başvurusu",
-   "ozet": "Başvuru, ceza infaz kurumunda fiziksel ve sözlü şiddet uygulandığı iddiasıyla yapılan şikâyet hakkında etkili bir ceza soruşturması yürütülmemesi nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2021/58337",
-   "tarih": "2026-10-12",
-   "kararTarihi": "2026-04-22",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjk2N2NjYjAzLTgwMjgtNDcxNC05MWM3LWE0OGNkMzNmY2E0Mw&type=BireyselBasvuru",
-   "alanlar": [
-    "Ceza",
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2021/58337"
-  },
-  {
-   "id": "aym-389ee367-ae1f-4c84-99c4-cec46b98872c",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Zeynel Sarar başvurusu",
-   "ozet": "Başvuru; Avrupa İnsan Hakları Mahkemesi tarafından tek taraflı deklarasyon sebebiyle başvurunun kayıttan düşürülmesi kararı verilmesinden sonra yargılamanın yenilenmesine karar verilmesine dayanılarak yapılan yargılama sonrası ilk hükmün onaylanması nedeniyle gerekçeli karar hakkının, soruşturma aşamasında başvurucuya (sanığa) müdafi atanmaması nedeniyle müdafi yardımından yararlanma hakkının, yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir.",
-   "sonuc": "Esas (İhlal Olmadığı)",
-   "etiket": "B. No: 2022/102460",
-   "tarih": "2026-10-12",
-   "kararTarihi": "2026-09-15",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjM4OWVlMzY3LWFlMWYtNGM4NC05OWM0LWNlYzQ2Yjk4ODcyYw&type=BireyselBasvuru",
-   "alanlar": [
-    "Ceza"
-   ],
-   "onem": 2,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2022/102460"
-  },
-  {
-   "id": "aym-a4e86a32-df10-4787-bda3-f58f8b4b3a3d",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Faruk Boyar başvurusu",
-   "ozet": "Başvuru, karar sonucunu etkileyecek nitelikteki esaslı iddiaların kararda karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal Olmadığı)",
-   "etiket": "B. No: 2022/61747",
-   "tarih": "2026-10-12",
-   "kararTarihi": "2026-09-15",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmE0ZTg2YTMyLWRmMTAtNDc4Ny1iZGEzLWY1OGY4YjRiM2EzZA&type=BireyselBasvuru",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 2,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2022/61747"
-  },
-  {
-   "id": "aym-35185664-f3dd-4bf6-aa15-3efbeb4cd162",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Orhan Açar ve Diğerleri başvurusu",
-   "ozet": "Başvuru, sürekli işçi kadrosuna geçiş talebinin makul süre içinde idareye başvurulmadığı gerekçesiyle reddedilmesi nedeniyle hakkaniyete uygun yargılanma hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal Olmadığı)",
-   "etiket": "B. No: 2022/41656",
-   "tarih": "2026-10-12",
-   "kararTarihi": "2026-05-18",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjM1MTg1NjY0LWYzZGQtNGJmNi1hYTE1LTNlZmJlYjRjZDE2Mg&type=BireyselBasvuru",
-   "alanlar": [
-    "İş",
-    "Anayasa"
-   ],
-   "onem": 2,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2022/41656"
-  },
-  {
-   "id": "rg-20261012-20261012-1htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Gazi Üniversitesi Spor Bilimleri Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "ozet": "",
-   "tarih": "2026-10-12",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261012-1.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33398"
-  },
-  {
-   "id": "rg-20261012-20261012-2htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Hakkari Üniversitesi Dil Öğretimi Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "ozet": "",
-   "tarih": "2026-10-12",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261012-2.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33398"
-  },
-  {
-   "id": "rg-20261012-20261012-3htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "İstanbul Yeni Yüzyıl Üniversitesi Türkçe Öğretimi Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-12",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261012-3.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33398"
-  },
-  {
-   "id": "rg-20261012-20261012-4htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Samsun Üniversitesi Tıp Fakültesi Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-12",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261012-4.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33398"
-  },
-  {
-   "id": "rg-20261012-20261012-5htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Türk-Alman Üniversitesi Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-12",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261012-5.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33398"
-  },
-  {
-   "id": "rg-20261012-20261012-6htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Üsküdar Üniversitesi Miyopi Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "ozet": "",
-   "tarih": "2026-10-12",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261012-6.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33398"
   }
  ]
 }
