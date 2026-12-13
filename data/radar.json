@@ -1,12 +1,12 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-12T21:57+03:00",
+ "guncelleme": "2026-12-13T04:37+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
    "gun": 13,
    "hata": [
-    "2026-12-02: <urlopen error timed out>"
+    "2026-12-04: <urlopen error timed out>"
    ]
   },
   "aym": {
@@ -19,6 +19,70 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "rg-20261213-20261213-1pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Birleşmiş Milletler Güvenlik Konseyinin 1267 (1999), 1988 (2011), 1989 (2011) ve 2253 (2015) Sayılı Kararlarıyla Listelenen Kişi, Kuruluş veya Organizasyonların Tasarrufunda Bulunan Malvarlığının Dondurulması Hakkındaki 30/9/2013 Tarihli ve 2013/5428 Sayılı Bakanlar Kurulu Kararının Eki (1) Sayılı Listede Değişiklik Yapılmasına İlişkin Karar (Karar Sayısı: 12128)",
+   "ozet": "",
+   "tarih": "2026-12-13",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-1.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33459"
+  },
+  {
+   "id": "rg-20261213-20261213-2pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı Listenin (A) Cetvelinde Yer Alan Bazı Mallara Uygulanacak Asgari Maktu Vergi Tutarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12129)",
+   "ozet": "",
+   "tarih": "2026-12-13",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-2.pdf",
+   "alanlar": [
+    "Vergi"
+   ],
+   "onem": 2,
+   "rgSayi": "33459"
+  },
+  {
+   "id": "rg-20261213-20261213-5htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Ulusal Meslek Standartlarına Dair Tebliğde Değişiklik Yapılmasına İlişkin Tebliğ (No: 2026/14)",
+   "ozet": "",
+   "tarih": "2026-12-13",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-5.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33459"
+  },
+  {
+   "id": "rg-20261213-20261213-3pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanliğina Vekâlet Etme İşlemi̇",
+   "baslik": "Cumhurbaşkanlığına, Cumhurbaşkanı Yardımcısı Cevdet YILMAZ’ın Vekâlet Etmesine Dair Tezkere",
+   "ozet": "",
+   "tarih": "2026-12-13",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-3.pdf",
+   "alanlar": [],
+   "onem": 1,
+   "rgSayi": "33459"
+  },
+  {
+   "id": "rg-20261213-20261213-4htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "İstanbul Medeniyet Üniversitesi Lisansüstü Eğitim Enstitüsü Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-13",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-4.htm",
+   "alanlar": [
+    "İdare"
+   ],
+   "onem": 1,
+   "rgSayi": "33459"
+  },
   {
    "id": "rg-20261212-20261212-6pdf",
    "kaynak": "rg",
@@ -2136,7 +2200,9 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2021/55302"
+   "basvuruNo": "2021/55302",
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-8.pdf",
+   "rgSayi": "33448"
   },
   {
    "id": "aym-a48539d3-00d9-4696-9a24-26d830aa2090",
@@ -2253,7 +2319,9 @@
    "onem": 3,
    "esasNo": "2025/164",
    "kararNo": "2026/105",
-   "basvuruNo": null
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-2.pdf",
+   "rgSayi": "33448"
   },
   {
    "id": "aym-d9742258-6d60-4cb0-84d6-9ebf7956dcbc",
@@ -2272,7 +2340,9 @@
    "onem": 3,
    "esasNo": "2026/119",
    "kararNo": "2026/233",
-   "basvuruNo": null
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-7.pdf",
+   "rgSayi": "33448"
   },
   {
    "id": "aym-3444526e-a993-468a-9dc8-ce7367f443e0",
@@ -2291,7 +2361,9 @@
    "onem": 3,
    "esasNo": "2026/157",
    "kararNo": "2026/230",
-   "basvuruNo": null
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-6.pdf",
+   "rgSayi": "33448"
   },
   {
    "id": "aym-b2bbd4f4-091a-104a-15a9-cf2807d9c0c2",
@@ -2310,7 +2382,9 @@
    "onem": 3,
    "esasNo": "2025/7",
    "kararNo": "2026/196",
-   "basvuruNo": null
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-5.pdf",
+   "rgSayi": "33448"
   },
   {
    "id": "aym-f6903f22-eb42-4de0-a0eb-4b9e6c68a822",
@@ -2329,7 +2403,9 @@
    "onem": 3,
    "esasNo": "2026/64",
    "kararNo": "2026/180",
-   "basvuruNo": null
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-4.pdf",
+   "rgSayi": "33448"
   },
   {
    "id": "aym-7b9397dd-d6cd-425c-b757-d9b0a8c75792",
@@ -2348,7 +2424,9 @@
    "onem": 3,
    "esasNo": "2026/15",
    "kararNo": "2026/144",
-   "basvuruNo": null
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-3.pdf",
+   "rgSayi": "33448"
   },
   {
    "id": "aym-26d26e03-904c-4ba2-acd8-fb51ddbe32ea",
@@ -13121,113 +13199,6 @@
    "esasNo": null,
    "kararNo": null,
    "basvuruNo": "2023/15347"
-  },
-  {
-   "id": "aym-7fa798c2-4ad3-4fda-9d60-6ec950b2c011",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Mine Özen başvurusu",
-   "ozet": "Başvuru; boşanma davasının uzun sürmesi ve kanunda öngörülen bekleme süresi nedeniyle evlenme hakkının, yapılan yargılamada davanın sonucuna etkili iddiaların kararda karşılanmaması nedeniyle de gerekçeli karar hakkının ihlal edildiği iddialarına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2021/24140",
-   "tarih": "2026-10-13",
-   "kararTarihi": "2026-06-18",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjdmYTc5OGMyLTRhZDMtNGZkYS05ZDYwLTZlYzk1MGIyYzAxMQ&type=BireyselBasvuru",
-   "alanlar": [
-    "Aile"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2021/24140"
-  },
-  {
-   "id": "rg-20261013-20261013-1htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Elektrikli Skuter Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-13",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261013-1.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33399"
-  },
-  {
-   "id": "rg-20261013-20261013-2htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Taşıma İşleri Organizatörlüğü Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-13",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261013-2.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33399"
-  },
-  {
-   "id": "rg-20261013-20261013-3htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Tehlikeli Maddelerin Demiryolu ile Taşınması Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-13",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261013-3.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33399"
-  },
-  {
-   "id": "rg-20261013-20261013-4htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Yükseköğretim Kurumları Teknoloji Transfer Ofisi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-13",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261013-4.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 2,
-   "rgSayi": "33399"
-  },
-  {
-   "id": "aym-09d8251e-6bb2-4a9a-9c41-df01e50b77df",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Süleyman Koç başvurusu",
-   "ozet": "Başvuru, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal Olmadığı)",
-   "etiket": "B. No: 2023/11234",
-   "tarih": "2026-10-13",
-   "kararTarihi": "2026-09-03",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjA5ZDgyNTFlLTZiYjItNGE5YS05YzQxLWRmMDFlNTBiNzdkZg&type=BireyselBasvuru",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 2,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2023/11234"
-  },
-  {
-   "id": "aym-c33a0416-6552-4a0a-9b79-d184dce91810",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "L.D. başvurusu",
-   "ozet": "Başvuru; devletin millî güvenliğine karşı faaliyette bulunduğuna karar verilen Fetullahçı Terör Örgütü ve/veya Paralel Devlet Yapılanmasıyla iltisakının ve irtibatının olduğu değerlendirilen yargı mensubunun meslekten çıkarılması nedeniyle özel hayata saygı hakkının, kesinleşmiş bir ceza mahkemesi kararı olmadan kamu görevinden çıkarma kararı verilmesi nedeniyle masumiyet karinesinin, açılan iptal davasının uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir.",
-   "sonuc": "Esas (İhlal Olmadığı)",
-   "etiket": "B. No: 2021/40612",
-   "tarih": "2026-10-13",
-   "kararTarihi": "2026-06-18",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmMzM2EwNDE2LTY1NTItNGEwYS05Yjc5LWQxODRkY2U5MTgxMA&type=BireyselBasvuru",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 2,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2021/40612"
   }
  ]
 }
