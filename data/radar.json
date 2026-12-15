@@ -1,11 +1,14 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-15T10:06+03:00",
+ "guncelleme": "2026-12-16T02:50+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
-   "gun": 14,
-   "hata": null
+   "gun": 12,
+   "hata": [
+    "2026-12-12: <urlopen error timed out>",
+    "2026-12-06: <urlopen error timed out>"
+   ]
   },
   "aym": {
    "ok": true,
@@ -17,6 +20,176 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "rg-20261216-20261216-1pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12131)",
+   "ozet": "",
+   "tarih": "2026-12-16",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-1.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33462"
+  },
+  {
+   "id": "rg-20261216-20261216-11htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "4749 Sayılı Kanun Kapsamında Dış Finansman Sağlanmasına İlişkin Usul ve Esaslar Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-16",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-11.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33462"
+  },
+  {
+   "id": "rg-20261216-20261216-12htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "2521 Sayılı Avda ve Sporda Kullanılan Tüfekler, Nişan Tabancaları ve Av Bıçaklarının Yapımı, Alımı, Satımı ve Bulundurulmasına Dair Kanunun Uygulanmasına İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-16",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-12.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33462"
+  },
+  {
+   "id": "rg-20261216-20261216-3htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Sigorta ve Reasürans Şirketleri ile Emeklilik Şirketlerinin Finansal Raporlamaları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-16",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-3.htm",
+   "alanlar": [
+    "İş",
+    "Ticaret"
+   ],
+   "onem": 2,
+   "rgSayi": "33462"
+  },
+  {
+   "id": "rg-20261216-20261216-4htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Ormancılık Faaliyetlerinde Kullanılacak Damga veya Damga Yerine Geçecek İşaretlere Ait Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-16",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-4.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33462"
+  },
+  {
+   "id": "rg-20261216-20261216-5htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600)",
+   "ozet": "",
+   "tarih": "2026-12-16",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-5.htm",
+   "alanlar": [
+    "Vergi"
+   ],
+   "onem": 2,
+   "rgSayi": "33462"
+  },
+  {
+   "id": "rg-20261216-20261216-6htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601)",
+   "ozet": "",
+   "tarih": "2026-12-16",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-6.htm",
+   "alanlar": [
+    "Vergi"
+   ],
+   "onem": 2,
+   "rgSayi": "33462"
+  },
+  {
+   "id": "rg-20261216-20261216-7htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "6563 Sayılı Elektronik Ticaretin Düzenlenmesi Hakkında Kanunun 12 nci Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
+   "ozet": "",
+   "tarih": "2026-12-16",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-7.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33462"
+  },
+  {
+   "id": "rg-20261216-20261216-8htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "6585 Sayılı Perakende Ticaretin Düzenlenmesi Hakkında Kanunun 18 inci Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
+   "ozet": "",
+   "tarih": "2026-12-16",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-8.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33462"
+  },
+  {
+   "id": "rg-20261216-20261216-13htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Zorunlu Karşılıklar Hakkında Tebliğ (Sayı: 2013/15)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/13)",
+   "ozet": "",
+   "tarih": "2026-12-16",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-13.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33462"
+  },
+  {
+   "id": "rg-20261216-20261216-9htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Sigorta ve Reasürans ile Emeklilik Şirketlerinin Finansal Tablolarının Sunumu Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+   "ozet": "",
+   "tarih": "2026-12-16",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-9.htm",
+   "alanlar": [
+    "İş",
+    "Ticaret"
+   ],
+   "onem": 2,
+   "rgSayi": "33462"
+  },
+  {
+   "id": "rg-20261216-20261216-10htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Sigortacılık Tekdüzen Hesap Planı ve İzahnamesi Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+   "ozet": "",
+   "tarih": "2026-12-16",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-10.htm",
+   "alanlar": [
+    "Ticaret"
+   ],
+   "onem": 2,
+   "rgSayi": "33462"
+  },
+  {
+   "id": "rg-20261216-20261216-2htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-16",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-2.htm",
+   "alanlar": [
+    "İdare"
+   ],
+   "onem": 1,
+   "rgSayi": "33462"
+  },
   {
    "id": "rg-20261215-20261215-10pdf",
    "kaynak": "rg",
@@ -2435,9 +2608,7 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2021/55302",
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-8.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": "2021/55302"
   },
   {
    "id": "aym-a48539d3-00d9-4696-9a24-26d830aa2090",
@@ -2554,9 +2725,7 @@
    "onem": 3,
    "esasNo": "2025/164",
    "kararNo": "2026/105",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-2.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-d9742258-6d60-4cb0-84d6-9ebf7956dcbc",
@@ -2575,9 +2744,7 @@
    "onem": 3,
    "esasNo": "2026/119",
    "kararNo": "2026/233",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-7.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-3444526e-a993-468a-9dc8-ce7367f443e0",
@@ -2596,9 +2763,7 @@
    "onem": 3,
    "esasNo": "2026/157",
    "kararNo": "2026/230",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-6.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-b2bbd4f4-091a-104a-15a9-cf2807d9c0c2",
@@ -2617,9 +2782,7 @@
    "onem": 3,
    "esasNo": "2025/7",
    "kararNo": "2026/196",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-5.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-f6903f22-eb42-4de0-a0eb-4b9e6c68a822",
@@ -2638,9 +2801,7 @@
    "onem": 3,
    "esasNo": "2026/64",
    "kararNo": "2026/180",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-4.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-7b9397dd-d6cd-425c-b757-d9b0a8c75792",
@@ -2659,9 +2820,7 @@
    "onem": 3,
    "esasNo": "2026/15",
    "kararNo": "2026/144",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-3.pdf",
-   "rgSayi": "33448"
+   "basvuruNo": null
   },
   {
    "id": "aym-26d26e03-904c-4ba2-acd8-fb51ddbe32ea",
@@ -11160,907 +11319,6 @@
    "alanlar": [],
    "onem": 1,
    "rgSayi": "33403"
-  },
-  {
-   "id": "rg-20261016-20261016-20pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2025/110 (Siyasi Parti Mali Denetimi), K: 2026/31 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-20.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-21pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2025/122 (Siyasi Parti Mali Denetimi), K: 2026/32 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-21.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-22pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2025/126 (Siyasi Parti Mali Denetimi), K: 2026/33 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-22.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-23pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2020/69 (Siyasi Parti Mali Denetimi), K: 2026/34 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-23.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-24pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2022/24 (Siyasi Parti Mali Denetimi), K: 2026/35 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-24.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-25pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2020/74 (Siyasi Parti Mali Denetimi), K: 2026/36 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-25.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-26pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2021/13 (Siyasi Parti Mali Denetimi), K: 2026/37 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-26.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-27pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2023/14 (Siyasi Parti Mali Denetimi), K: 2026/38 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-27.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-28pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2021/54 (Siyasi Parti Mali Denetimi), K: 2026/39 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-28.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-29pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2022/12 (Siyasi Parti Mali Denetimi), K: 2026/40 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-29.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-30pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2023/79 (Siyasi Parti Mali Denetimi), K: 2026/41 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-30.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-31pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2021/58 (Siyasi Parti Mali Denetimi), K: 2026/42 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-31.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-32pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2021/67 (Siyasi Parti Mali Denetimi), K: 2026/43 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-32.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-33pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2022/55 (Siyasi Parti Mali Denetimi), K: 2026/44 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-33.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-34pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2021/69 (Siyasi Parti Mali Denetimi), K: 2026/45 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-34.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-35pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2022/77 (Siyasi Parti Mali Denetimi), K: 2026/46 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-35.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-36pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2022/17 (Siyasi Parti Mali Denetimi), K: 2026/47 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-36.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-37pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2022/21 (Siyasi Parti Mali Denetimi), K: 2026/48 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-37.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-38pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2022/39 (Siyasi Parti Mali Denetimi), K: 2026/49 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-38.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-39pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2022/40 (Siyasi Parti Mali Denetimi), K: 2026/50 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-39.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-40pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2022/44 (Siyasi Parti Mali Denetimi), K: 2026/51 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-40.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-41pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2022/51 (Siyasi Parti Mali Denetimi), K: 2026/52 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-41.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-42pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2023/65 (Siyasi Parti Mali Denetimi), K: 2026/53 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-42.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-43pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2022/67 (Siyasi Parti Mali Denetimi), K: 2026/54 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-43.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-44pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2022/79 (Siyasi Parti Mali Denetimi), K: 2026/55 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-44.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-45pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2022/82 (Siyasi Parti Mali Denetimi), K: 2026/56 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-45.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-46pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2022/86 (Siyasi Parti Mali Denetimi), K: 2026/57 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-46.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-47pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2023/1 (Siyasi Parti Mali Denetimi), K: 2026/58 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-47.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-48pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2023/6 (Siyasi Parti Mali Denetimi), K: 2026/59 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-48.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-49pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2023/9 (Siyasi Parti Mali Denetimi), K: 2026/60 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-49.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-50pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2023/38 (Siyasi Parti Mali Denetimi), K: 2026/61 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-50.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-51pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2023/45 (Siyasi Parti Mali Denetimi), K: 2026/62 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-51.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-52pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2023/87 (Siyasi Parti Mali Denetimi), K: 2026/63 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-52.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-55pdf",
-   "kaynak": "rg",
-   "tur": "AYM Kararı",
-   "baslik": "Anayasa Mahkemesinin 6/5/2026 Tarihli ve 2022/11105 Başvuru Numaralı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-55.pdf",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "rgSayi": "33402",
-   "basvuruNo": "2022/11105"
-  },
-  {
-   "id": "aym-ce6821cf-a2a1-44a7-a845-0e9ee19e5a58",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Olcay Özçelik başvurusu",
-   "ozet": "Başvuru, tutuklamanın hukuki olmaması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2024/31038",
-   "tarih": "2026-10-16",
-   "kararTarihi": "2026-03-04",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmNlNjgyMWNmLWEyYTEtNDRhNy1hODQ1LTBlOWVlMTllNWE1OA&type=BireyselBasvuru",
-   "alanlar": [
-    "Ceza",
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2024/31038"
-  },
-  {
-   "id": "aym-f473d36c-0f97-49ba-9a73-22a6b57157ca",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Muhammet Babur başvurusu",
-   "ozet": "Başvuru, bir satış işleminin haksız ticari uygulama kabul edilerek idari yaptırım uygulanması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2021/24689",
-   "tarih": "2026-10-16",
-   "kararTarihi": "2026-05-06",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmY0NzNkMzZjLTBmOTctNDliYS05YTczLTIyYTZiNTcxNTdjYQ&type=BireyselBasvuru",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2021/24689"
-  },
-  {
-   "id": "aym-f3938f93-775f-4b20-a414-c0689a2f0c10",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "İsmail Yılmaz Kıvrak başvurusu",
-   "ozet": "Başvuru, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2023/17745",
-   "tarih": "2026-10-16",
-   "kararTarihi": "2026-07-21",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmYzOTM4ZjkzLTc3NWYtNGIyMC1hNDE0LWMwNjg5YTJmMGMxMA&type=BireyselBasvuru",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2023/17745"
-  },
-  {
-   "id": "aym-a18ece2b-88b0-4fec-b6ce-cdba9c5e6f96",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Arif Yıldız başvurusu",
-   "ozet": "Başvuru, resen emeklilik işleminin iptali talebiyle açılan davanın reddedilmesi nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2021/64571",
-   "tarih": "2026-10-16",
-   "kararTarihi": "2026-07-21",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmExOGVjZTJiLTg4YjAtNGZlYy1iNmNlLWNkYmE5YzVlNmY5Ng&type=BireyselBasvuru",
-   "alanlar": [
-    "İş"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2021/64571"
-  },
-  {
-   "id": "aym-cea5ba51-f2ab-42d9-9d74-994668b5bc87",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Vahit Güzel başvurusu",
-   "ozet": "Başvuru; dava konusu taşınmazın imar planında un fabrikası depolama alanından konut alanına dönüştürülmesine ilişkin meclis kararı ve bu meclis kararına yapılan itirazın reddine ilişkin kararın iptali talebiyle açılan davanın kabul edilmesi nedeniyle özel hayata saygı hakkının, yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2021/16186",
-   "tarih": "2026-10-16",
-   "kararTarihi": "2026-07-21",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmNlYTViYTUxLWYyYWItNDJkOS05ZDc0LTk5NDY2OGI1YmM4Nw&type=BireyselBasvuru",
-   "alanlar": [
-    "Gayrimenkul",
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2021/16186"
-  },
-  {
-   "id": "aym-b39ddfa6-0f58-432a-a29e-c823583f088a",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Sinan Şahan başvurusu",
-   "ozet": "Başvuru, kapalı görüşlerin kaydedilmemesi ve mevcut kayıtların silinmesi talebinin reddedilmesi nedeniyle özel hayata ve aile hayatına saygı hakkı ile haberleşme hürriyetinin ihlal edildiği iddialarına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2021/2611",
-   "tarih": "2026-10-16",
-   "kararTarihi": "2026-07-21",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmIzOWRkZmE2LTBmNTgtNDMyYS1hMjllLWM4MjM1ODNmMDg4YQ&type=BireyselBasvuru",
-   "alanlar": [
-    "Aile",
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2021/2611"
-  },
-  {
-   "id": "aym-5be1c9fa-be55-4ef3-b8f6-973bbf3f2fa5",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Erdem Aktı başvurusu",
-   "ozet": "Başvuru, başvurucunun almış olduğu disiplin cezaları ile ilgili evrakın bir örneğinin tarafına iletilmesine yönelik talebine olumlu cevap verilmemesi nedeniyle kişisel verilerin korunmasını isteme hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2020/38775",
-   "tarih": "2026-10-16",
-   "kararTarihi": "2026-07-21",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjViZTFjOWZhLWJlNTUtNGVmMy1iOGY2LTk3M2JiZjNmMmZhNQ&type=BireyselBasvuru",
-   "alanlar": [
-    "İdare",
-    "Bilişim"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2020/38775"
-  },
-  {
-   "id": "rg-20261016-20261016-3pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Kamu Kurum ve Kuruluşlarının Ürettikleri Bazı Mal ve Hizmetlerden Ücretsiz veya İndirimli Olarak Faydalanacakların Tespitine İlişkin Karar (Karar Sayısı: 11877)",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-3.pdf",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-4pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Bingöl İli, Adaklı İlçesi, Hasbağlar Köyünün Aynı İlin Kiğı İlçesine Bağlanması Hakkında Karar (Karar Sayısı: 11878)",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-4.pdf",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-8pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Hatay İli, Antakya ve Reyhanlı İlçelerinde Bulunan Bazı Yerlerde Arazi Toplulaştırması ve Tarla İçi Geliştirme Hizmetleri Yapılması Hakkında Karar (Karar Sayısı: 11882)",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-8.pdf",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-9pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Özelleştirme İdaresi Başkanlığı ile İlgili Kararlar (Karar Sayısı: 11883, 11884, 11885, 11886)",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-9.pdf",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-11pdf",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Polis Bakım ve Yardım Sandığı Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik (Karar Sayısı: 11887)",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-11.pdf",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-12htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Makine Emniyeti Yönetmeliği (2023/1230/AB)",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-12.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-13htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "KOSGEB Destekleyiciler Yönetmeliğinin Yürürlükten Kaldırılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-13.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-14htm",
-   "kaynak": "rg",
-   "tur": "Tebliğ",
-   "baslik": "Harici Güç Kaynakları, Kablosuz Şarj Cihazları, Kablosuz Şarj Pedleri, Genel Kullanım Amaçlı Taşınabilir Bataryalar İçin Batarya Şarj Cihazları ve USB Tip-C Kabloları ile İlgili Çevreye Duyarlı Tasarım Gerekliliklerine Dair Tebliğ (2025/2052/AB) (SGM-2026/7)",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-14.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-15htm",
-   "kaynak": "rg",
-   "tur": "Tebliğ",
-   "baslik": "Ev ve Büro Tipi Elektrik-Elektronik Cihazların Hazırda Bekleme, Kapalı ve Ağ Bağlantılı Hazırda Bekleme Konumlarının Elektrik Enerjisi Tüketimi ile İlgili Çevreye Duyarlı Tasarım Gerekliliklerine Dair Tebliğ (2023/826/AB) (SGM-2024/5)’de Değişiklik Yapılması Hakkında Tebliğ (SGM-2026/8)",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-15.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-16htm",
-   "kaynak": "rg",
-   "tur": "Tebliğ",
-   "baslik": "Ev Tipi Çamaşır Kurutma Makineleri ile İlgili Çevreye Duyarlı Tasarım Gerekliliklerine Dair Tebliğ (2023/2533/AB) (SGM-2024/3)’de Değişiklik Yapılması Hakkında Tebliğ (SGM-2026/9)",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-16.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-17pdf",
-   "kaynak": "rg",
-   "tur": "Tebliğ",
-   "baslik": "Ev Tipi Çamaşır Kurutma Makinelerinin Enerji Etiketlemesine Dair Tebliğ (2023/2534/AB) (SGM-2024/4)’de Değişiklik Yapılması Hakkında Tebliğ (SGM-2026/10)",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-17.pdf",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-18htm",
-   "kaynak": "rg",
-   "tur": "Tebliğ",
-   "baslik": "Kamu İhale Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-18.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 2,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "aym-cb5e101c-df9b-4445-b3b1-3f7e94014525",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Murat Aygün (2) başvurusu",
-   "ozet": "Başvuru, haksız fiilden kaynaklanan tazminat davalarında ihtiyati haciz kararı verilmesi ve ihtiyati haczin uzun süredir devam etmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal Olmadığı)",
-   "etiket": "B. No: 2023/101056",
-   "tarih": "2026-10-16",
-   "kararTarihi": "2026-07-21",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmNiNWUxMDFjLWRmOWItNDQ0NS1iM2IxLTNmN2U5NDAxNDUyNQ&type=BireyselBasvuru",
-   "alanlar": [
-    "İcra",
-    "Borçlar",
-    "Anayasa"
-   ],
-   "onem": 2,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2023/101056"
-  },
-  {
-   "id": "aym-6fa49f12-c12a-42bc-8042-539a98930b0a",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Mehmet Dural başvurusu",
-   "ozet": "Başvuru, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal Olmadığı)",
-   "etiket": "B. No: 2022/93642",
-   "tarih": "2026-10-16",
-   "kararTarihi": "2026-07-21",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjZmYTQ5ZjEyLWMxMmEtNDJiYy04MDQyLTUzOWE5ODkzMGIwYQ&type=BireyselBasvuru",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 2,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2022/93642"
-  },
-  {
-   "id": "aym-0950b361-1cd8-428f-ab90-7b2463a86ba1",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Hanife Avcıkaya ve Remazan Avcıkaya başvurusu",
-   "ozet": "Başvuru, infaz kurumunda intihar etme nedeniyle yaşam hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal Olmadığı)",
-   "etiket": "B. No: 2022/2307",
-   "tarih": "2026-10-16",
-   "kararTarihi": "2026-07-21",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjA5NTBiMzYxLTFjZDgtNDI4Zi1hYjkwLTdiMjQ2M2E4NmJhMQ&type=BireyselBasvuru",
-   "alanlar": [
-    "Ceza",
-    "Anayasa"
-   ],
-   "onem": 2,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2022/2307"
-  },
-  {
-   "id": "rg-20261016-20261016-2pdf",
-   "kaynak": "rg",
-   "tur": "Düzenleme",
-   "baslik": "Türkiye Cumhuriyeti Hükümeti ile Kuzey Kıbrıs Türk Cumhuriyeti Hükümeti Arasında 24 Eylül 2025 Tarihinde İmzalanan KKTC Fiber Optik Altyapısının Geliştirilmesi ve Fiber Optik Kablolar Üzerinden Sunulan Hizmetlerin Hanelere ve İşletmelere Götürülmesi Kapsamında Yapılacak Çalışmalara İlişkin İşbirliği Protokolünde Değişiklik Yapılmasına İlişkin Ek Protokolün Onaylanması Hakkında Karar (Karar Sayısı: 11876)",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-2.pdf",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-5pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Sivas İli, Merkez İlçesi, Yenişehir Mahallesi Sınırları İçerisinde Bulunan Bazı Taşınmazlar ile Üzerlerindeki Muhdesatın, Cumhuriyet Üniversitesi Yeni Hastanesi Bağlantı Yolunun Yapımı Amacıyla Sivas Belediye Başkanlığı Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11879)",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-5.pdf",
-   "alanlar": [
-    "İdare",
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-6pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "154 kV Türkoğlu OSB TM-Kipaş Kağıt TM Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11880)",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-6.pdf",
-   "alanlar": [
-    "Ticaret",
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-7pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "400/154 kV Likya Havza Transformatör Merkezi Sahası Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11881)",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-7.pdf",
-   "alanlar": [
-    "Ticaret",
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-10pdf",
-   "kaynak": "rg",
-   "tur": "Atama Kararı",
-   "baslik": "Cumhurbaşkanlığı Tarafından Yapılan Atamalar Hakkında Kararlar (Karar: 2026/323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335)",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-10.pdf",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33402"
-  },
-  {
-   "id": "rg-20261016-20261016-19pdf",
-   "kaynak": "rg",
-   "tur": "İlke Karari",
-   "baslik": "Kültür Varlıklarını Koruma Yüksek Kurulunun 23/09/2026 Tarihli ve 4390 Sayılı İlke Kararı",
-   "ozet": "",
-   "tarih": "2026-10-16",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-19.pdf",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33402"
   }
  ]
 }
