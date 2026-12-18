@@ -1,12 +1,13 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-17T19:06+03:00",
+ "guncelleme": "2026-12-18T13:04+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
-   "gun": 13,
+   "gun": 12,
    "hata": [
-    "2026-12-06: <urlopen error timed out>"
+    "2026-12-12: <urlopen error timed out>",
+    "2026-12-07: <urlopen error timed out>"
    ]
   },
   "aym": {
@@ -19,6 +20,168 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "rg-20261218-20261218-13pdf",
+   "kaynak": "rg",
+   "tur": "Yargıtay Kararı",
+   "baslik": "Yargıtay 9. Hukuk Dairesine Ait Kararlar",
+   "ozet": "",
+   "tarih": "2026-12-18",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-13.pdf",
+   "alanlar": [],
+   "onem": 3,
+   "rgSayi": "33464"
+  },
+  {
+   "id": "rg-20261218-20261218-1htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Defterdarlıkların Kuruluş ve Görev Yönetmeliği",
+   "ozet": "",
+   "tarih": "2026-12-18",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-1.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33464"
+  },
+  {
+   "id": "rg-20261218-20261218-2htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Tahıl Tohumu Sertifikasyonu ve Pazarlaması Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-18",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-2.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33464"
+  },
+  {
+   "id": "rg-20261218-20261218-3htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Ticaret Bakanlığı Taşra Teşkilatı Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-18",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-3.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33464"
+  },
+  {
+   "id": "rg-20261218-20261218-4htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Ticaret Bakanlığı Yer Değiştirme Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-18",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-4.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33464"
+  },
+  {
+   "id": "rg-20261218-20261218-5htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Orman Ürünlerinin Satış Usul ve Esasları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-18",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-5.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33464"
+  },
+  {
+   "id": "rg-20261218-20261218-6htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "2872 Sayılı Çevre Kanunu Uyarınca Alınacak Geri Kazanım Katılım Payı Tutarlarına İlişkin Tebliğ (2027/1)",
+   "ozet": "",
+   "tarih": "2026-12-18",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-6.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33464"
+  },
+  {
+   "id": "rg-20261218-20261218-7htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336)",
+   "ozet": "",
+   "tarih": "2026-12-18",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm",
+   "alanlar": [
+    "Vergi"
+   ],
+   "onem": 2,
+   "rgSayi": "33464"
+  },
+  {
+   "id": "rg-20261218-20261218-8htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (Sayı: 2020/16)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/14)",
+   "ozet": "",
+   "tarih": "2026-12-18",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-8.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33464"
+  },
+  {
+   "id": "rg-20261218-20261218-9htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usûl ve Esaslar Hakkında Tebliğ (Sayı: 2020/7)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/15)",
+   "ozet": "",
+   "tarih": "2026-12-18",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-9.htm",
+   "alanlar": [
+    "Tüketici"
+   ],
+   "onem": 2,
+   "rgSayi": "33464"
+  },
+  {
+   "id": "rg-20261218-20261218-10htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişkin Usul ve Esaslar Hakkında Tebliğ (Sayı: 2020/4)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/16)",
+   "ozet": "",
+   "tarih": "2026-12-18",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-10.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33464"
+  },
+  {
+   "id": "rg-20261218-20261218-11htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "7381 Sayılı Nükleer Düzenleme Kanununun 25 inci Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezalarına İlişkin Tebliğ",
+   "ozet": "",
+   "tarih": "2026-12-18",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-11.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33464"
+  },
+  {
+   "id": "rg-20261218-20261218-12pdf",
+   "kaynak": "rg",
+   "tur": "Kurul Kararı",
+   "baslik": "Tasarruf Mevduatı Sigorta Fonu Fon Kurulunun 03/12/2026 Tarihli ve 2026/880 Sayılı Kararı",
+   "ozet": "",
+   "tarih": "2026-12-18",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-12.pdf",
+   "alanlar": [
+    "Ticaret"
+   ],
+   "onem": 1,
+   "rgSayi": "33464"
+  },
   {
    "id": "rg-20261217-20261217-14pdf",
    "kaynak": "rg",
@@ -11436,70 +11599,6 @@
    "alanlar": [],
    "onem": 1,
    "rgSayi": "33405"
-  },
-  {
-   "id": "rg-20261018-20261018-1htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Ataşehir Adıgüzel Meslek Yüksekokulu Gıda ve Bitkisel Üretim Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "ozet": "",
-   "tarih": "2026-10-18",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261018-1.htm",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33404"
-  },
-  {
-   "id": "rg-20261018-20261018-2htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Ataşehir Adıgüzel Meslek Yüksekokulu Projeler, Girişimcilik, Kuluçka ve Hızlandırma Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "ozet": "",
-   "tarih": "2026-10-18",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261018-2.htm",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33404"
-  },
-  {
-   "id": "rg-20261018-20261018-3htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Ataşehir Adıgüzel Meslek Yüksekokulu Türkçe Öğretimi Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "ozet": "",
-   "tarih": "2026-10-18",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261018-3.htm",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33404"
-  },
-  {
-   "id": "rg-20261018-20261018-4htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Ege Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-18",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261018-4.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33404"
-  },
-  {
-   "id": "rg-20261018-20261018-5htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "İstanbul Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği",
-   "ozet": "",
-   "tarih": "2026-10-18",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261018-5.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33404"
   }
  ]
 }
