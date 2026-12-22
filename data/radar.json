@@ -1,12 +1,12 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-21T22:28+03:00",
+ "guncelleme": "2026-12-22T13:47+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
    "gun": 13,
    "hata": [
-    "2026-12-17: <urlopen error timed out>"
+    "2026-12-13: <urlopen error timed out>"
    ]
   },
   "aym": {
@@ -19,6 +19,42 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "rg-20261222-20261222-1htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Ulusal Gıda Referans Laboratuvar Müdürlüğünün Görev Yetki ve Sorumlulukları ile Çalışma Usul ve Esaslarına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-22",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-1.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33468"
+  },
+  {
+   "id": "rg-20261222-20261222-2htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Engelli Bireylere Yönelik Sınav Uygulamalarında ve Engelli Kontenjanında Aranacak Sağlık Şartlarına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-22",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-2.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33468"
+  },
+  {
+   "id": "rg-20261222-20261222-3htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Beşeri Tıbbi Ürünlerin Fiyatlandırılması Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+   "ozet": "",
+   "tarih": "2026-12-22",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-3.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33468"
+  },
   {
    "id": "rg-20261221-20261221-1htm",
    "kaynak": "rg",
@@ -493,7 +529,9 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2024/43621"
+   "basvuruNo": "2024/43621",
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-9.pdf",
+   "rgSayi": "33463"
   },
   {
    "id": "aym-8d116626-a7cd-445b-bb5d-431fa5e71c02",
@@ -512,7 +550,9 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2023/7204"
+   "basvuruNo": "2023/7204",
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-13.pdf",
+   "rgSayi": "33463"
   },
   {
    "id": "aym-0221eeef-7806-4032-b420-75d8d18c3151",
@@ -532,7 +572,9 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2021/65313"
+   "basvuruNo": "2021/65313",
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-11.pdf",
+   "rgSayi": "33463"
   },
   {
    "id": "aym-19d2eff1-889c-408f-967b-233e6785ae1a",
@@ -551,7 +593,9 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2020/23815"
+   "basvuruNo": "2020/23815",
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-12.pdf",
+   "rgSayi": "33463"
   },
   {
    "id": "aym-30d3b384-d9d4-41a1-98fd-483dcb1d8976",
@@ -570,7 +614,9 @@
    "onem": 3,
    "esasNo": "2026/22",
    "kararNo": "2026/179",
-   "basvuruNo": null
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-6.pdf",
+   "rgSayi": "33463"
   },
   {
    "id": "aym-1c7fb439-afaa-4b1a-b4d8-7a1fdacf82fc",
@@ -589,7 +635,9 @@
    "onem": 3,
    "esasNo": "2026/115",
    "kararNo": "2026/215",
-   "basvuruNo": null
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-7.pdf",
+   "rgSayi": "33463"
   },
   {
    "id": "aym-0cc65f7f-7a65-c870-d77d-1ffcd34743cd",
@@ -609,7 +657,9 @@
    "onem": 3,
    "esasNo": "2024/150",
    "kararNo": "2026/65",
-   "basvuruNo": null
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-5.pdf",
+   "rgSayi": "33463"
   },
   {
    "id": "rg-20261217-20261217-2htm",
@@ -665,7 +715,9 @@
    "onem": 2,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2024/22450"
+   "basvuruNo": "2024/22450",
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-8.pdf",
+   "rgSayi": "33463"
   },
   {
    "id": "aym-2c457f15-a8f5-4149-99ba-ecc2ed7241a2",
@@ -686,7 +738,9 @@
    "onem": 2,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2024/59944"
+   "basvuruNo": "2024/59944",
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-10.pdf",
+   "rgSayi": "33463"
   },
   {
    "id": "rg-20261217-20261217-1pdf",
@@ -10898,167 +10952,6 @@
    ],
    "onem": 1,
    "rgSayi": "33409"
-  },
-  {
-   "id": "aym-88269f56-4634-4b49-be30-9ac0ce105739",
-   "kaynak": "aym",
-   "tur": "AYM Norm Denetimi",
-   "baslik": "663 sayılı Sağlık Alanında Bazı Düzenlemeler Hakkında Kanun",
-   "ozet": "11/10/2011 tarihli ve 663 sayılı Sağlık Alanında Bazı Düzenlemeler Hakkında Kanun Hükmünde Kararname’ye 1/2/2018 tarihli ve 7070 sayılı Kanun’un 62. maddesiyle eklenen 45/A maddesinin (3) numaralı fıkrasının üçüncü cümlesinde yer alan “ …kadrolu statüde … ” ibaresinin Anayasa’nın 13., 20. ve 41. maddelerine aykırılığı ileri sürülerek iptaline karar verilmesi talebidir.",
-   "sonuc": "Esas - Ret",
-   "etiket": "E. 2026/46, K. 2026/145",
-   "tarih": "2026-10-22",
-   "kararTarihi": "2026-06-25",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjg4MjY5ZjU2LTQ2MzQtNGI0OS1iZTMwLTlhYzBjZTEwNTczOQ&type=NormDenetimi",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": "2026/46",
-   "kararNo": "2026/145",
-   "basvuruNo": null
-  },
-  {
-   "id": "aym-21e4c6e6-173a-4d9c-92bf-a3b15ed4e332",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "İ.L. başvurusu",
-   "ozet": "Başvuru, anlatımları mahkûmiyet kararında belirleyici ölçüde delil olarak kullanılan tanıkların duruşmada sorgulanmalarına fırsat verilmemesi nedeniyle tanık sorgulama hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2020/9807",
-   "tarih": "2026-10-22",
-   "kararTarihi": "2026-02-24",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjIxZTRjNmU2LTE3M2EtNGQ5Yy05MmJmLWEzYjE1ZWQ0ZTMzMg&type=BireyselBasvuru",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2020/9807"
-  },
-  {
-   "id": "aym-7811d323-3375-4d0e-adb0-0c4d194abe50",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Emre Köse başvurusu",
-   "ozet": "Başvuru, polis meslek yüksekokulunda öğrenci olan kişi hakkında devam eden bir kovuşturma bulunduğundan bahisle kişinin okulla ilişiğinin kesilmesine karar verilmesi nedeniyle eğitim hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2023/59815",
-   "tarih": "2026-10-22",
-   "kararTarihi": "2026-03-05",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjc4MTFkMzIzLTMzNzUtNGQwZS1hZGIwLTBjNGQxOTRhYmU1MA&type=BireyselBasvuru",
-   "alanlar": [
-    "Ceza"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2023/59815"
-  },
-  {
-   "id": "aym-b23fa84c-29b8-46db-bfae-7a58c38cbf1f",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Metin Yamalak (5) başvurusu",
-   "ozet": "Başvuru, infaz edildikten uzun süre sonra kaldırılan disiplin cezasından dolayı meydana gelen maddi ve manevi zararların giderilmemesi nedeniyle ifade özgürlüğüyle bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2021/40650",
-   "tarih": "2026-10-22",
-   "kararTarihi": "2026-04-02",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmIyM2ZhODRjLTI5YjgtNDZkYi1iZmFlLTdhNThjMzhjYmYxZg&type=BireyselBasvuru",
-   "alanlar": [
-    "Ceza",
-    "İdare",
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2021/40650"
-  },
-  {
-   "id": "aym-1c020199-293a-46bb-8eb5-6a8cbeef86e3",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "M.Y. başvurusu",
-   "ozet": "Başvuru, kararın sonucunu değiştirebilecek nitelikteki esaslı iddiaların gerekçede karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal Olmadığı)",
-   "etiket": "B. No: 2021/7687",
-   "tarih": "2026-10-22",
-   "kararTarihi": "2026-03-05",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjFjMDIwMTk5LTI5M2EtNDZiYi04ZWI1LTZhOGNiZWVmODZlMw&type=BireyselBasvuru",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 2,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2021/7687"
-  },
-  {
-   "id": "rg-20261022-20261022-1pdf",
-   "kaynak": "rg",
-   "tur": "Kurul Kararı",
-   "baslik": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 21/10/2026 Tarihli ve 1160 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-22",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261022-1.pdf",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33408"
-  },
-  {
-   "id": "rg-20261022-20261022-2htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Ankara Medipol Üniversitesi Hukukta Dijital Dönüşüm ve Hukuk Teknolojileri Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "ozet": "",
-   "tarih": "2026-10-22",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261022-2.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33408"
-  },
-  {
-   "id": "rg-20261022-20261022-3htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Hacettepe Üniversitesi Arı ve Arı Ürünleri Uygulama ve Araştırma Merkezi (HARÜM) Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-22",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261022-3.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33408"
-  },
-  {
-   "id": "rg-20261022-20261022-4pdf",
-   "kaynak": "rg",
-   "tur": "Kurul Kararı",
-   "baslik": "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurulunun 19/10/2026 Tarihli ve 75935942-050.01.04-[01/46753] Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-22",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261022-4.pdf",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33408"
-  },
-  {
-   "id": "rg-20261022-20261022-5pdf",
-   "kaynak": "rg",
-   "tur": "Kurul Kararı",
-   "baslik": "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurulunun 19/10/2026 Tarihli ve 75935942-050.01.04-[01/46754] Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-22",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261022-5.pdf",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33408"
   }
  ]
 }
