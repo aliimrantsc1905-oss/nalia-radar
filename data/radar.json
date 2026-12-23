@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-22T20:14+03:00",
+ "guncelleme": "2026-12-23T13:53+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
@@ -17,6 +17,226 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "aym-2f8518bf-8d5a-4b7b-8b8c-f36c1928a18e",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Servet Gözlemecioğlu ve Diğerleri başvurusu",
+   "ozet": "Başvuru, kamulaştırma bedelinin enflasyon karşısında değer kaybına uğraması ve yargılamanın uzun sürmesi nedeniyle mülkiyet hakkı ile adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir.",
+   "sonuc": "Esas (İhlal)",
+   "etiket": "B. No: 2022/7320",
+   "tarih": "2026-12-23",
+   "kararTarihi": "2026-11-04",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjJmODUxOGJmLThkNWEtNGI3Yi04YjhjLWYzNmMxOTI4YTE4ZQ&type=BireyselBasvuru",
+   "alanlar": [
+    "Gayrimenkul",
+    "Anayasa"
+   ],
+   "onem": 3,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2022/7320"
+  },
+  {
+   "id": "aym-27b9b7c4-1cdd-443a-a02a-778d55cb0a77",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Hadi Demirbaş ve Diğerleri başvurusu",
+   "ozet": "Başvuru; kamulaştırma bedeli ile kamulaştırmasız el atma tazminatının değer kaybına uğratılması nedeniyle mülkiyet hakkının, yargılamanın uzun sürmesi nedeniyle de adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir.",
+   "sonuc": "Esas (İhlal)",
+   "etiket": "B. No: 2021/21879",
+   "tarih": "2026-12-23",
+   "kararTarihi": "2026-11-04",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjI3YjliN2M0LTFjZGQtNDQzYS1hMDJhLTc3OGQ1NWNiMGE3Nw&type=BireyselBasvuru",
+   "alanlar": [
+    "Gayrimenkul",
+    "Borçlar",
+    "Anayasa"
+   ],
+   "onem": 3,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2021/21879"
+  },
+  {
+   "id": "rg-20261223-20261223-1htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Millî Eğitim Bakanlığı Özel Eğitim Kurumları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-23",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-1.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33469"
+  },
+  {
+   "id": "rg-20261223-20261223-2htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "2027 Yılı Tanıklık Ücret Tarifesi",
+   "ozet": "",
+   "tarih": "2026-12-23",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-2.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33469"
+  },
+  {
+   "id": "rg-20261223-20261223-3htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Lisanslı Yediemin Depoları Yönetmeliği Ücret Tarifesi",
+   "ozet": "",
+   "tarih": "2026-12-23",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-3.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33469"
+  },
+  {
+   "id": "rg-20261223-20261223-4htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Satış Giderleri Tarifesi",
+   "ozet": "",
+   "tarih": "2026-12-23",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-4.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33469"
+  },
+  {
+   "id": "rg-20261223-20261223-5htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "2872 Sayılı Çevre Kanunu Uyarınca Verilecek İdari Para Cezalarına İlişkin Tebliğ (2027/1)",
+   "ozet": "",
+   "tarih": "2026-12-23",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-5.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33469"
+  },
+  {
+   "id": "rg-20261223-20261223-6htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "2027 Yılına Ait Genel Yatırım ve Finansman Programının Uygulanmasına İlişkin Usul ve Esasların Belirlenmesine Dair Tebliğ",
+   "ozet": "",
+   "tarih": "2026-12-23",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-6.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33469"
+  },
+  {
+   "id": "rg-20261223-20261223-7htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Tütün Mamulleri ve Alkollü İçkilerin Satışına ve Sunumuna İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 15 inci Maddesinin Uygulanması ile İlgili Tebliğ (No: 2026/33)",
+   "ozet": "",
+   "tarih": "2026-12-23",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-7.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33469"
+  },
+  {
+   "id": "rg-20261223-20261223-8htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Alkol ve Alkollü İçki Tesislerinin Haiz Olmaları Gereken Teknik Şartlar, Kurulmaları, İşletilmeleri ve Denetlenmelerine İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 21 inci Maddesinin Uygulanmasına Dair Tebliğ (No: 2026/34)",
+   "ozet": "",
+   "tarih": "2026-12-23",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-8.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33469"
+  },
+  {
+   "id": "rg-20261223-20261223-9htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Alkol ve Alkollü İçkilerin İç ve Dış Ticaretine İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 14 üncü ve Geçici 5 inci Maddelerinin Uygulanmasına Dair Tebliğ (No: 2026/35)",
+   "ozet": "",
+   "tarih": "2026-12-23",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-9.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33469"
+  },
+  {
+   "id": "rg-20261223-20261223-10htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Etil Alkol ve Metanolün Üretimi ile İç ve Dış Ticaretine İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 25 inci ve 26 ncı Maddelerinin Uygulanmasına Dair Tebliğ (No: 2026/36)",
+   "ozet": "",
+   "tarih": "2026-12-23",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-10.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33469"
+  },
+  {
+   "id": "aym-445102d4-1b07-48e9-b2f1-95c9fad03e14",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Ahmet Bican Kırker ve Diğerleri başvurusu",
+   "ozet": "Başvurular, haksız fiilden kaynaklanan tazminat davalarında ihtiyati haciz kararı verilmesi ve ihtiyati haczin uzun süredir devam etmesi nedeniyle mülkiyet hakkının ihlal edildiği iddialarına ilişkindir.",
+   "sonuc": "Esas (İhlal Olmadığı)",
+   "etiket": "B. No: 2023/99518",
+   "tarih": "2026-12-23",
+   "kararTarihi": "2026-11-04",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjQ0NTEwMmQ0LTFiMDctNDhlOS1iMmYxLTk1YzlmYWQwM2UxNA&type=BireyselBasvuru",
+   "alanlar": [
+    "İcra",
+    "Borçlar",
+    "Anayasa"
+   ],
+   "onem": 2,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2023/99518"
+  },
+  {
+   "id": "rg-20261223-20261223-13pdf",
+   "kaynak": "rg",
+   "tur": "Kurul Kararı",
+   "baslik": "Yükseköğretim Kurulu Üyeliklerine, Prof. Dr. Naci GÜNDOĞAN, Prof. Dr. Burhaneddin SANDIKÇI, Prof. Dr. Erol ARCAKLIOĞLU, Prof. Dr. Arif BİLGİN’in Seçilmesine Dair Karar (Karar: 2026/435)",
+   "ozet": "",
+   "tarih": "2026-12-23",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-13.pdf",
+   "alanlar": [
+    "İdare"
+   ],
+   "onem": 1,
+   "rgSayi": "33469"
+  },
+  {
+   "id": "rg-20261223-20261223-11pdf",
+   "kaynak": "rg",
+   "tur": "Kurul Kararı",
+   "baslik": "Enerji Piyasası Düzenleme Kurulunun 17/12/2026 Tarihli ve 15128 Sayılı Kararı",
+   "ozet": "",
+   "tarih": "2026-12-23",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-11.pdf",
+   "alanlar": [],
+   "onem": 1,
+   "rgSayi": "33469"
+  },
+  {
+   "id": "rg-20261223-20261223-12pdf",
+   "kaynak": "rg",
+   "tur": "Kurul Kararı",
+   "baslik": "Enerji Piyasası Düzenleme Kurulunun 17/12/2026 Tarihli ve 15129 Sayılı Kararı",
+   "ozet": "",
+   "tarih": "2026-12-23",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-12.pdf",
+   "alanlar": [],
+   "onem": 1,
+   "rgSayi": "33469"
+  },
   {
    "id": "rg-20261222-20261222-1htm",
    "kaynak": "rg",
@@ -10834,122 +11054,6 @@
    "alanlar": [],
    "onem": 1,
    "rgSayi": "33410"
-  },
-  {
-   "id": "rg-20261023-20261023-9pdf",
-   "kaynak": "rg",
-   "tur": "Yargıtay Kararı",
-   "baslik": "Yargıtay 4. Hukuk Dairesine Ait Karar",
-   "ozet": "",
-   "tarih": "2026-10-23",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261023-9.pdf",
-   "alanlar": [],
-   "onem": 3,
-   "rgSayi": "33409"
-  },
-  {
-   "id": "rg-20261023-20261023-1pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Kamu Kurum ve Kuruluşlarının Ürettikleri Bazı Mal ve Hizmetlerden Ücretsiz veya İndirimli Olarak Faydalanacakların Tespitine İlişkin Karar (Karar Sayısı: 11919)",
-   "ozet": "",
-   "tarih": "2026-10-23",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261023-1.pdf",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33409"
-  },
-  {
-   "id": "rg-20261023-20261023-3htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Başbakanlık Özel Çevre Koruma Kurumu Başkanlığı Yayın Yönetmeliğinin Yürürlükten Kaldırılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-23",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261023-3.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33409"
-  },
-  {
-   "id": "rg-20261023-20261023-4htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Çanakkale Savaşları Gelibolu Tarihi Alanında Yapılaşmanın ve Yapıların Kullanımının Denetimi ile Kültür ve Tabiat Varlıklarını Koruma Komisyonunun Çalışma Usul ve Esaslarına İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-23",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261023-4.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33409"
-  },
-  {
-   "id": "rg-20261023-20261023-2pdf",
-   "kaynak": "rg",
-   "tur": "Kurul Kararı",
-   "baslik": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 21/10/2026 Tarihli ve 1157-1158 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-23",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261023-2.pdf",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33409"
-  },
-  {
-   "id": "rg-20261023-20261023-5htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Çankaya Üniversitesi Ön Lisans ve Lisans Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-23",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261023-5.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33409"
-  },
-  {
-   "id": "rg-20261023-20261023-6htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Fenerbahçe Üniversitesi Afrika Çalışmaları Uygulama ve Araştırma Merkezi Yönetmeliğinin Yürürlükten Kaldırılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-23",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261023-6.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33409"
-  },
-  {
-   "id": "rg-20261023-20261023-7htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Fenerbahçe Üniversitesi Avrupa Çalışmaları Uygulama ve Araştırma Merkezi Yönetmeliğinin Yürürlükten Kaldırılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-23",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261023-7.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33409"
-  },
-  {
-   "id": "rg-20261023-20261023-8htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Piri Reis Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-23",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261023-8.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33409"
   }
  ]
 }
