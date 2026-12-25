@@ -1,13 +1,16 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-25T14:06+03:00",
+ "guncelleme": "2026-12-25T20:00+03:00",
  "kaynaklar": {
   "rg": {
-   "ok": true,
-   "gun": 12,
+   "ok": false,
+   "gun": 0,
    "hata": [
-    "2026-12-21: <urlopen error timed out>",
-    "2026-12-15: <urlopen error timed out>"
+    "2026-12-25: <urlopen error [Errno -3] Temporary failure in name resolution>",
+    "2026-12-24: <urlopen error [Errno -3] Temporary failure in name resolution>",
+    "2026-12-23: <urlopen error [Errno -3] Temporary failure in name resolution>",
+    "2026-12-22: <urlopen error [Errno -3] Temporary failure in name resolution>",
+    "2026-12-21: <urlopen error [Errno -3] Temporary failure in name resolution>"
    ]
   },
   "aym": {
@@ -637,6 +640,153 @@
    ],
    "onem": 2,
    "rgSayi": "33471"
+  },
+  {
+   "id": "aym-e7ac1da1-d432-4f62-8743-34c8f93fe828",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Ali Yazıcı ve Diğerleri başvurusu",
+   "ozet": "Başvuru, haksız fiilden kaynaklanan tazminat davalarında ihtiyati haciz kararı verilmesi ve ihtiyati haczin uzun süredir devam etmesi nedeniyle mülkiyet hakkının ihlal edildiği iddialarına ilişkindir.",
+   "sonuc": "Esas (İhlal Olmadığı)",
+   "etiket": "B. No: 2023/99108",
+   "tarih": "2026-12-25",
+   "kararTarihi": "2026-11-24",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmU3YWMxZGExLWQ0MzItNGY2Mi04NzQzLTM0YzhmOTNmZTgyOA&type=BireyselBasvuru",
+   "alanlar": [
+    "İcra",
+    "Borçlar",
+    "Anayasa"
+   ],
+   "onem": 2,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2023/99108"
+  },
+  {
+   "id": "aym-f670f1f0-1d60-46e8-a3b6-603be37ee685",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Ali Yazıcı ve Diğerleri başvurusu",
+   "ozet": "Başvurular, haksız fiilden kaynaklanan tazminat davalarında ihtiyati haciz kararı verilmesi ve ihtiyati haczin uzun süredir devam etmesi nedeniyle mülkiyet hakkının, yargılamanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir.",
+   "sonuc": "Esas (İhlal Olmadığı)",
+   "etiket": "B. No: 2023/98886",
+   "tarih": "2026-12-25",
+   "kararTarihi": "2026-11-24",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmY2NzBmMWYwLTFkNjAtNDZlOC1hM2I2LTYwM2JlMzdlZTY4NQ&type=BireyselBasvuru",
+   "alanlar": [
+    "İcra",
+    "Borçlar",
+    "Anayasa"
+   ],
+   "onem": 2,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2023/98886"
+  },
+  {
+   "id": "aym-5f74038d-4550-4532-ada4-552e91906764",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "İsa Sancaklı başvurusu",
+   "ozet": "Başvuru, haksız fiilden kaynaklanan tazminat davasında ihtiyati haciz kararı verilmesi ve ihtiyati haczin uzun süredir devam etmesi nedenleriyle mülkiyet hakkının ihlal edildiği iddialarına ilişkindir.",
+   "sonuc": "Esas (İhlal Olmadığı)",
+   "etiket": "B. No: 2023/98807",
+   "tarih": "2026-12-25",
+   "kararTarihi": "2026-11-24",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjVmNzQwMzhkLTQ1NTAtNDUzMi1hZGE0LTU1MmU5MTkwNjc2NA&type=BireyselBasvuru",
+   "alanlar": [
+    "İcra",
+    "Borçlar",
+    "Anayasa"
+   ],
+   "onem": 2,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2023/98807"
+  },
+  {
+   "id": "aym-7bddf72b-9ae4-4c16-9c71-948677274461",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Harun Biniş ve Diğerleri başvurusu",
+   "ozet": "Başvuru, haksız fiilden kaynaklanan tazminat davalarında ihtiyati haciz kararı verilmesi ve ihtiyati haczin uzun süredir devam etmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir.",
+   "sonuc": "Esas (İhlal Olmadığı)",
+   "etiket": "B. No: 2023/98760",
+   "tarih": "2026-12-25",
+   "kararTarihi": "2026-11-24",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjdiZGRmNzJiLTlhZTQtNGMxNi05YzcxLTk0ODY3NzI3NDQ2MQ&type=BireyselBasvuru",
+   "alanlar": [
+    "İcra",
+    "Borçlar",
+    "Anayasa"
+   ],
+   "onem": 2,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2023/98760"
+  },
+  {
+   "id": "aym-30b19679-0bf4-4e75-b0e6-c640e7881613",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Harun Biniş ve Diğerleri başvurusu",
+   "ozet": "Başvuru, haksız fiilden kaynaklanan tazminat davasında ihtiyati haciz kararı verilmesi ve ihtiyati haczin uzun süredir devam etmesi nedeniyle mülkiyet hakkının ihlal edildiği iddialarına ilişkindir.",
+   "sonuc": "Esas (İhlal Olmadığı)",
+   "etiket": "B. No: 2023/98715",
+   "tarih": "2026-12-25",
+   "kararTarihi": "2026-11-24",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjMwYjE5Njc5LTBiZjQtNGU3NS1iMGU2LWM2NDBlNzg4MTYxMw&type=BireyselBasvuru",
+   "alanlar": [
+    "İcra",
+    "Borçlar",
+    "Anayasa"
+   ],
+   "onem": 2,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2023/98715"
+  },
+  {
+   "id": "aym-8498ee0f-d3b5-4a85-b901-9dc8be35965f",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Ahmet Bican Kırker ve Diğerleri başvurusu",
+   "ozet": "Başvuru, haksız fiilden kaynaklanan tazminat davalarında ihtiyati haciz kararı verilmesi ve ihtiyati haczin uzun süredir devam etmesi nedeniyle mülkiyet hakkının ihlal edildiği iddialarına ilişkindir.",
+   "sonuc": "Esas (İhlal Olmadığı)",
+   "etiket": "B. No: 2023/98164",
+   "tarih": "2026-12-25",
+   "kararTarihi": "2026-11-24",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjg0OThlZTBmLWQzYjUtNGE4NS1iOTAxLTlkYzhiZTM1OTY1Zg&type=BireyselBasvuru",
+   "alanlar": [
+    "İcra",
+    "Borçlar",
+    "Anayasa"
+   ],
+   "onem": 2,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2023/98164"
+  },
+  {
+   "id": "aym-276dd297-9261-435c-b0bb-7f6c14e64681",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Ahmet Bican Kırker ve Diğerleri (5) başvurusu",
+   "ozet": "Başvuru, haksız fiilden kaynaklanan tazminat davalarında ihtiyati haciz kararı verilmesi ve ihtiyati haczin uzun süredir devam etmesi nedeniyle mülkiyet hakkının ihlal edildiği iddialarına ilişkindir.",
+   "sonuc": "Esas (İhlal Olmadığı)",
+   "etiket": "B. No: 2023/96924",
+   "tarih": "2026-12-25",
+   "kararTarihi": "2026-11-24",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjI3NmRkMjk3LTkyNjEtNDM1Yy1iMGJiLTdmNmMxNGU2NDY4MQ&type=BireyselBasvuru",
+   "alanlar": [
+    "İcra",
+    "Borçlar",
+    "Anayasa"
+   ],
+   "onem": 2,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2023/96924"
   },
   {
    "id": "aym-88b5abaa-8abe-4d5d-a920-eb0704045007",
@@ -2079,9 +2229,7 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2024/43621",
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-9.pdf",
-   "rgSayi": "33463"
+   "basvuruNo": "2024/43621"
   },
   {
    "id": "aym-8d116626-a7cd-445b-bb5d-431fa5e71c02",
@@ -2100,9 +2248,7 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2023/7204",
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-13.pdf",
-   "rgSayi": "33463"
+   "basvuruNo": "2023/7204"
   },
   {
    "id": "aym-0221eeef-7806-4032-b420-75d8d18c3151",
@@ -2122,9 +2268,7 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2021/65313",
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-11.pdf",
-   "rgSayi": "33463"
+   "basvuruNo": "2021/65313"
   },
   {
    "id": "aym-19d2eff1-889c-408f-967b-233e6785ae1a",
@@ -2143,9 +2287,7 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2020/23815",
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-12.pdf",
-   "rgSayi": "33463"
+   "basvuruNo": "2020/23815"
   },
   {
    "id": "aym-30d3b384-d9d4-41a1-98fd-483dcb1d8976",
@@ -2164,9 +2306,7 @@
    "onem": 3,
    "esasNo": "2026/22",
    "kararNo": "2026/179",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-6.pdf",
-   "rgSayi": "33463"
+   "basvuruNo": null
   },
   {
    "id": "aym-1c7fb439-afaa-4b1a-b4d8-7a1fdacf82fc",
@@ -2185,9 +2325,7 @@
    "onem": 3,
    "esasNo": "2026/115",
    "kararNo": "2026/215",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-7.pdf",
-   "rgSayi": "33463"
+   "basvuruNo": null
   },
   {
    "id": "aym-0cc65f7f-7a65-c870-d77d-1ffcd34743cd",
@@ -2207,9 +2345,7 @@
    "onem": 3,
    "esasNo": "2024/150",
    "kararNo": "2026/65",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-5.pdf",
-   "rgSayi": "33463"
+   "basvuruNo": null
   },
   {
    "id": "rg-20261217-20261217-2htm",
@@ -2265,9 +2401,7 @@
    "onem": 2,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2024/22450",
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-8.pdf",
-   "rgSayi": "33463"
+   "basvuruNo": "2024/22450"
   },
   {
    "id": "aym-2c457f15-a8f5-4149-99ba-ecc2ed7241a2",
@@ -2288,9 +2422,7 @@
    "onem": 2,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2024/59944",
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-10.pdf",
-   "rgSayi": "33463"
+   "basvuruNo": "2024/59944"
   },
   {
    "id": "rg-20261217-20261217-1pdf",
