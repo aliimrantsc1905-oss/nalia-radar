@@ -1,16 +1,12 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-25T20:00+03:00",
+ "guncelleme": "2026-12-26T13:38+03:00",
  "kaynaklar": {
   "rg": {
-   "ok": false,
-   "gun": 0,
+   "ok": true,
+   "gun": 13,
    "hata": [
-    "2026-12-25: <urlopen error [Errno -3] Temporary failure in name resolution>",
-    "2026-12-24: <urlopen error [Errno -3] Temporary failure in name resolution>",
-    "2026-12-23: <urlopen error [Errno -3] Temporary failure in name resolution>",
-    "2026-12-22: <urlopen error [Errno -3] Temporary failure in name resolution>",
-    "2026-12-21: <urlopen error [Errno -3] Temporary failure in name resolution>"
+    "2026-12-14: <urlopen error timed out>"
    ]
   },
   "aym": {
@@ -23,6 +19,140 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "rg-20261226-20261226-1pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "İzmir İlinde Yürütülecek Kentsel Dönüşüm Uygulamaları Kapsamında Yapım İçin Yardım Verilmesine İlişkin Karar (Karar Sayısı: 12170)",
+   "ozet": "",
+   "tarih": "2026-12-26",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-1.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33472"
+  },
+  {
+   "id": "rg-20261226-20261226-3htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "6831 Sayılı Orman Kanununun Ek 15 inci Maddesinin Uygulanmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-26",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-3.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33472"
+  },
+  {
+   "id": "rg-20261226-20261226-4htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Sayıştay Denetçi Yardımcılığı Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-26",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-4.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33472"
+  },
+  {
+   "id": "rg-20261226-20261226-5htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Sayıştay Meslek Mensuplarının Yabancı Ülkelere Gönderilmesi Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-26",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-5.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33472"
+  },
+  {
+   "id": "rg-20261226-20261226-6htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "2027 Yılı Bilirkişilik Asgari Ücret Tarifesi",
+   "ozet": "",
+   "tarih": "2026-12-26",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-6.htm",
+   "alanlar": [
+    "İş"
+   ],
+   "onem": 2,
+   "rgSayi": "33472"
+  },
+  {
+   "id": "rg-20261226-20261226-7htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Hukuk Muhakemeleri Kanunu Gider Avansı Tarifesi",
+   "ozet": "",
+   "tarih": "2026-12-26",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-7.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33472"
+  },
+  {
+   "id": "rg-20261226-20261226-8htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Hukuk Muhakemeleri Kanunu Tanık Ücret Tarifesi",
+   "ozet": "",
+   "tarih": "2026-12-26",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-8.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33472"
+  },
+  {
+   "id": "rg-20261226-20261226-9htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "İçme Suyu Arıtma Tesislerini İşletecek Personelin Eğitimi ve Sertifikalandırılmasına İlişkin Tebliğ",
+   "ozet": "",
+   "tarih": "2026-12-26",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-9.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33472"
+  },
+  {
+   "id": "rg-20261226-20261226-2pdf",
+   "kaynak": "rg",
+   "tur": "Atama Kararı",
+   "baslik": "Cumhurbaşkanlığı Tarafından Yapılan Atama Hakkında Karar (Karar: 2026/442)",
+   "ozet": "",
+   "tarih": "2026-12-26",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-2.pdf",
+   "alanlar": [],
+   "onem": 1,
+   "rgSayi": "33472"
+  },
+  {
+   "id": "rg-20261226-20261226-10pdf",
+   "kaynak": "rg",
+   "tur": "Kararlar",
+   "baslik": "Malvarlığının Dondurulması Kararı (Karar Sayısı: 2026/5)",
+   "ozet": "",
+   "tarih": "2026-12-26",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-10.pdf",
+   "alanlar": [],
+   "onem": 1,
+   "rgSayi": "33472"
+  },
+  {
+   "id": "rg-20261226-20261226-11pdf",
+   "kaynak": "rg",
+   "tur": "Kararlar",
+   "baslik": "Malvarlığının Dondurulması Kararının Kaldırılması Kararı (Karar Sayısı: 2026/7)",
+   "ozet": "",
+   "tarih": "2026-12-26",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-11.pdf",
+   "alanlar": [],
+   "onem": 1,
+   "rgSayi": "33472"
+  },
   {
    "id": "aym-5c4462b1-4936-4dba-9f6b-ace8df7ea01e",
    "kaynak": "aym",
@@ -2229,7 +2359,9 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2024/43621"
+   "basvuruNo": "2024/43621",
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-9.pdf",
+   "rgSayi": "33463"
   },
   {
    "id": "aym-8d116626-a7cd-445b-bb5d-431fa5e71c02",
@@ -2248,7 +2380,9 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2023/7204"
+   "basvuruNo": "2023/7204",
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-13.pdf",
+   "rgSayi": "33463"
   },
   {
    "id": "aym-0221eeef-7806-4032-b420-75d8d18c3151",
@@ -2268,7 +2402,9 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2021/65313"
+   "basvuruNo": "2021/65313",
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-11.pdf",
+   "rgSayi": "33463"
   },
   {
    "id": "aym-19d2eff1-889c-408f-967b-233e6785ae1a",
@@ -2287,7 +2423,9 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2020/23815"
+   "basvuruNo": "2020/23815",
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-12.pdf",
+   "rgSayi": "33463"
   },
   {
    "id": "aym-30d3b384-d9d4-41a1-98fd-483dcb1d8976",
@@ -2306,7 +2444,9 @@
    "onem": 3,
    "esasNo": "2026/22",
    "kararNo": "2026/179",
-   "basvuruNo": null
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-6.pdf",
+   "rgSayi": "33463"
   },
   {
    "id": "aym-1c7fb439-afaa-4b1a-b4d8-7a1fdacf82fc",
@@ -2325,7 +2465,9 @@
    "onem": 3,
    "esasNo": "2026/115",
    "kararNo": "2026/215",
-   "basvuruNo": null
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-7.pdf",
+   "rgSayi": "33463"
   },
   {
    "id": "aym-0cc65f7f-7a65-c870-d77d-1ffcd34743cd",
@@ -2345,7 +2487,9 @@
    "onem": 3,
    "esasNo": "2024/150",
    "kararNo": "2026/65",
-   "basvuruNo": null
+   "basvuruNo": null,
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-5.pdf",
+   "rgSayi": "33463"
   },
   {
    "id": "rg-20261217-20261217-2htm",
@@ -2401,7 +2545,9 @@
    "onem": 2,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2024/22450"
+   "basvuruNo": "2024/22450",
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-8.pdf",
+   "rgSayi": "33463"
   },
   {
    "id": "aym-2c457f15-a8f5-4149-99ba-ecc2ed7241a2",
@@ -2422,7 +2568,9 @@
    "onem": 2,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2024/59944"
+   "basvuruNo": "2024/59944",
+   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-10.pdf",
+   "rgSayi": "33463"
   },
   {
    "id": "rg-20261217-20261217-1pdf",
@@ -12155,126 +12303,6 @@
    "alanlar": [],
    "onem": 1,
    "rgSayi": "33413"
-  },
-  {
-   "id": "aym-1eab2e47-5f4b-4547-a8c6-d0894ba13122",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Hüseyin Baksül ve Diğerleri başvurusu",
-   "ozet": "Başvuru; kamulaştırma bedelinin/kamulaştırmasız el atma tazminatının düşük belirlenmesi, enflasyon karşısında değer kaybına uğratılması ve yargılamanın uzun sürmesi nedeniyle mülkiyet hakkı ile adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2024/12999",
-   "tarih": "2026-10-26",
-   "kararTarihi": "2026-09-22",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjFlYWIyZTQ3LTVmNGItNDU0Ny1hOGM2LWQwODk0YmExMzEyMg&type=BireyselBasvuru",
-   "alanlar": [
-    "Gayrimenkul",
-    "Borçlar",
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2024/12999"
-  },
-  {
-   "id": "aym-dc7fe851-669a-424a-bd51-af34c6f6e2db",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "OSMAN YILMAZ VE DİĞERLERİ başvurusu",
-   "ozet": "Başvuru; terör örgütüne üye olma suçundan verilen mahkûmiyet kararlarında karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının, Anayasa'da güvence altına alınan diğer hak ve özgürlüklerin ihlal edildiği iddialarına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2022/45352",
-   "tarih": "2026-10-26",
-   "kararTarihi": "2026-09-22",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmRjN2ZlODUxLTY2OWEtNDI0YS1iZDUxLWFmMzRjNmY2ZTJkYg&type=BireyselBasvuru",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2022/45352"
-  },
-  {
-   "id": "aym-422fcb47-5814-4522-8f23-d3bf2c11a0f9",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Mahmut Özcan başvurusu",
-   "ozet": "Başvuru, beyanları mahkûmiyet kararında belirleyici ölçüde delil olarak kullanılan tanığın duruşmada başvurucu (sanık) tarafından sorgulanamaması nedeniyle tanık sorgulama hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal Olmadığı)",
-   "etiket": "B. No: 2022/83572",
-   "tarih": "2026-10-26",
-   "kararTarihi": "2026-09-15",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjQyMmZjYjQ3LTU4MTQtNDUyMi04ZjIzLWQzYmYyYzExYTBmOQ&type=BireyselBasvuru",
-   "alanlar": [
-    "Ceza"
-   ],
-   "onem": 2,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2022/83572"
-  },
-  {
-   "id": "aym-5ee7977d-a946-423e-a800-dfbb0d537881",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "V.S. başvurusu",
-   "ozet": "Başvuru, kararın sonucunu değiştirebilecek nitelikteki esaslı iddiaların gerekçede karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal Olmadığı)",
-   "etiket": "B. No: 2021/7679",
-   "tarih": "2026-10-26",
-   "kararTarihi": "2026-05-20",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjVlZTc5NzdkLWE5NDYtNDIzZS1hODAwLWRmYmIwZDUzNzg4MQ&type=BireyselBasvuru",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 2,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2021/7679"
-  },
-  {
-   "id": "rg-20261026-20261026-1htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Bingöl Üniversitesi Biyoteknoloji Uygulama ve Araştırma Merkezi Yönetmeliğinin Yürürlükten Kaldırılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-26",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261026-1.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33412"
-  },
-  {
-   "id": "rg-20261026-20261026-2htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Bingöl Üniversitesi Proje Koordinasyon Uygulama ve Araştırma Merkezi Yönetmeliğinin Yürürlükten Kaldırılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-26",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261026-2.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33412"
-  },
-  {
-   "id": "rg-20261026-20261026-3htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Bingöl Üniversitesi Sosyal ve Ekonomik Çalışmalar Uygulama ve Araştırma Merkezi Yönetmeliğinin Yürürlükten Kaldırılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-26",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261026-3.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33412"
   }
  ]
 }
