@@ -1,12 +1,13 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-26T18:57+03:00",
+ "guncelleme": "2026-12-27T13:45+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
-   "gun": 13,
+   "gun": 12,
    "hata": [
-    "2026-12-21: <urlopen error timed out>"
+    "2026-12-22: <urlopen error timed out>",
+    "2026-12-16: <urlopen error timed out>"
    ]
   },
   "aym": {
@@ -19,6 +20,58 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "rg-20261227-20261227-1htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Özyeğin Üniversitesi Yabancı Diller Yüksekokulu İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği",
+   "ozet": "",
+   "tarih": "2026-12-27",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261227-1.htm",
+   "alanlar": [
+    "İdare"
+   ],
+   "onem": 1,
+   "rgSayi": "33473"
+  },
+  {
+   "id": "rg-20261227-20261227-2htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Sivas Bilim ve Teknoloji Üniversitesi Alaşım Geliştirme ve Eklemeli İmalat Uygulama ve Araştırma Merkezi Yönetmeliği",
+   "ozet": "",
+   "tarih": "2026-12-27",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261227-2.htm",
+   "alanlar": [
+    "İdare"
+   ],
+   "onem": 1,
+   "rgSayi": "33473"
+  },
+  {
+   "id": "rg-20261227-20261227-3pdf",
+   "kaynak": "rg",
+   "tur": "Kurul Kararı",
+   "baslik": "Enerji Piyasası Düzenleme Kurulunun 17/12/2026 Tarihli ve 15143 (1-227) Sayılı Kararları",
+   "ozet": "",
+   "tarih": "2026-12-27",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261227-3.pdf",
+   "alanlar": [],
+   "onem": 1,
+   "rgSayi": "33473"
+  },
+  {
+   "id": "rg-20261227-20261227-4pdf",
+   "kaynak": "rg",
+   "tur": "Kurul Kararı",
+   "baslik": "Enerji Piyasası Düzenleme Kurulunun 24/12/2026 Tarihli ve 15162, 15170, 15174, 15175, 15176, 15177, 15178, 15179, 15180, 15181, 15182, 15186 ve 15187 Sayılı Kararları",
+   "ozet": "",
+   "tarih": "2026-12-27",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261227-4.pdf",
+   "alanlar": [],
+   "onem": 1,
+   "rgSayi": "33473"
+  },
   {
    "id": "rg-20261226-20261226-1pdf",
    "kaynak": "rg",
@@ -12231,78 +12284,6 @@
    ],
    "onem": 1,
    "rgSayi": "33414"
-  },
-  {
-   "id": "rg-20261027-20261027-2htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Konutların Turizm Amaçlı Kiralanması Faaliyetlerinin Düzenlenmesine İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-27",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261027-2.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33413"
-  },
-  {
-   "id": "rg-20261027-20261027-3htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Kültür ve Tabiat Varlıklarını Koruma Kanunu Kapsamında Kültür ve Turizm Bakanlığına Yapılacak Başvurular ile Sunulacak Hizmetler Karşılığı Alınacak Bedellere İlişkin Usul ve Esaslar Hakkında Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-27",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261027-3.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33413"
-  },
-  {
-   "id": "rg-20261027-20261027-4htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Bilgilendirilmiş Rızanın Elektronik Ortamda Alınması Hakkında Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-27",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261027-4.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33413"
-  },
-  {
-   "id": "rg-20261027-20261027-5htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Tersane, Tekne İmal ve Çekek Yeri Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-27",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261027-5.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33413"
-  },
-  {
-   "id": "rg-20261027-20261027M1-1pdf-m",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı (Mükerrer)",
-   "baslik": "2027 Yılı Cumhurbaşkanlığı Yıllık Programının Onaylanması Hakkında Karar (Karar Sayısı: 11934)",
-   "ozet": "",
-   "tarih": "2026-10-27",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261027M1-1.pdf",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33413"
-  },
-  {
-   "id": "rg-20261027-20261027-1htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Jandarma ve Sahil Güvenlik Akademisi Güvenlik Bilimleri Enstitüsü Kuruluş, Görev ve Çalışma Esasları ile Lisansüstü Eğitim Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-27",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261027-1.htm",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33413"
   }
  ]
 }
