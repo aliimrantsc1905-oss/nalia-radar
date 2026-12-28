@@ -1,13 +1,12 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-27T19:41+03:00",
+ "guncelleme": "2026-12-28T15:25+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
-   "gun": 12,
+   "gun": 13,
    "hata": [
-    "2026-12-23: <urlopen error timed out>",
-    "2026-12-18: <urlopen error timed out>"
+    "2026-12-24: <urlopen error timed out>"
    ]
   },
   "aym": {
@@ -20,6 +19,90 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "rg-20261228-20261228-6pdf",
+   "kaynak": "rg",
+   "tur": "Genelge",
+   "baslik": "IV. Ulusal İş Sağlığı ve Güvenliği Politika Belgesi (2027-2031) ile İlgili 2026/17 Sayılı Cumhurbaşkanlığı Genelgesi",
+   "ozet": "",
+   "tarih": "2026-12-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-6.pdf",
+   "alanlar": [
+    "İş"
+   ],
+   "onem": 2,
+   "rgSayi": "33474"
+  },
+  {
+   "id": "rg-20261228-20261228-1htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Ankara Hacı Bayram Veli Üniversitesi Yapay Zeka Hukuku Uygulama ve Araştırma Merkezi Yönetmeliği",
+   "ozet": "",
+   "tarih": "2026-12-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-1.htm",
+   "alanlar": [
+    "İdare"
+   ],
+   "onem": 1,
+   "rgSayi": "33474"
+  },
+  {
+   "id": "rg-20261228-20261228-2htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Ankara Yıldırım Beyazıt Üniversitesi Kariyer Planlaması ve Yönetimi Uygulama ve Araştırma Merkezi Yönetmeliği",
+   "ozet": "",
+   "tarih": "2026-12-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-2.htm",
+   "alanlar": [
+    "İdare"
+   ],
+   "onem": 1,
+   "rgSayi": "33474"
+  },
+  {
+   "id": "rg-20261228-20261228-3htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "İstanbul Arel Üniversitesi Ana Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-3.htm",
+   "alanlar": [
+    "İdare"
+   ],
+   "onem": 1,
+   "rgSayi": "33474"
+  },
+  {
+   "id": "rg-20261228-20261228-4htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "İstanbul Arel Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği",
+   "ozet": "",
+   "tarih": "2026-12-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-4.htm",
+   "alanlar": [
+    "İdare"
+   ],
+   "onem": 1,
+   "rgSayi": "33474"
+  },
+  {
+   "id": "rg-20261228-20261228-5htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Orta Doğu Teknik Üniversitesi Lisansüstü Eğitim Öğretim Yönetmeliği",
+   "ozet": "",
+   "tarih": "2026-12-28",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-5.htm",
+   "alanlar": [
+    "İdare"
+   ],
+   "onem": 1,
+   "rgSayi": "33474"
+  },
   {
    "id": "rg-20261227-20261227-1htm",
    "kaynak": "rg",
@@ -12258,32 +12341,6 @@
    ],
    "onem": 1,
    "rgSayi": "33415"
-  },
-  {
-   "id": "rg-20261028-20261028-1htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Binalar ile Yerleşmeler İçin Yeşil Sertifika Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-28",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261028-1.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33414"
-  },
-  {
-   "id": "rg-20261028-20261028-2htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "İstanbul Üniversitesi Doğal Kaynaklardan İlaç Geliştirme Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "ozet": "",
-   "tarih": "2026-10-28",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261028-2.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33414"
   }
  ]
 }
