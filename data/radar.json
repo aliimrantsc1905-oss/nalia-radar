@@ -1,11 +1,13 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-29T20:32+03:00",
+ "guncelleme": "2026-12-30T14:17+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
-   "gun": 14,
-   "hata": null
+   "gun": 13,
+   "hata": [
+    "2026-12-18: <urlopen error timed out>"
+   ]
   },
   "aym": {
    "ok": true,
@@ -17,6 +19,459 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "aym-3ef324d4-6bec-41f4-a1b9-66ce409bfb6f",
+   "kaynak": "aym",
+   "tur": "AYM Norm Denetimi",
+   "baslik": "5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu",
+   "ozet": "8/6/1949 tarihli ve 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu’nun 17/1/2012 tarihli ve 6270 sayılı Kanun’un 1. maddesiyle değiştirilen 89. maddesinin ikinci fıkrasının Anayasa’nın 2., 9., 10., 35. , 49. ve 138. maddelerine aykırılığı ileri sür ül erek iptaline karar verilmesi talebidir.",
+   "sonuc": "İlk - Ret vd.",
+   "etiket": "E. 2026/229, K. 2026/203",
+   "tarih": "2026-12-30",
+   "kararTarihi": "2026-09-29",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjNlZjMyNGQ0LTZiZWMtNDFmNC1hMWI5LTY2Y2U0MDliZmI2Zg&type=NormDenetimi",
+   "alanlar": [
+    "İş"
+   ],
+   "onem": 3,
+   "esasNo": "2026/229",
+   "kararNo": "2026/203",
+   "basvuruNo": null
+  },
+  {
+   "id": "aym-976a9f1f-805f-42d4-8b27-6b4541ff63a0",
+   "kaynak": "aym",
+   "tur": "AYM Norm Denetimi",
+   "baslik": "2918 sayılı Karayolları Trafik Kanunu m.3",
+   "ozet": "13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu’nun 3. maddesinin birinci fıkrasın da yer alan “ İşleten: ” tanımının ya da bu tanımın birinci cümlesinde yer alan “ … uzun süreli kiralama , … ” ibaresinin Anayasa’nın 2., 5., 35. ve 36. maddelerine aykırı olduğu ileri sürülerek iptaline karar verilmesi talebidir.",
+   "sonuc": "İlk - Ret vd.",
+   "etiket": "E. 2026/267, K. 2026/244",
+   "tarih": "2026-12-30",
+   "kararTarihi": "2026-11-11",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjk3NmE5ZjFmLTgwNWYtNDJkNC04YjI3LTZiNDU0MWZmNjNhMA&type=NormDenetimi",
+   "alanlar": [
+    "Anayasa"
+   ],
+   "onem": 3,
+   "esasNo": "2026/267",
+   "kararNo": "2026/244",
+   "basvuruNo": null
+  },
+  {
+   "id": "aym-f50c6e68-d2bd-4a85-a542-eb2a2a7f177f",
+   "kaynak": "aym",
+   "tur": "AYM Norm Denetimi",
+   "baslik": "5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu",
+   "ozet": "8/6/1949 tarihli ve 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu’nun 17/1/2012 tarihli ve 6270 sayılı Kanun’un 1. maddesiyle değiştirilen 89. maddesinin ikinci fıkrasının Anayasa’nın 2., 9., 10., 35. , 49. ve 138. maddelerine aykırılığı ileri sür ül erek iptaline karar verilmesi talebidir.",
+   "sonuc": "İlk - Ret vd.",
+   "etiket": "E. 2026/237, K. 2026/208",
+   "tarih": "2026-12-30",
+   "kararTarihi": "2026-09-29",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmY1MGM2ZTY4LWQyYmQtNGE4NS1hNTQyLWViMmEyYTdmMTc3Zg&type=NormDenetimi",
+   "alanlar": [
+    "İş"
+   ],
+   "onem": 3,
+   "esasNo": "2026/237",
+   "kararNo": "2026/208",
+   "basvuruNo": null
+  },
+  {
+   "id": "aym-c6079586-eef3-4890-b7be-ff1423d77416",
+   "kaynak": "aym",
+   "tur": "AYM Norm Denetimi",
+   "baslik": "5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu",
+   "ozet": "8/6/1949 tarihli ve 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu’nun 17/1/2012 tarihli ve 6270 sayılı Kanun’un 1. maddesiyle değiştirilen 89. maddesinin ikinci fıkrasının Anayasa’nın 2., 9., 10., 35. , 49. ve 138. maddelerine aykırılığı ileri sür ül erek iptaline karar verilmesi talebidir.",
+   "sonuc": "İlk - Ret vd.",
+   "etiket": "E. 2026/236, K. 2026/207",
+   "tarih": "2026-12-30",
+   "kararTarihi": "2026-09-29",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmM2MDc5NTg2LWVlZjMtNDg5MC1iN2JlLWZmMTQyM2Q3NzQxNg&type=NormDenetimi",
+   "alanlar": [
+    "İş"
+   ],
+   "onem": 3,
+   "esasNo": "2026/236",
+   "kararNo": "2026/207",
+   "basvuruNo": null
+  },
+  {
+   "id": "aym-9f87c5d0-4331-4f5e-8e7f-89293578addd",
+   "kaynak": "aym",
+   "tur": "AYM Norm Denetimi",
+   "baslik": "5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu",
+   "ozet": "8/6/1949 tarihli ve 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu’nun 17/1/2012 tarihli ve 6270 sayılı Kanun’un 1. maddesiyle değiştirilen 89. maddesinin ikinci fıkrasının Anayasa’nın 2., 9., 10., 35. , 49. ve 138. maddelerine aykırılığı ileri sür ül erek iptaline karar verilmesi talebidir.",
+   "sonuc": "İlk - Ret vd.",
+   "etiket": "E. 2026/234, K. 2026/205",
+   "tarih": "2026-12-30",
+   "kararTarihi": "2026-09-29",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjlmODdjNWQwLTQzMzEtNGY1ZS04ZTdmLTg5MjkzNTc4YWRkZA&type=NormDenetimi",
+   "alanlar": [
+    "İş"
+   ],
+   "onem": 3,
+   "esasNo": "2026/234",
+   "kararNo": "2026/205",
+   "basvuruNo": null
+  },
+  {
+   "id": "aym-c3a9b92b-909a-4729-afec-5536691b9109",
+   "kaynak": "aym",
+   "tur": "AYM Norm Denetimi",
+   "baslik": "5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu",
+   "ozet": "8/6/1949 tarihli ve 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu’nun 17/1/2012 tarihli ve 6270 sayılı Kanun’un 1. maddesiyle değiştirilen 89. maddesinin ikinci fıkrasının Anayasa’nın 2., 10. ve 35. maddelerine aykırılığı ileri sür ül erek iptaline karar verilmesi talebidir .",
+   "sonuc": "İlk - Ret vd.",
+   "etiket": "E. 2026/232, K. 2026/204",
+   "tarih": "2026-12-30",
+   "kararTarihi": "2026-09-29",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmMzYTliOTJiLTkwOWEtNDcyOS1hZmVjLTU1MzY2OTFiOTEwOQ&type=NormDenetimi",
+   "alanlar": [
+    "İş"
+   ],
+   "onem": 3,
+   "esasNo": "2026/232",
+   "kararNo": "2026/204",
+   "basvuruNo": null
+  },
+  {
+   "id": "aym-6ad9e3f7-33cd-4c15-b004-e073eec2547c",
+   "kaynak": "aym",
+   "tur": "AYM Norm Denetimi",
+   "baslik": "5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu",
+   "ozet": "8/6/1949 tarihli ve 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu’nun 17/1/2012 tarihli ve 6270 sayılı Kanun’un 1. maddesiyle değiştirilen 89. maddesinin ikinci fıkrasının Anayasa’nın 2., 10. ve 35. maddelerine aykırılığı ileri sür ül erek iptaline karar verilmesi talebidir .",
+   "sonuc": "İlk - Ret vd.",
+   "etiket": "E. 2026/284, K. 2026/253",
+   "tarih": "2026-12-30",
+   "kararTarihi": "2026-11-11",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjZhZDllM2Y3LTMzY2QtNGMxNS1iMDA0LWUwNzNlZWMyNTQ3Yw&type=NormDenetimi",
+   "alanlar": [
+    "İş"
+   ],
+   "onem": 3,
+   "esasNo": "2026/284",
+   "kararNo": "2026/253",
+   "basvuruNo": null
+  },
+  {
+   "id": "aym-a66d86c0-820a-4e2c-a81e-d4a3a4112e1d",
+   "kaynak": "aym",
+   "tur": "AYM Norm Denetimi",
+   "baslik": "5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu",
+   "ozet": "8/6/1949 tarihli ve 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu’nun 17/1/2012 tarihli ve 6270 sayılı Kanun’un 1. maddesiyle değiştirilen 89. maddesinin ikinci fıkrasının Anayasa’nın 2., 10. ve 35. maddelerine aykırılığı ileri sür ül erek iptaline karar verilmesi talebidir .",
+   "sonuc": "İlk - Ret vd.",
+   "etiket": "E. 2026/281, K. 2026/252",
+   "tarih": "2026-12-30",
+   "kararTarihi": "2026-11-11",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmE2NmQ4NmMwLTgyMGEtNGUyYy1hODFlLWQ0YTNhNDExMmUxZA&type=NormDenetimi",
+   "alanlar": [
+    "İş"
+   ],
+   "onem": 3,
+   "esasNo": "2026/281",
+   "kararNo": "2026/252",
+   "basvuruNo": null
+  },
+  {
+   "id": "aym-67a43b27-d224-4c0a-b07c-fa8eb1913d5a",
+   "kaynak": "aym",
+   "tur": "AYM Norm Denetimi",
+   "baslik": "5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu",
+   "ozet": "8/6/1949 tarihli ve 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu’nun 17/1/2012 tarihli ve 6270 sayılı Kanun’un 1. maddesiyle değiştirilen 89. maddesinin ikinci fıkrasının Anayasa’nın 2., 10. ve 35. maddelerine aykırılığı ileri sür ül erek iptaline karar verilmesi talebidir .",
+   "sonuc": "İlk - Ret vd.",
+   "etiket": "E. 2026/280, K. 2026/251",
+   "tarih": "2026-12-30",
+   "kararTarihi": "2026-11-11",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjY3YTQzYjI3LWQyMjQtNGMwYS1iMDdjLWZhOGViMTkxM2Q1YQ&type=NormDenetimi",
+   "alanlar": [
+    "İş"
+   ],
+   "onem": 3,
+   "esasNo": "2026/280",
+   "kararNo": "2026/251",
+   "basvuruNo": null
+  },
+  {
+   "id": "aym-f52bc0bf-6d58-46e9-be54-b3ef6b6afbe4",
+   "kaynak": "aym",
+   "tur": "AYM Norm Denetimi",
+   "baslik": "5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu",
+   "ozet": "8/6/1949 tarihli ve 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu’nun 17/1/2012 tarihli ve 6270 sayılı Kanun’un 1. maddesiyle değiştirilen 89. maddesinin ikinci fıkrasının Anayasa’nın 2., 10. ve 35. maddelerine aykırılığı ileri sür ül erek iptaline karar verilmesi talebidir .",
+   "sonuc": "İlk - Ret vd.",
+   "etiket": "E. 2026/273, K. 2026/243",
+   "tarih": "2026-12-30",
+   "kararTarihi": "2026-11-11",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmY1MmJjMGJmLTZkNTgtNDZlOS1iZTU0LWIzZWY2YjZhZmJlNA&type=NormDenetimi",
+   "alanlar": [
+    "İş"
+   ],
+   "onem": 3,
+   "esasNo": "2026/273",
+   "kararNo": "2026/243",
+   "basvuruNo": null
+  },
+  {
+   "id": "aym-f9dd3f6e-beaa-4cbd-a033-894e725806e9",
+   "kaynak": "aym",
+   "tur": "AYM Norm Denetimi",
+   "baslik": "375 sayılı Kanun",
+   "ozet": "27/6/1989 tarihli ve 375 sayılı Kanun Hükmünde Kararname’ nin ; A. 11/10/2011 tarihli ve 666 sayılı Kanun Hükmünde Kararname’nin 1. maddesiyle eklenen ek 9. madde si nin , B. 14/7/2023 tarihli ve 7456 sayılı Kanun’un 28. maddesiyle eklenen ek 40. madde si nin , Anayasa’nın 2., 9., 10., 35., 49. ve 138. maddelerine aykırılığı ileri sürülerek iptallerine karar verilmesi talebi dir .",
+   "sonuc": "İlk - Ret vd.",
+   "etiket": "E. 2026/270, K. 2026/245",
+   "tarih": "2026-12-30",
+   "kararTarihi": "2026-11-11",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmY5ZGQzZjZlLWJlYWEtNGNiZC1hMDMzLTg5NGU3MjU4MDZlOQ&type=NormDenetimi",
+   "alanlar": [
+    "Anayasa"
+   ],
+   "onem": 3,
+   "esasNo": "2026/270",
+   "kararNo": "2026/245",
+   "basvuruNo": null
+  },
+  {
+   "id": "aym-2e2b5544-a640-4f57-98a4-f958ea30c1c5",
+   "kaynak": "aym",
+   "tur": "AYM Norm Denetimi",
+   "baslik": "375 sayılı Kanun",
+   "ozet": "27/6/1989 tarihli ve 375 sayılı Kanun Hükmünde Kararname’ nin ; A. 11/10/2011 tarihli ve 666 sayılı Kanun Hükmünde Kararname’nin 1. maddesiyle eklenen ek 9. madde si nin , B. 14/7/2023 tarihli ve 7456 sayılı Kanun’un 28. maddesiyle eklenen ek 40. madde si nin , Anayasa’nın 2., 9., 10., 35., 49. ve 138. maddelerine aykırılığı ileri sürülerek iptallerine karar verilmesi talebi dir .",
+   "sonuc": "İlk - Ret vd.",
+   "etiket": "E. 2026/271, K. 2026/246",
+   "tarih": "2026-12-30",
+   "kararTarihi": "2026-11-11",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjJlMmI1NTQ0LWE2NDAtNGY1Ny05OGE0LWY5NThlYTMwYzFjNQ&type=NormDenetimi",
+   "alanlar": [
+    "Anayasa"
+   ],
+   "onem": 3,
+   "esasNo": "2026/271",
+   "kararNo": "2026/246",
+   "basvuruNo": null
+  },
+  {
+   "id": "rg-20261230-20261230-16pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Ticari İthalat Maksadı Dışında Yurt Dışından Getirilecek Televizyon, Radyo, Video ve Birleşik Cihazlar ile Görsel ve/veya İşitsel Yayınları Alabilen Diğer Cihazlardan 2027 Yılında Alınacak Maktu Ücretlerin, 23/12/2019 Tarihli ve 1841 Sayılı Cumhurbaşkanı Kararında Yer Aldığı Şekilde Tespit Edilmesi Hakkında Karar (Karar Sayısı: 12171)",
+   "ozet": "",
+   "tarih": "2026-12-30",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-16.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33476"
+  },
+  {
+   "id": "rg-20261230-20261230-17pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "30/5/1985 Tarihli ve 3212 Sayılı Kanun Kapsamında 2027 Yılında Anlaşma Akdedilmeksizin Verilebilecek Mal veya Hizmetlerin Parasal Limiti ile Cinsinin Belirlenmesine İlişkin Karar (Karar Sayısı: 12172)",
+   "ozet": "",
+   "tarih": "2026-12-30",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-17.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33476"
+  },
+  {
+   "id": "rg-20261230-20261230-18pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Kamu Kurum ve Kuruluşlarının Ürettikleri Bazı Mal ve Hizmetlerden Ücretsiz veya İndirimli Olarak Faydalanacakların Tespitine İlişkin Karar (Karar Sayısı: 12173)",
+   "ozet": "",
+   "tarih": "2026-12-30",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-18.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33476"
+  },
+  {
+   "id": "rg-20261230-20261230-1htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Taşınmaz Değerleme Raporu Verilerinin Tapu ve Kadastro Genel Müdürlüğüne Elektronik Ortamda Gönderilmesine İlişkin Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-30",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-1.htm",
+   "alanlar": [
+    "Gayrimenkul"
+   ],
+   "onem": 2,
+   "rgSayi": "33476"
+  },
+  {
+   "id": "rg-20261230-20261230-2htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Hasta Hakları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-30",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-2.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33476"
+  },
+  {
+   "id": "rg-20261230-20261230-3htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Oda ve Borsa Üyelerine Verilecek Disiplin ve Para Cezaları ile Disiplin Kurulu ve Yüksek Disiplin Kurulu Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-30",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-3.htm",
+   "alanlar": [
+    "İdare"
+   ],
+   "onem": 2,
+   "rgSayi": "33476"
+  },
+  {
+   "id": "rg-20261230-20261230-4htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Türkiye Odalar ve Borsalar Birliği Genel Kurul Çalışma Esasları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-30",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-4.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33476"
+  },
+  {
+   "id": "rg-20261230-20261230-5htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Türkiye Odalar ve Borsalar Birliği ile Odalar ve Borsalar Organ Seçimleri Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-30",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-5.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33476"
+  },
+  {
+   "id": "rg-20261230-20261230-6htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "7552 Sayılı İklim Kanunu Uyarınca Uygulanacak İdari Para Cezalarına İlişkin Tebliğ (2027/1)",
+   "ozet": "",
+   "tarih": "2026-12-30",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-6.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33476"
+  },
+  {
+   "id": "rg-20261230-20261230-7htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Yetki Belgesi ve Sertifika Bedelleri Hakkında Tebliğ (Sıra Numarası: 2027/1)",
+   "ozet": "",
+   "tarih": "2026-12-30",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-7.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33476"
+  },
+  {
+   "id": "rg-20261230-20261230-8htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "5627 Sayılı Enerji Verimliliği Kanununun 10 uncu Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ (Sıra Numarası: 2027/2)",
+   "ozet": "",
+   "tarih": "2026-12-30",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-8.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33476"
+  },
+  {
+   "id": "rg-20261230-20261230-9htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "2027 Yılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Asgari Ücret Tarifesi",
+   "ozet": "",
+   "tarih": "2026-12-30",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-9.htm",
+   "alanlar": [
+    "İş"
+   ],
+   "onem": 2,
+   "rgSayi": "33476"
+  },
+  {
+   "id": "rg-20261230-20261230-10htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Gümrük Müşavirliği ve Yetkilendirilmiş Gümrük Müşavirliği Asgari Ücret Tarifesine İlişkin Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+   "ozet": "",
+   "tarih": "2026-12-30",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-10.htm",
+   "alanlar": [
+    "İş",
+    "Vergi"
+   ],
+   "onem": 2,
+   "rgSayi": "33476"
+  },
+  {
+   "id": "rg-20261230-20261230-11pdf",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Özelleştirme İdaresi Başkanlığının 29/12/2026 Tarihli ve 2026/ÖİB-K-47 ve 48 Sayılı Kararları",
+   "ozet": "",
+   "tarih": "2026-12-30",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-11.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33476"
+  },
+  {
+   "id": "rg-20261230-20261230-12htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "2920 Sayılı Türk Sivil Havacılık Kanunu Uyarınca Verilecek İdari Para Cezalarına İlişkin Tebliğ (2027/1)",
+   "ozet": "",
+   "tarih": "2026-12-30",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-12.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33476"
+  },
+  {
+   "id": "rg-20261230-20261230-13htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Sivil Havacılık Genel Müdürlüğü Tarafından Verilecek İdari Para Cezaları Hakkında Yönetmelikte Yer Alan İdari Para Cezalarının Yeniden Değerlendirilmesine İlişkin Tebliğ (2027/2)",
+   "ozet": "",
+   "tarih": "2026-12-30",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-13.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33476"
+  },
+  {
+   "id": "rg-20261230-20261230-14htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "2027 Yılı Helal Akreditasyon Kurumu İdari Para Cezalarının Yeniden Değerlemesine İlişkin Tebliğ",
+   "ozet": "",
+   "tarih": "2026-12-30",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-14.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33476"
+  },
+  {
+   "id": "rg-20261230-20261230-15pdf",
+   "kaynak": "rg",
+   "tur": "Kurul Kararı",
+   "baslik": "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurulunun 28/12/2026 Tarihli ve 75935942-050.01.04-[01/48700] Sayılı Kararı",
+   "ozet": "",
+   "tarih": "2026-12-30",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-15.pdf",
+   "alanlar": [],
+   "onem": 1,
+   "rgSayi": "33476"
+  },
   {
    "id": "rg-20261229-20261229-7pdf",
    "kaynak": "rg",
@@ -12386,167 +12841,6 @@
    "alanlar": [],
    "onem": 1,
    "rgSayi": "33416"
-  },
-  {
-   "id": "aym-e6434cad-ce10-41d1-9fa1-82c29329b5ad",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Mahammad Rzayev ve Roberto Nejat Dilmen başvurusu",
-   "ozet": "Başvuru, okul değiştirme disiplin cezasıyla cezalandırılma nedeniyle eğitim hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2024/68293",
-   "tarih": "2026-10-30",
-   "kararTarihi": "2026-09-16",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmU2NDM0Y2FkLWNlMTAtNDFkMS05ZmExLTgyYzI5MzI5YjVhZA&type=BireyselBasvuru",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2024/68293"
-  },
-  {
-   "id": "aym-5550423a-f075-4ebc-9108-6293eb7357bd",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Kadriye Şendir başvurusu",
-   "ozet": "Başvuru, sigorta başlangıcının tespiti amacıyla açılan davada sonuca etkili iddianın kararda karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2021/32883",
-   "tarih": "2026-10-30",
-   "kararTarihi": "2026-05-05",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjU1NTA0MjNhLWYwNzUtNGViYy05MTA4LTYyOTNlYjczNTdiZA&type=BireyselBasvuru",
-   "alanlar": [
-    "Ticaret"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2021/32883"
-  },
-  {
-   "id": "aym-0a5b712f-e283-4c8b-b958-91bc6d40c2d4",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Emine Oya Yüksel başvurusu",
-   "ozet": "Başvuru, iş akdinin ikale sözleşmesiyle sona ermesi üzerine kişiye yapılan iş sonu tazminatı üzerinden kesilen gelir vergisinin yargı kararıyla iade edilmesine karşılık verginin iadesi sonrasında kesinti tarihinden iade tarihine kadar geçen sürede faiz ödenmemesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2021/22795",
-   "tarih": "2026-10-30",
-   "kararTarihi": "2026-05-18",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjBhNWI3MTJmLWUyODMtNGM4Yi1iOTU4LTkxYmM2ZDQwYzJkNA&type=BireyselBasvuru",
-   "alanlar": [
-    "Vergi",
-    "Borçlar",
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2021/22795"
-  },
-  {
-   "id": "aym-a6d7224c-0da7-4593-8f6d-9058b7fb92d6",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Gülşen Dülgar ve Diğerleri başvurusu",
-   "ozet": "Başvuru, tapu tahsis belgesinin iptal edilmesine dair işlemin iptali için açılan davanın süre aşımından reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2021/22462",
-   "tarih": "2026-10-30",
-   "kararTarihi": "2026-06-18",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmE2ZDcyMjRjLTBkYTctNDU5My04ZjZkLTkwNThiN2ZiOTJkNg&type=BireyselBasvuru",
-   "alanlar": [
-    "Gayrimenkul"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2021/22462"
-  },
-  {
-   "id": "aym-fe22e3fc-6c65-42c1-87f8-d58d9350378e",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Ali Ergün ve Diğerleri başvurusu",
-   "ozet": "Başvurular, eksik ödenen memur maaşlarının tahsili amacıyla başlatılan ilamsız icra takiplerinin düşmesine karar verilmesi sonrasında idari yargıda açılan davaların süre aşımından reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2021/1112",
-   "tarih": "2026-10-30",
-   "kararTarihi": "2026-09-16",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmZlMjJlM2ZjLTZjNjUtNDJjMS04N2Y4LWQ1OGQ5MzUwMzc4ZQ&type=BireyselBasvuru",
-   "alanlar": [
-    "İcra"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2021/1112"
-  },
-  {
-   "id": "rg-20261030-20261030-3htm",
-   "kaynak": "rg",
-   "tur": "Tebliğ",
-   "baslik": "Yapı Sahipleri ile Yapı Denetimi Hizmet Sözleşmesi İmzalayacak Yapı Denetim Kuruluşlarının Elektronik Ortamda Belirlenmesine İlişkin Usul ve Esaslara Dair Tebliğde Değişiklik Yapılması Hakkında Tebliğ",
-   "ozet": "",
-   "tarih": "2026-10-30",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261030-3.htm",
-   "alanlar": [
-    "Borçlar"
-   ],
-   "onem": 2,
-   "rgSayi": "33415"
-  },
-  {
-   "id": "aym-07d7b9ce-be1b-4521-97f7-fe7fce099948",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Mehmet Demir başvurusu",
-   "ozet": "Başvuru, işveren ile arasındaki güven ilişkisinin bozulduğu gerekçesiyle kişinin iş sözleşmesinin feshedilmesi nedeniyle özel hayata saygı hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal Olmadığı)",
-   "etiket": "B. No: 2020/7753",
-   "tarih": "2026-10-30",
-   "kararTarihi": "2026-09-16",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjA3ZDdiOWNlLWJlMWItNDUyMS05N2Y3LWZlN2ZjZTA5OTk0OA&type=BireyselBasvuru",
-   "alanlar": [
-    "İş",
-    "Borçlar",
-    "Anayasa"
-   ],
-   "onem": 2,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2020/7753"
-  },
-  {
-   "id": "rg-20261030-20261030-1htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Avrasya Üniversitesi Ağız ve Diş Sağlığı Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "ozet": "",
-   "tarih": "2026-10-30",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261030-1.htm",
-   "alanlar": [
-    "İş",
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33415"
-  },
-  {
-   "id": "rg-20261030-20261030-2htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Avrasya Üniversitesi Fizyoterapi ve Rehabilitasyon Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "ozet": "",
-   "tarih": "2026-10-30",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261030-2.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33415"
   }
  ]
 }
