@@ -1,12 +1,12 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-30T14:17+03:00",
+ "guncelleme": "2026-12-30T20:20+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
    "gun": 13,
    "hata": [
-    "2026-12-18: <urlopen error timed out>"
+    "2026-12-21: <urlopen error timed out>"
    ]
   },
   "aym": {
@@ -19,6 +19,46 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "aym-4ca8e3c5-2079-4e63-9acd-79b15ec628c6",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Zülkif Aman ve Diğerleri başvurusu",
+   "ozet": "Başvuru, başvurucuların sendikal gerekçelerle iş sözleşmeleri feshedildiği hâlde sendikal tazminat taleplerinin reddedilmesi nedeniyle sendika hakkının ihlal edildiği iddiasına ilişkindir.",
+   "sonuc": "Esas (İhlal)",
+   "etiket": "B. No: 2024/11163",
+   "tarih": "2026-12-30",
+   "kararTarihi": "2026-09-24",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjRjYThlM2M1LTIwNzktNGU2My05YWNkLTc5YjE1ZWM2MjhjNg&type=BireyselBasvuru",
+   "alanlar": [
+    "İş",
+    "Borçlar"
+   ],
+   "onem": 3,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2024/11163"
+  },
+  {
+   "id": "aym-c43ecbd3-0df7-4194-ba21-d192aa9d683b",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Hadi Çomaktekin başvurusu",
+   "ozet": "Başvuru, kişinin yöneticisi olduğu derneğin defter ve kayıtlarını usulüne uygun tutmamasından dolayı uygulanan idari para cezası nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir.",
+   "sonuc": "Esas (İhlal)",
+   "etiket": "B. No: 2021/31992",
+   "tarih": "2026-12-30",
+   "kararTarihi": "2026-09-24",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmM0M2VjYmQzLTBkZjctNDE5NC1iYTIxLWQxOTJhYTlkNjgzYg&type=BireyselBasvuru",
+   "alanlar": [
+    "İdare",
+    "Anayasa"
+   ],
+   "onem": 3,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2021/31992"
+  },
   {
    "id": "aym-3ef324d4-6bec-41f4-a1b9-66ce409bfb6f",
    "kaynak": "aym",
@@ -4239,44 +4279,6 @@
    "rgSayi": "33456"
   },
   {
-   "id": "aym-ed809766-2b49-47ac-818f-29e8fa9006e7",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "H.İ. başvurusu",
-   "ozet": "Başvuru, yakalama ve gözaltı tedbiri nedeniyle uğranılan zararın tazmini için açılan davada hükmedilen miktarın yetersiz olması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2024/2967",
-   "tarih": "2026-12-10",
-   "kararTarihi": "2026-09-24",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmVkODA5NzY2LTJiNDktNDdhYy04MThmLTI5ZThmYTkwMDZlNw&type=BireyselBasvuru",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2024/2967"
-  },
-  {
-   "id": "aym-833e56c5-b901-42ec-bcbe-c97ca8e79db2",
-   "kaynak": "aym",
-   "tur": "AYM Bireysel Başvuru",
-   "baslik": "Suphan Delen başvurusu",
-   "ozet": "Başvuru, mahkûmiyetin infazına ilişkin düzenlenen müddetnamede koşullu salıverilme tarihinin aleyhe değiştirilmesi nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir.",
-   "sonuc": "Esas (İhlal)",
-   "etiket": "B. No: 2023/69048",
-   "tarih": "2026-12-10",
-   "kararTarihi": "2026-09-24",
-   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjgzM2U1NmM1LWI5MDEtNDJlYy1iY2JlLWM5N2NhOGU3OWRiMg&type=BireyselBasvuru",
-   "alanlar": [
-    "Anayasa"
-   ],
-   "onem": 3,
-   "esasNo": null,
-   "kararNo": null,
-   "basvuruNo": "2023/69048"
-  },
-  {
    "id": "aym-85575db4-4f07-4dd1-b067-d9d8600bbba7",
    "kaynak": "aym",
    "tur": "AYM Norm Denetimi",
@@ -4313,6 +4315,44 @@
    "esasNo": "2026/247",
    "kararNo": "2026/220",
    "basvuruNo": null
+  },
+  {
+   "id": "aym-ed809766-2b49-47ac-818f-29e8fa9006e7",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "H.İ. başvurusu",
+   "ozet": "Başvuru, yakalama ve gözaltı tedbiri nedeniyle uğranılan zararın tazmini için açılan davada hükmedilen miktarın yetersiz olması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir.",
+   "sonuc": "Esas (İhlal)",
+   "etiket": "B. No: 2024/2967",
+   "tarih": "2026-12-10",
+   "kararTarihi": "2026-09-24",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOmVkODA5NzY2LTJiNDktNDdhYy04MThmLTI5ZThmYTkwMDZlNw&type=BireyselBasvuru",
+   "alanlar": [
+    "Anayasa"
+   ],
+   "onem": 3,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2024/2967"
+  },
+  {
+   "id": "aym-833e56c5-b901-42ec-bcbe-c97ca8e79db2",
+   "kaynak": "aym",
+   "tur": "AYM Bireysel Başvuru",
+   "baslik": "Suphan Delen başvurusu",
+   "ozet": "Başvuru, mahkûmiyetin infazına ilişkin düzenlenen müddetnamede koşullu salıverilme tarihinin aleyhe değiştirilmesi nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir.",
+   "sonuc": "Esas (İhlal)",
+   "etiket": "B. No: 2023/69048",
+   "tarih": "2026-12-10",
+   "kararTarihi": "2026-09-24",
+   "url": "https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/Tumu?id=a2JiOjgzM2U1NmM1LWI5MDEtNDJlYy1iY2JlLWM5N2NhOGU3OWRiMg&type=BireyselBasvuru",
+   "alanlar": [
+    "Anayasa"
+   ],
+   "onem": 3,
+   "esasNo": null,
+   "kararNo": null,
+   "basvuruNo": "2023/69048"
   },
   {
    "id": "aym-74392dda-b4b0-4137-8fbf-3b83ee197f4d",
