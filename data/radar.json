@@ -1,12 +1,14 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-30T20:20+03:00",
+ "guncelleme": "2026-12-31T14:36+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
-   "gun": 13,
+   "gun": 12,
    "hata": [
-    "2026-12-21: <urlopen error timed out>"
+    "2026-12-30 mükerrer: <urlopen error timed out>",
+    "2026-12-25: <urlopen error timed out>",
+    "2026-12-19: <urlopen error timed out>"
    ]
   },
   "aym": {
@@ -19,6 +21,342 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "rg-20261231-20261231-15pdf",
+   "kaynak": "rg",
+   "tur": "AYM Kararı",
+   "baslik": "Anayasa Mahkemesi Üyeliğine, Danıştay Üyesi Şükran DOĞAN’ın Seçilmesine Dair Karar (Karar: 2026/447)",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-15.pdf",
+   "alanlar": [
+    "Anayasa"
+   ],
+   "onem": 3,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-26pdf",
+   "kaynak": "rg",
+   "tur": "Yargıtay Kararı",
+   "baslik": "Yargıtay 3. Hukuk Dairesine Ait Karar",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-26.pdf",
+   "alanlar": [],
+   "onem": 3,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-1pdf",
+   "kaynak": "rg",
+   "tur": "Milletlerarası Andlaşma",
+   "baslik": "Türkiye Cumhuriyeti Adına 14 Aralık 2026 Tarihinde Ankara'da İmzalanan Ekli Türkiye Cumhuriyeti Hükümeti ve Avrupa Komisyonu Arasında Türkiye İçin 2025-2027 Çok Yıllı Programına Yönelik IPA III Finansman Anlaşmasının Onaylanması Hakkında Karar (Karar Sayısı: 12183)",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-1.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-2pdf",
+   "kaynak": "rg",
+   "tur": "Milletlerarası Andlaşma",
+   "baslik": "2022 Yılı İçin Türkiye'ye Yönelik Yıllık Eylem Programına Ait Finansman Anlaşmasında Değişiklik Yapılmasına İlişkin Olarak Türkiye Cumhuriyeti Hükümeti ile Avrupa Komisyonu Arasında 17/11/2026 ve 2/12/2026 Tarihli Mektupların Teatisi Yoluyla İmzalanan Ekli Değişiklik Protokolünün Onaylanması Hakkında Karar (Karar Sayısı: 12184)",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-2.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-3pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı Listenin (B) Cetvelinde Yer Alan Bazı Mallara Uygulanan Özel Tüketim Vergisi Oranları ve Maktu Vergi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12185)",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-3.pdf",
+   "alanlar": [
+    "Vergi"
+   ],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-4pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (I) Sayılı Listede Yer Alan Mallar İçin Belirlenen Maktu Vergi Tutarları Hakkında Aynı Kanunun 12 nci Maddesinin (5) Numaralı Fıkrası Hükmünün 2027 Yılı Ocak-Haziran Döneminde Uygulanmamasına Dair Karar (Karar Sayısı: 12186)",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-4.pdf",
+   "alanlar": [
+    "Vergi"
+   ],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-5pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "193 Sayılı Gelir Vergisi Kanununun Geçici 67 nci Maddesinde Yer Alan Tevkifat Oranları Hakkında Karar (Karar Sayısı: 12187)",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-5.pdf",
+   "alanlar": [
+    "Vergi"
+   ],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-6pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "5520 Sayılı Kurumlar Vergisi Kanununun 5 inci Maddesinin Birinci Fıkrasının (e) Bendinde Yer Alan İstisna Oranının Değiştirilmesi Hakkında Karar (Karar Sayısı: 12188)",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-6.pdf",
+   "alanlar": [
+    "Vergi"
+   ],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-7pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Teknoloji Geliştirme Bölgeleri ile Ar-Ge veya Tasarım Merkezlerinde Çalışan Personelin Gelir Vergisi Stopajı Teşvikine Konu Edilmek Üzere Söz Konusu Bölge ve Merkezler Dışında Geçirebilecekleri Süreler Hakkında Karar (Karar Sayısı: 12189)",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-7.pdf",
+   "alanlar": [
+    "Vergi"
+   ],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-8pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "T.C. Ziraat Bankası A.Ş. ve Tarım Kredi Kooperatiflerince Tarımsal Üretime Dair Hazine Faiz Destekli Yatırım ve İşletme Kredisi Kullandırılmasına İlişkin Karar (Karar Sayısı: 12190)",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-8.pdf",
+   "alanlar": [
+    "Ticaret"
+   ],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-9pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Ziraat Katılım Bankası A.Ş. Tarafından Tarımsal Üretime Dair Hazine Kâr Payı Destekli Yatırım ve İşletme Finansmanı Kullandırılmasına İlişkin Karar (Karar Sayısı: 12191)",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-9.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-10pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Türkiye Halk Bankası Anonim Şirketince Esnaf ve Sanatkârlara Hazine Faiz Destekli Yatırım ve İşletme Kredisi Kullandırılmasına İlişkin Kararda Değişiklik Yapılmasına Dair Karar (Karar Sayısı: 12192)",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-10.pdf",
+   "alanlar": [
+    "Ticaret"
+   ],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-11pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "4458 Sayılı Gümrük Kanununun Bazı Maddelerinin Uygulanması Hakkında Kararda Değişiklik Yapılmasına Dair Karar (Karar Sayısı: 12193)",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-11.pdf",
+   "alanlar": [
+    "Vergi"
+   ],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-12pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Birleşmiş Milletler Güvenlik Konseyinin 1267 (1999), 1988 (2011), 1989 (2011) ve 2253 (2015) Sayılı Kararlarıyla Listelenen Kişi, Kuruluş veya Organizasyonların Tasarrufunda Bulunan Malvarlığının Dondurulması Hakkındaki 30/9/2013 Tarihli ve 2013/5428 Sayılı Bakanlar Kurulu Kararının Eki (1) Sayılı Listede Değişiklik Yapılmasına İlişkin Karar (Karar Sayısı: 12194)",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-12.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-13pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Kırsal Kalkınma Desteklerine İlişkin Karar (Karar Sayısı: 12195)",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-13.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-14pdf",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı",
+   "baslik": "Kuzey Kıbrıs Türk Cumhuriyeti’ne Yapılacak Yolculuklarda Verilecek Gündeliklere Dair Karar ile Yurtdışı Gündeliklerine Dair Karar (Karar Sayısı: 12196)",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-14.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-16htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "İşyerlerinde Acil Durumlar Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-16.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-17htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Otomotiv Ürünlerine İlişkin Piyasa Gözetimi ve Denetimi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-17.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-18htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Elektrik Dağıtım Şirketlerinin Satın Alma ve Satış İşlemleri Uygulama Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-18.htm",
+   "alanlar": [
+    "Ticaret"
+   ],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-19htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Hukuk Muhakemeleri Kanunu Hakem Ücret Tarifesi",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-19.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-20htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2020/8)’in Yürürlükten Kaldırılmasına Dair Tebliğ",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-20.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-21htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2022/1)’de Değişiklik Yapılmasına Dair Tebliğ",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-21.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-22htm",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "İthalatta Haksız Rekabetin Önlenmesine İlişkin Tebliğ (Tebliğ No: 2026/17)'de Değişiklik Yapılmasına Dair Tebliğ",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-22.htm",
+   "alanlar": [
+    "Ticaret"
+   ],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-23pdf",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-23.pdf",
+   "alanlar": [
+    "İş"
+   ],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-24pdf",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Sağlık Hizmetleri Fiyatlandırma Komisyonu Kararı",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-24.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231-25pdf",
+   "kaynak": "rg",
+   "tur": "Kurul Kararı",
+   "baslik": "Enerji Piyasası Düzenleme Kurulunun 30/12/2026 Tarihli ve 15199, 15201, 15210, 15211, 15212, 15213, 15214, 15215, 15216, 15217 (1-3, 5-13), 15221, 15222, 15223, 15224 ve 15230 Sayılı Kararları",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-25.pdf",
+   "alanlar": [],
+   "onem": 1,
+   "rgSayi": "33477"
+  },
   {
    "id": "aym-4ca8e3c5-2079-4e63-9acd-79b15ec628c6",
    "kaynak": "aym",
@@ -3196,9 +3534,7 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2024/43621",
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-9.pdf",
-   "rgSayi": "33463"
+   "basvuruNo": "2024/43621"
   },
   {
    "id": "aym-8d116626-a7cd-445b-bb5d-431fa5e71c02",
@@ -3217,9 +3553,7 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2023/7204",
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-13.pdf",
-   "rgSayi": "33463"
+   "basvuruNo": "2023/7204"
   },
   {
    "id": "aym-0221eeef-7806-4032-b420-75d8d18c3151",
@@ -3239,9 +3573,7 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2021/65313",
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-11.pdf",
-   "rgSayi": "33463"
+   "basvuruNo": "2021/65313"
   },
   {
    "id": "aym-19d2eff1-889c-408f-967b-233e6785ae1a",
@@ -3260,9 +3592,7 @@
    "onem": 3,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2020/23815",
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-12.pdf",
-   "rgSayi": "33463"
+   "basvuruNo": "2020/23815"
   },
   {
    "id": "aym-30d3b384-d9d4-41a1-98fd-483dcb1d8976",
@@ -3281,9 +3611,7 @@
    "onem": 3,
    "esasNo": "2026/22",
    "kararNo": "2026/179",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-6.pdf",
-   "rgSayi": "33463"
+   "basvuruNo": null
   },
   {
    "id": "aym-1c7fb439-afaa-4b1a-b4d8-7a1fdacf82fc",
@@ -3302,9 +3630,7 @@
    "onem": 3,
    "esasNo": "2026/115",
    "kararNo": "2026/215",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-7.pdf",
-   "rgSayi": "33463"
+   "basvuruNo": null
   },
   {
    "id": "aym-0cc65f7f-7a65-c870-d77d-1ffcd34743cd",
@@ -3324,9 +3650,7 @@
    "onem": 3,
    "esasNo": "2024/150",
    "kararNo": "2026/65",
-   "basvuruNo": null,
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-5.pdf",
-   "rgSayi": "33463"
+   "basvuruNo": null
   },
   {
    "id": "rg-20261217-20261217-2htm",
@@ -3382,9 +3706,7 @@
    "onem": 2,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2024/22450",
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-8.pdf",
-   "rgSayi": "33463"
+   "basvuruNo": "2024/22450"
   },
   {
    "id": "aym-2c457f15-a8f5-4149-99ba-ecc2ed7241a2",
@@ -3405,9 +3727,7 @@
    "onem": 2,
    "esasNo": null,
    "kararNo": null,
-   "basvuruNo": "2024/59944",
-   "rgUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-10.pdf",
-   "rgSayi": "33463"
+   "basvuruNo": "2024/59944"
   },
   {
    "id": "rg-20261217-20261217-1pdf",
@@ -12633,254 +12953,6 @@
    "alanlar": [],
    "onem": 1,
    "rgSayi": "33417"
-  },
-  {
-   "id": "rg-20261031-20261031-10pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanlığı Kararnamesi",
-   "baslik": "Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinde Değişiklik Yapılmasına Dair Cumhurbaşkanlığı Kararnamesi (Kararname Numarası: 201)",
-   "ozet": "",
-   "tarih": "2026-10-31",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-10.pdf",
-   "alanlar": [],
-   "onem": 3,
-   "rgSayi": "33416"
-  },
-  {
-   "id": "rg-20261031-20261031-11pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanlığı Kararnamesi",
-   "baslik": "Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinde Değişiklik Yapılmasına Dair Cumhurbaşkanlığı Kararnamesi (Kararname Numarası: 202)",
-   "ozet": "",
-   "tarih": "2026-10-31",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-11.pdf",
-   "alanlar": [],
-   "onem": 3,
-   "rgSayi": "33416"
-  },
-  {
-   "id": "rg-20261031-20261031-12pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanlığı Kararnamesi",
-   "baslik": "Siber Güvenlik Başkanlığı Hakkında Cumhurbaşkanlığı Kararnamesinde Değişiklik Yapılmasına Dair Cumhurbaşkanlığı Kararnamesi (Kararname Numarası: 203)",
-   "ozet": "",
-   "tarih": "2026-10-31",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-12.pdf",
-   "alanlar": [
-    "Bilişim"
-   ],
-   "onem": 3,
-   "rgSayi": "33416"
-  },
-  {
-   "id": "rg-20261031-20261031-13pdf",
-   "kaynak": "rg",
-   "tur": "Milletlerarası Andlaşma",
-   "baslik": "Türk Devletleri Teşkilatına Üye Devletlerin Hükümetleri Arasında Dijital Ekonomi Ortaklık Anlaşmasının Onaylanması Hakkında Karar (Karar Sayısı: 11935)",
-   "ozet": "",
-   "tarih": "2026-10-31",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-13.pdf",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33416"
-  },
-  {
-   "id": "rg-20261031-20261031-14pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Birleşmiş Milletler Güvenlik Konseyinin 1267 (1999), 1988 (2011), 1989 (2011) ve 2253 (2015) Sayılı Kararlarıyla Listelenen Kişi, Kuruluş veya Organizasyonların Tasarrufunda Bulunan Malvarlığının Dondurulması Hakkındaki 30/9/2013 Tarihli ve 2013/5428 Sayılı Bakanlar Kurulu Kararının Eki (1) Sayılı Listede Değişiklik Yapılmasına İlişkin Karar (Karar Sayısı: 11936)",
-   "ozet": "",
-   "tarih": "2026-10-31",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-14.pdf",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33416"
-  },
-  {
-   "id": "rg-20261031-20261031-15pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "I Sayılı Listede Belirtilen Fakülte ve Enstitülerin Kurulması, II Sayılı Listede Belirtilen Fakültelerin Adlarının Karşılarında Gösterildiği Şekilde Değiştirilmesi Hakkında Karar (Karar Sayısı: 11937)",
-   "ozet": "",
-   "tarih": "2026-10-31",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-15.pdf",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33416"
-  },
-  {
-   "id": "rg-20261031-20261031-18pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Özelleştirme İdaresi Başkanlığı ile İlgili Kararlar (Karar Sayısı: 11940, 11941, 11942, 11943, 11944, 11945)",
-   "ozet": "",
-   "tarih": "2026-10-31",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-18.pdf",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33416"
-  },
-  {
-   "id": "rg-20261031-20261031-19pdf",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Aile ve Gençlik Fonu Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik (Karar Sayısı: 11946)",
-   "ozet": "",
-   "tarih": "2026-10-31",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-19.pdf",
-   "alanlar": [
-    "Aile"
-   ],
-   "onem": 2,
-   "rgSayi": "33416"
-  },
-  {
-   "id": "rg-20261031-20261031-20pdf",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Kamu Kurum ve Kuruluşlarında Görevde Yükselme ve Unvan Değişikliği Esaslarına Dair Genel Yönetmelikte Değişiklik Yapılmasına İlişkin Yönetmelik (Karar Sayısı: 11947)",
-   "ozet": "",
-   "tarih": "2026-10-31",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-20.pdf",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33416"
-  },
-  {
-   "id": "rg-20261031-20261031-1htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Pan-Avrupa-Akdeniz Tercihli Menşe Kurallarına Dair Bölgesel Konvansiyon Ortak Komitesinin 1/2023 Sayılı Kararı Kapsamı Tercihli Menşe Kuralları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-31",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-1.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33416"
-  },
-  {
-   "id": "rg-20261031-20261031-2htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Organize Toptan Doğal Gaz Satış Piyasası Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-31",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-2.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33416"
-  },
-  {
-   "id": "rg-20261031-20261031-3htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Türk Mühendis ve Mimar Odaları Birliği Bilirkişilik - Eksperlik - Hakemlik ve Teknik Müşavirlik Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-10-31",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-3.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33416"
-  },
-  {
-   "id": "rg-20261031-20261031-4htm",
-   "kaynak": "rg",
-   "tur": "Tebliğ",
-   "baslik": "2025-2027 Yıllarında Yapılacak Bitkisel Üretime Yönelik Desteklemeler ile Diğer Bazı Tarımsal Desteklemelere Ödeme Yapılmasına Dair Tebliğ (Tebliğ No: 2024/39)’de Değişiklik Yapılmasına İlişkin Tebliğ (No: 2026/30)",
-   "ozet": "",
-   "tarih": "2026-10-31",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-4.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33416"
-  },
-  {
-   "id": "rg-20261031-20261031-5htm",
-   "kaynak": "rg",
-   "tur": "Tebliğ",
-   "baslik": "Dağıtım Tarifesinin Düzenlenmesi Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
-   "ozet": "",
-   "tarih": "2026-10-31",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-5.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33416"
-  },
-  {
-   "id": "rg-20261031-20261031-6htm",
-   "kaynak": "rg",
-   "tur": "Tebliğ",
-   "baslik": "Türk Patent ve Marka Kurumunca 2026 Yılında Uygulanacak Ücret Tarifesine İlişkin Tebliğ (BİK/TÜRKPATENT: 2026/1)’de Değişiklik Yapılmasına Dair Tebliğ (BİK/TÜRKPATENT: 2026/2)",
-   "ozet": "",
-   "tarih": "2026-10-31",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-6.htm",
-   "alanlar": [],
-   "onem": 2,
-   "rgSayi": "33416"
-  },
-  {
-   "id": "rg-20261031-20261031-16pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Beşikdüzü-İskenderli-Tonya İl Yolu Projesi (Km:23+016.00-23+224.00 Arası) Kapsamında Araziye Girilerek Yol Yapım Çalışmalarının Tamamlanması Amacıyla Taşınmazlar ile Üzerlerindeki Müştemilatın Karayolları Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11938)",
-   "ozet": "",
-   "tarih": "2026-10-31",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-16.pdf",
-   "alanlar": [
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33416"
-  },
-  {
-   "id": "rg-20261031-20261031-17pdf",
-   "kaynak": "rg",
-   "tur": "Cumhurbaşkanı Kararı",
-   "baslik": "Konya İli, Halkapınar İlçesine Doğal Gaz Arzının Sağlanabilmesi Amacıyla Kurulacak Dağıtım Tesislerinin Yapımı İçin Gerekli Olan Bazı Taşınmazların, Tapuda Hazine Lehine İrtifak Hakkı Tesis Edilmek Suretiyle Enerji Piyasası Düzenleme Kurumu Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 11939)",
-   "ozet": "",
-   "tarih": "2026-10-31",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-17.pdf",
-   "alanlar": [
-    "Gayrimenkul"
-   ],
-   "onem": 1,
-   "rgSayi": "33416"
-  },
-  {
-   "id": "rg-20261031-20261031-7pdf",
-   "kaynak": "rg",
-   "tur": "Kurul Kararı",
-   "baslik": "Enerji Piyasası Düzenleme Kurulunun 15/10/2026 Tarihli ve 14958 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-31",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-7.pdf",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33416"
-  },
-  {
-   "id": "rg-20261031-20261031-8pdf",
-   "kaynak": "rg",
-   "tur": "Kurul Kararı",
-   "baslik": "Enerji Piyasası Düzenleme Kurulunun 15/10/2026 Tarihli ve 14959 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-31",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-8.pdf",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33416"
-  },
-  {
-   "id": "rg-20261031-20261031-9pdf",
-   "kaynak": "rg",
-   "tur": "Kurul Kararı",
-   "baslik": "Enerji Piyasası Düzenleme Kurulunun 30/10/2026 Tarihli ve 15005 Sayılı Kararı",
-   "ozet": "",
-   "tarih": "2026-10-31",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-9.pdf",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33416"
   }
  ]
 }
