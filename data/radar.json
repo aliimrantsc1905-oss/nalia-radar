@@ -1,13 +1,13 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-31T20:35+03:00",
+ "guncelleme": "2027-01-01T14:54+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
    "gun": 12,
    "hata": [
-    "2026-12-30: <urlopen error timed out>",
-    "2026-12-21: <urlopen error timed out>"
+    "2026-12-27: <urlopen error timed out>",
+    "2026-12-20: <urlopen error timed out>"
    ]
   },
   "aym": {
@@ -42,6 +42,18 @@
    "ozet": "",
    "tarih": "2026-12-31",
    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-26.pdf",
+   "alanlar": [],
+   "onem": 3,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231M6-11pdf-m",
+   "kaynak": "rg",
+   "tur": "Danıştay Kararı (Mükerrer)",
+   "baslik": "Danıştay Sekizinci Dairesine Ait Karar",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M6-11.pdf",
    "alanlar": [],
    "onem": 3,
    "rgSayi": "33477"
@@ -1671,6 +1683,134 @@
    "rgSayi": "33477"
   },
   {
+   "id": "rg-20261231-20261231M6-1htm-m",
+   "kaynak": "rg",
+   "tur": "Yönetmelik (Mükerrer)",
+   "baslik": "Adlî Yargı İlk Derece Cumhuriyet Başsavcılıkları ve Ceza Mahkemeleri ile Bölge Adliye Mahkemesi Cumhuriyet Başsavcılıkları ve Ceza Daireleri İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M6-1.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231M6-2htm-m",
+   "kaynak": "rg",
+   "tur": "Yönetmelik (Mükerrer)",
+   "baslik": "Adlî Yargı İlk Derece Hukuk Mahkemeleri ile Bölge Adliye Mahkemesi Hukuk Daireleri Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M6-2.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231M6-3htm-m",
+   "kaynak": "rg",
+   "tur": "Yönetmelik (Mükerrer)",
+   "baslik": "Adli Yargı İlk Derece Mahkemesi, Bölge Adliye Mahkemesi ve Bölge İdare Mahkemesi Adalet Komisyonları Yönetmeliği",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M6-3.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231M6-4htm-m",
+   "kaynak": "rg",
+   "tur": "Yönetmelik (Mükerrer)",
+   "baslik": "Bölge İdare, İdare ve Vergi Mahkemelerinin İdarî İşleri ile Kalem Hizmetlerinin Yürütülmesine Dair Yönetmelik",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M6-4.htm",
+   "alanlar": [
+    "Vergi"
+   ],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231M6-5htm-m",
+   "kaynak": "rg",
+   "tur": "Tebliğ (Mükerrer)",
+   "baslik": "2027 Yılı Uzlaştırmacı Asgari Ücret Tarifesi",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M6-5.htm",
+   "alanlar": [
+    "İş"
+   ],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231M6-6htm-m",
+   "kaynak": "rg",
+   "tur": "Tebliğ (Mükerrer)",
+   "baslik": "Ceza Muhakemesi Kanunu Gereğince Görevlendirilen Müdafi ve Vekillere Yapılacak Ödemelere İlişkin 2027 Yılı Tarifesi",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M6-6.htm",
+   "alanlar": [
+    "Ceza"
+   ],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231M6-7htm-m",
+   "kaynak": "rg",
+   "tur": "Tebliğ (Mükerrer)",
+   "baslik": "2872 Sayılı Çevre Kanununun 20 nci Maddesinin Birinci Fıkrasının (K) Bendi Uyarınca Verilecek İdari Para Cezalarına İlişkin Tebliğ (No: 2026/37)",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M6-7.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231M6-8htm-m",
+   "kaynak": "rg",
+   "tur": "Tebliğ (Mükerrer)",
+   "baslik": "Milli Emlak Genel Tebliği (Sıra No: 421)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 428)",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M6-8.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231M6-10htm-m",
+   "kaynak": "rg",
+   "tur": "Tebliğ (Mükerrer)",
+   "baslik": "1163 Sayılı Kooperatifler Kanununa Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M6-10.htm",
+   "alanlar": [
+    "Ticaret"
+   ],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
+   "id": "rg-20261231-20261231M6-10-1pdf-m",
+   "kaynak": "rg",
+   "tur": "Tebliğ (Mükerrer)",
+   "baslik": "Türk Patent ve Marka Kurumunca 2027 Yılında Uygulanacak Ücret Tarifesine İlişkin Tebliğ (BİK/TÜRKPATENT: 2027/1)",
+   "ozet": "",
+   "tarih": "2026-12-31",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M6-10-1.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33477"
+  },
+  {
    "id": "rg-20261231-20261231-25pdf",
    "kaynak": "rg",
    "tur": "Kurul Kararı",
@@ -2213,6 +2353,20 @@
    "tarih": "2026-12-30",
    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-14.htm",
    "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33476"
+  },
+  {
+   "id": "rg-20261230-20261230M1-1pdf-m",
+   "kaynak": "rg",
+   "tur": "Cumhurbaşkanı Kararı (Mükerrer)",
+   "baslik": "İstatistik Pozisyonlarına Bölünmüş Türk Gümrük Tarife Cetveli (Karar Sayısı: 12174)",
+   "ozet": "",
+   "tarih": "2026-12-30",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230M1-1.pdf",
+   "alanlar": [
+    "Vergi"
+   ],
    "onem": 2,
    "rgSayi": "33476"
   },
@@ -14257,80 +14411,6 @@
    ],
    "onem": 1,
    "rgSayi": "33418"
-  },
-  {
-   "id": "rg-20261101-20261101-6pdf",
-   "kaynak": "rg",
-   "tur": "Atama Kararı",
-   "baslik": "Cumhurbaşkanlığı Tarafından Yapılan Atamalar Hakkında Kararlar (Karar: 2026/363, 364, 365, 366, 367, 368, 369, 370, 371)",
-   "ozet": "",
-   "tarih": "2026-11-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261101-6.pdf",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33417"
-  },
-  {
-   "id": "rg-20261101-20261101-1htm",
-   "kaynak": "rg",
-   "tur": "Yönetmelik",
-   "baslik": "Ankara Yıldırım Beyazıt Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "ozet": "",
-   "tarih": "2026-11-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261101-1.htm",
-   "alanlar": [
-    "İdare"
-   ],
-   "onem": 1,
-   "rgSayi": "33417"
-  },
-  {
-   "id": "rg-20261101-20261101-2htm",
-   "kaynak": "rg",
-   "tur": "Ana Statüler",
-   "baslik": "Türkiye Buz Hokeyi Federasyonu Ana Statüsü",
-   "ozet": "",
-   "tarih": "2026-11-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261101-2.htm",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33417"
-  },
-  {
-   "id": "rg-20261101-20261101-3htm",
-   "kaynak": "rg",
-   "tur": "Ana Statüler",
-   "baslik": "Türkiye Buz Pateni Federasyonu Ana Statüsü",
-   "ozet": "",
-   "tarih": "2026-11-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261101-3.htm",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33417"
-  },
-  {
-   "id": "rg-20261101-20261101-4htm",
-   "kaynak": "rg",
-   "tur": "Ana Statüler",
-   "baslik": "Türkiye Curling Federasyonu Ana Statüsü",
-   "ozet": "",
-   "tarih": "2026-11-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261101-4.htm",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33417"
-  },
-  {
-   "id": "rg-20261101-20261101-5htm",
-   "kaynak": "rg",
-   "tur": "Ana Statüler",
-   "baslik": "Türkiye Kayak Federasyonu Ana Statüsü",
-   "ozet": "",
-   "tarih": "2026-11-01",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261101-5.htm",
-   "alanlar": [],
-   "onem": 1,
-   "rgSayi": "33417"
   }
  ]
 }
