@@ -1,12 +1,13 @@
 {
  "surum": 1,
- "guncelleme": "2027-01-01T14:54+03:00",
+ "guncelleme": "2027-01-01T20:49+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
-   "gun": 12,
+   "gun": 11,
    "hata": [
-    "2026-12-27: <urlopen error timed out>",
+    "2026-12-30: <urlopen error timed out>",
+    "2026-12-25: <urlopen error timed out>",
     "2026-12-20: <urlopen error timed out>"
    ]
   },
