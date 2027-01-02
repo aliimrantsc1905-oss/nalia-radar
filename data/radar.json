@@ -1,13 +1,11 @@
 {
  "surum": 1,
- "guncelleme": "2027-01-02T13:54+03:00",
+ "guncelleme": "2027-01-02T19:40+03:00",
  "kaynaklar": {
   "rg": {
    "ok": true,
-   "gun": 13,
-   "hata": [
-    "2027-01-02: <urlopen error [Errno -3] Temporary failure in name resolution>"
-   ]
+   "gun": 14,
+   "hata": null
   },
   "aym": {
    "ok": true,
@@ -19,6 +17,30 @@
   }
  },
  "kayitlar": [
+  {
+   "id": "rg-20270102-20270102-1htm",
+   "kaynak": "rg",
+   "tur": "Yönetmelik",
+   "baslik": "Müdahaleli Olmayan Araştırmaların Kurumsal Değerlendirme Etik Kurulları Yönetmeliği",
+   "ozet": "",
+   "tarih": "2027-01-02",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2027/01/20270102-1.htm",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33478"
+  },
+  {
+   "id": "rg-20270102-20270102-2pdf",
+   "kaynak": "rg",
+   "tur": "Tebliğ",
+   "baslik": "Mal ve Hizmet Tedarikinde Geç Ödemelerde Uygulanacak Temerrüt Faiz Oranı ve Alacağın Tahsili Masrafları İçin Talep Edilebilecek Asgari Giderim Tutarı Hakkında Tebliğ",
+   "ozet": "",
+   "tarih": "2027-01-02",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2027/01/20270102-2.pdf",
+   "alanlar": [],
+   "onem": 2,
+   "rgSayi": "33478"
+  },
   {
    "id": "rg-20261231-20261231-15pdf",
    "kaynak": "rg",
